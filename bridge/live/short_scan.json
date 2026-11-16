@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-16T14:33:07+08:00",
+  "generated_at": "2026-11-16T14:48:05+08:00",
   "market_time": "2026-11-13T14:45:57+08:00",
   "stale": true,
   "partial": true,
@@ -2606,26 +2606,26 @@
   "source_errors": [
     {
       "source": "market_history",
-      "error": "https://push2his.eastmoney.com/api/qt/stock/kline/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, TimeoutError: timed out, URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway"
-    },
-    {
-      "source": "board_history:BK1295",
-      "error": "https://push2his.eastmoney.com/api/qt/stock/kline/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway"
-    },
-    {
-      "source": "board_history:BK1378",
-      "error": "https://push2his.eastmoney.com/api/qt/stock/kline/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway"
+      "error": "https://push2his.eastmoney.com/api/qt/stock/kline/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway, URLError: <urlopen error [Errno 11001] getaddrinfo failed>, TimeoutError: timed out"
     },
     {
       "source": "board_history:BK1591",
-      "error": "https://push2his.eastmoney.com/api/qt/stock/kline/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, TimeoutError: timed out, URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway"
+      "error": "https://push2his.eastmoney.com/api/qt/stock/kline/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway, URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway"
     },
     {
       "source": "board_history:BK1592",
-      "error": "https://push2his.eastmoney.com/api/qt/stock/kline/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, TimeoutError: timed out, URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway"
+      "error": "https://push2his.eastmoney.com/api/qt/stock/kline/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway, URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway"
     },
     {
-      "source": "board_history:BK1536",
+      "source": "board_history:BK1295",
+      "error": "https://push2his.eastmoney.com/api/qt/stock/kline/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway, URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway"
+    },
+    {
+      "source": "board_history:BK1378",
+      "error": "https://push2his.eastmoney.com/api/qt/stock/kline/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway, URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway"
+    },
+    {
+      "source": "board_history:BK1340",
       "error": "scan collection budget exhausted"
     },
     {
@@ -2633,44 +2633,44 @@
       "error": "scan collection budget exhausted"
     },
     {
-      "source": "board_history:BK1340",
+      "source": "board_history:BK1536",
       "error": "scan collection budget exhausted"
     },
     {
       "source": "board_history:BK1369",
-      "error": "scan collection budget exhausted"
-    },
-    {
-      "source": "daily:600076",
-      "error": "https://push2his.eastmoney.com/api/qt/stock/kline/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, TimeoutError: timed out"
-    },
-    {
-      "source": "daily:920163",
-      "error": "https://push2his.eastmoney.com/api/qt/stock/kline/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway, URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway"
-    },
-    {
-      "source": "daily:000586",
-      "error": "https://push2his.eastmoney.com/api/qt/stock/kline/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway, URLError: <urlopen error [Errno 11001] getaddrinfo failed>, TimeoutError: timed out"
-    },
-    {
-      "source": "daily:688182",
-      "error": "https://push2his.eastmoney.com/api/qt/stock/kline/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway, URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway"
-    },
-    {
-      "source": "daily:603042",
-      "error": "https://push2his.eastmoney.com/api/qt/stock/kline/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway"
+      "error": "https://push2his.eastmoney.com/api/qt/stock/kline/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
     },
     {
       "source": "daily:000063",
-      "error": "https://push2his.eastmoney.com/api/qt/stock/kline/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, TimeoutError: timed out, URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+      "error": "https://push2his.eastmoney.com/api/qt/stock/kline/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, TimeoutError: timed out"
+    },
+    {
+      "source": "daily:300913",
+      "error": "scan collection budget exhausted before daily fallback"
+    },
+    {
+      "source": "daily:603042",
+      "error": "scan collection budget exhausted before daily fallback"
+    },
+    {
+      "source": "daily:003003",
+      "error": "scan collection budget exhausted before daily fallback"
+    },
+    {
+      "source": "daily:002796",
+      "error": "scan collection budget exhausted before daily fallback"
     },
     {
       "source": "daily:000717",
-      "error": "scan collection budget exhausted"
+      "error": "scan collection budget exhausted before daily fallback"
     },
     {
-      "source": "daily:603466",
-      "error": "https://push2his.eastmoney.com/api/qt/stock/kline/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, TimeoutError: timed out, URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+      "source": "daily:300565",
+      "error": "scan collection budget exhausted before daily fallback"
+    },
+    {
+      "source": "daily:002396",
+      "error": "scan collection budget exhausted before daily fallback"
     },
     {
       "source": "daily:002583",
@@ -3021,32 +3021,32 @@
       "error": "scan collection budget exhausted before daily fallback"
     },
     {
-      "source": "daily:300565",
-      "error": "scan collection budget exhausted"
+      "source": "daily:000586",
+      "error": "https://push2his.eastmoney.com/api/qt/stock/kline/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway, URLError: <urlopen error [Errno 11001] getaddrinfo failed>, TimeoutError: timed out"
     },
     {
-      "source": "daily:002396",
-      "error": "scan collection budget exhausted"
+      "source": "daily:600076",
+      "error": "https://push2his.eastmoney.com/api/qt/stock/kline/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway, URLError: <urlopen error [Errno 11001] getaddrinfo failed>, TimeoutError: timed out"
     },
     {
-      "source": "daily:002796",
-      "error": "https://push2his.eastmoney.com/api/qt/stock/kline/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, TimeoutError: timed out"
+      "source": "daily:603466",
+      "error": "https://push2his.eastmoney.com/api/qt/stock/kline/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway, URLError: <urlopen error [Errno 11001] getaddrinfo failed>, TimeoutError: timed out"
     },
     {
-      "source": "daily:003003",
-      "error": "https://push2his.eastmoney.com/api/qt/stock/kline/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+      "source": "daily:920163",
+      "error": "https://push2his.eastmoney.com/api/qt/stock/kline/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway, URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway"
     },
     {
-      "source": "daily:300913",
-      "error": "https://push2his.eastmoney.com/api/qt/stock/kline/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, TimeoutError: timed out"
+      "source": "daily:688182",
+      "error": "https://push2his.eastmoney.com/api/qt/stock/kline/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway, URLError: <urlopen error [Errno 11001] getaddrinfo failed>, TimeoutError: timed out"
     },
     {
       "source": "board_minutes:BK1591",
-      "error": "https://push2his.eastmoney.com/api/qt/stock/trends2/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway, URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway"
+      "error": "https://push2his.eastmoney.com/api/qt/stock/trends2/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway, URLError: <urlopen error [Errno 11001] getaddrinfo failed>, TimeoutError: timed out"
     },
     {
       "source": "core_minutes:300308",
-      "error": "https://push2his.eastmoney.com/api/qt/stock/trends2/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway, URLError: <urlopen error [Errno 11001] getaddrinfo failed>, TimeoutError: timed out"
+      "error": "scan collection budget exhausted"
     },
     {
       "source": "core_minutes:300502",
@@ -3161,23 +3161,7 @@
       "error": "scan collection budget exhausted"
     },
     {
-      "source": "capital:688182",
-      "error": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, TimeoutError: timed out"
-    },
-    {
-      "source": "capital:920163",
-      "error": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, TimeoutError: timed out"
-    },
-    {
-      "source": "capital:000063",
-      "error": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, TimeoutError: timed out"
-    },
-    {
       "source": "capital:600076",
-      "error": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway, URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway"
-    },
-    {
-      "source": "capital:603466",
       "error": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway, URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway"
     },
     {
@@ -3185,16 +3169,12 @@
       "error": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway, URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway"
     },
     {
-      "source": "minutes:920163",
+      "source": "minutes:600076",
+      "error": "https://push2his.eastmoney.com/api/qt/stock/trends2/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway"
+    },
+    {
+      "source": "minutes:000586",
       "error": "https://push2his.eastmoney.com/api/qt/stock/trends2/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, TimeoutError: timed out"
-    },
-    {
-      "source": "capital:300913",
-      "error": "scan collection budget exhausted"
-    },
-    {
-      "source": "minutes:300913",
-      "error": "scan collection budget exhausted"
     },
     {
       "source": "capital:603042",
@@ -3941,41 +3921,75 @@
       "error": "scan collection budget exhausted"
     },
     {
-      "source": "minutes:000063",
-      "error": "https://push2his.eastmoney.com/api/qt/stock/trends2/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, TimeoutError: timed out"
+      "source": "capital:300913",
+      "error": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
     },
     {
-      "source": "minutes:688182",
-      "error": "https://push2his.eastmoney.com/api/qt/stock/trends2/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, TimeoutError: timed out"
+      "source": "minutes:300913",
+      "error": "scan collection budget exhausted"
+    },
+    {
+      "source": "capital:920163",
+      "error": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway, URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway"
+    },
+    {
+      "source": "minutes:920163",
+      "error": "scan collection budget exhausted"
+    },
+    {
+      "source": "capital:603466",
+      "error": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway, URLError: <urlopen error [Errno 11001] getaddrinfo failed>, TimeoutError: timed out"
     },
     {
       "source": "minutes:603466",
-      "error": "https://push2his.eastmoney.com/api/qt/stock/trends2/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+      "error": "scan collection budget exhausted"
     },
     {
-      "source": "minutes:600076",
-      "error": "https://push2his.eastmoney.com/api/qt/stock/trends2/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+      "source": "capital:688182",
+      "error": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway, URLError: <urlopen error [Errno 11001] getaddrinfo failed>, TimeoutError: timed out"
     },
     {
-      "source": "minutes:000586",
-      "error": "https://push2his.eastmoney.com/api/qt/stock/trends2/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+      "source": "minutes:688182",
+      "error": "scan collection budget exhausted"
+    },
+    {
+      "source": "capital:000063",
+      "error": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway, URLError: <urlopen error [Errno 11001] getaddrinfo failed>, TimeoutError: timed out"
+    },
+    {
+      "source": "minutes:000063",
+      "error": "scan collection budget exhausted"
     },
     {
       "source": "pagination:m:90+t:2",
       "fs": "m:90+t:2",
+      "page": 1,
+      "error": "https://push2.eastmoney.com/api/qt/clist/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway, URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway",
+      "cache_used": true
+    },
+    {
+      "source": "pagination:m:90+t:3",
+      "fs": "m:90+t:3",
+      "page": 1,
+      "error": "https://push2.eastmoney.com/api/qt/clist/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway, URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway",
+      "cache_used": true
+    },
+    {
+      "source": "pagination:i:1.000001",
+      "fs": "i:1.000001",
       "page": 1,
       "error": "https://push2.eastmoney.com/api/qt/clist/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway, URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway",
       "cache_used": true
     },
     {
       "source": "Eastmoney daily:1.000001",
-      "error": "https://push2his.eastmoney.com/api/qt/stock/kline/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, TimeoutError: timed out, URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway"
+      "error": "https://push2his.eastmoney.com/api/qt/stock/kline/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway, URLError: <urlopen error [Errno 11001] getaddrinfo failed>, TimeoutError: timed out"
     },
     {
-      "source": "pagination:i:1.000001",
-      "fs": "i:1.000001",
-      "page": 1,
-      "error": "https://push2.eastmoney.com/api/qt/clist/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, TimeoutError: timed out, URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway",
+      "source": "pagination:m:90+t:3",
+      "fs": "m:90+t:3",
+      "page": 2,
+      "error": "https://push2.eastmoney.com/api/qt/clist/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway, URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway",
       "cache_used": true
     },
     {
@@ -3986,17 +4000,24 @@
       "cache_used": true
     },
     {
-      "source": "pagination:m:90+t:3",
-      "fs": "m:90+t:3",
-      "page": 1,
-      "error": "https://push2.eastmoney.com/api/qt/clist/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway, URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway",
-      "cache_used": true
-    },
-    {
       "source": "pagination:m:90+t:2",
       "fs": "m:90+t:2",
       "page": 3,
-      "error": "https://push2.eastmoney.com/api/qt/clist/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway, URLError: <urlopen error [Errno 11001] getaddrinfo failed>",
+      "error": "https://push2.eastmoney.com/api/qt/clist/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, TimeoutError: timed out",
+      "cache_used": true
+    },
+    {
+      "source": "pagination:m:90+t:3",
+      "fs": "m:90+t:3",
+      "page": 3,
+      "error": "https://push2.eastmoney.com/api/qt/clist/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, TimeoutError: timed out",
+      "cache_used": true
+    },
+    {
+      "source": "pagination:m:90+t:3",
+      "fs": "m:90+t:3",
+      "page": 4,
+      "error": "scan collection budget exhausted",
       "cache_used": true
     },
     {
@@ -4007,36 +4028,15 @@
       "cache_used": true
     },
     {
-      "source": "pagination:m:90+t:2",
-      "fs": "m:90+t:2",
+      "source": "pagination:m:90+t:3",
+      "fs": "m:90+t:3",
       "page": 5,
       "error": "scan collection budget exhausted",
       "cache_used": true
     },
     {
-      "source": "pagination:m:90+t:3",
-      "fs": "m:90+t:3",
-      "page": 2,
-      "error": "https://push2.eastmoney.com/api/qt/clist/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway, URLError: <urlopen error [Errno 11001] getaddrinfo failed>",
-      "cache_used": true
-    },
-    {
-      "source": "pagination:m:90+t:3",
-      "fs": "m:90+t:3",
-      "page": 3,
-      "error": "scan collection budget exhausted",
-      "cache_used": true
-    },
-    {
-      "source": "pagination:m:90+t:3",
-      "fs": "m:90+t:3",
-      "page": 4,
-      "error": "scan collection budget exhausted",
-      "cache_used": true
-    },
-    {
-      "source": "pagination:m:90+t:3",
-      "fs": "m:90+t:3",
+      "source": "pagination:m:90+t:2",
+      "fs": "m:90+t:2",
       "page": 5,
       "error": "scan collection budget exhausted",
       "cache_used": true
@@ -4052,14 +4052,14 @@
       "source": "pagination:b:BK1591",
       "fs": "b:BK1591",
       "page": 1,
-      "error": "https://push2.eastmoney.com/api/qt/clist/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway, URLError: <urlopen error [Errno 11001] getaddrinfo failed>, TimeoutError: timed out",
+      "error": "https://push2.eastmoney.com/api/qt/clist/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway, URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway",
       "cache_used": true
     },
     {
       "source": "pagination:b:BK1592",
       "fs": "b:BK1592",
       "page": 1,
-      "error": "https://push2.eastmoney.com/api/qt/clist/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway, URLError: <urlopen error [Errno 11001] getaddrinfo failed>, TimeoutError: timed out",
+      "error": "https://push2.eastmoney.com/api/qt/clist/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway, URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway",
       "cache_used": true
     },
     {
@@ -4077,17 +4077,10 @@
       "cache_used": true
     },
     {
-      "source": "pagination:b:BK1536",
-      "fs": "b:BK1536",
+      "source": "pagination:b:BK1369",
+      "fs": "b:BK1369",
       "page": 1,
-      "error": "scan collection budget exhausted",
-      "cache_used": true
-    },
-    {
-      "source": "pagination:b:BK1327",
-      "fs": "b:BK1327",
-      "page": 1,
-      "error": "scan collection budget exhausted",
+      "error": "https://push2.eastmoney.com/api/qt/clist/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway",
       "cache_used": true
     },
     {
@@ -4098,18 +4091,21 @@
       "cache_used": true
     },
     {
-      "source": "pagination:b:BK1369",
-      "fs": "b:BK1369",
+      "source": "pagination:b:BK1327",
+      "fs": "b:BK1327",
       "page": 1,
-      "error": "https://push2.eastmoney.com/api/qt/clist/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, TimeoutError: timed out",
+      "error": "https://push2.eastmoney.com/api/qt/clist/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>",
       "cache_used": true
     },
     {
-      "source": "Eastmoney daily:0.000586",
-      "error": "https://push2his.eastmoney.com/api/qt/stock/kline/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway, URLError: <urlopen error [Errno 11001] getaddrinfo failed>, TimeoutError: timed out"
+      "source": "pagination:b:BK1536",
+      "fs": "b:BK1536",
+      "page": 1,
+      "error": "https://push2.eastmoney.com/api/qt/clist/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>",
+      "cache_used": true
     },
     {
-      "source": "Eastmoney daily:1.600076",
+      "source": "Eastmoney daily:0.000063",
       "error": "https://push2his.eastmoney.com/api/qt/stock/kline/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, TimeoutError: timed out"
     },
     {
@@ -4118,39 +4114,43 @@
     },
     {
       "source": "Eastmoney daily:1.688182",
-      "error": "https://push2his.eastmoney.com/api/qt/stock/kline/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway, URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway"
+      "error": "https://push2his.eastmoney.com/api/qt/stock/kline/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway, URLError: <urlopen error [Errno 11001] getaddrinfo failed>, TimeoutError: timed out"
+    },
+    {
+      "source": "Eastmoney daily:1.600076",
+      "error": "https://push2his.eastmoney.com/api/qt/stock/kline/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway, URLError: <urlopen error [Errno 11001] getaddrinfo failed>, TimeoutError: timed out"
+    },
+    {
+      "source": "Eastmoney daily:0.000586",
+      "error": "https://push2his.eastmoney.com/api/qt/stock/kline/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway, URLError: <urlopen error [Errno 11001] getaddrinfo failed>, TimeoutError: timed out"
+    },
+    {
+      "source": "Eastmoney daily:1.603466",
+      "error": "https://push2his.eastmoney.com/api/qt/stock/kline/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway, URLError: <urlopen error [Errno 11001] getaddrinfo failed>, TimeoutError: timed out"
+    },
+    {
+      "source": "Eastmoney daily:0.300913",
+      "error": "scan collection budget exhausted"
     },
     {
       "source": "Eastmoney daily:1.603042",
-      "error": "https://push2his.eastmoney.com/api/qt/stock/kline/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway"
+      "error": "scan collection budget exhausted"
     },
     {
-      "source": "Eastmoney daily:0.000063",
-      "error": "https://push2his.eastmoney.com/api/qt/stock/kline/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, TimeoutError: timed out, URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+      "source": "Eastmoney daily:0.003003",
+      "error": "scan collection budget exhausted"
+    },
+    {
+      "source": "Eastmoney daily:0.002796",
+      "error": "scan collection budget exhausted"
     },
     {
       "source": "Eastmoney daily:0.000717",
       "error": "scan collection budget exhausted"
     },
     {
-      "source": "Eastmoney daily:1.603466",
-      "error": "https://push2his.eastmoney.com/api/qt/stock/kline/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, TimeoutError: timed out, URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
-    },
-    {
-      "source": "Eastmoney daily:0.002796",
-      "error": "https://push2his.eastmoney.com/api/qt/stock/kline/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, TimeoutError: timed out"
-    },
-    {
-      "source": "Eastmoney daily:0.003003",
-      "error": "https://push2his.eastmoney.com/api/qt/stock/kline/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
-    },
-    {
       "source": "Eastmoney daily:0.300565",
       "error": "scan collection budget exhausted"
-    },
-    {
-      "source": "Eastmoney daily:0.300913",
-      "error": "https://push2his.eastmoney.com/api/qt/stock/kline/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, TimeoutError: timed out"
     },
     {
       "source": "Eastmoney daily:0.002396",
@@ -4507,7 +4507,7 @@
   ],
   "transport_events": [
     {
-      "tested_at": "2026-11-16T14:30:43+08:00",
+      "tested_at": "2026-11-16T14:45:44+08:00",
       "source": "Eastmoney direct",
       "route": "Eastmoney direct",
       "url": "https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=m%3A90%2Bt%3A2&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
@@ -4516,11 +4516,11 @@
       "exception_type": "URLError",
       "success": false,
       "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 0.859,
+      "elapsed_seconds": 1.14,
       "round": 1
     },
     {
-      "tested_at": "2026-11-16T14:30:44+08:00",
+      "tested_at": "2026-11-16T14:45:45+08:00",
       "source": "Investment OS /emq/",
       "route": "Investment OS /emq/",
       "url": "http://127.0.0.1:8080/emq/api/qt/clist/get?pn=1&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=m%3A90%2Bt%3A2&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
@@ -4529,11 +4529,11 @@
       "exception_type": "HTTPError",
       "success": false,
       "error": "HTTP Error 502: Bad Gateway",
-      "elapsed_seconds": 2.817,
+      "elapsed_seconds": 4.279,
       "round": 1
     },
     {
-      "tested_at": "2026-11-16T14:30:51+08:00",
+      "tested_at": "2026-11-16T14:45:54+08:00",
       "source": "Eastmoney direct",
       "route": "Eastmoney direct",
       "url": "https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=m%3A90%2Bt%3A2&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
@@ -4542,11 +4542,11 @@
       "exception_type": "URLError",
       "success": false,
       "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 0.286,
+      "elapsed_seconds": 0.676,
       "round": 2
     },
     {
-      "tested_at": "2026-11-16T14:30:51+08:00",
+      "tested_at": "2026-11-16T14:45:55+08:00",
       "source": "Investment OS /emq/",
       "route": "Investment OS /emq/",
       "url": "http://127.0.0.1:8080/emq/api/qt/clist/get?pn=1&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=m%3A90%2Bt%3A2&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
@@ -4555,11 +4555,127 @@
       "exception_type": "HTTPError",
       "success": false,
       "error": "HTTP Error 502: Bad Gateway",
-      "elapsed_seconds": 1.144,
+      "elapsed_seconds": 2.336,
       "round": 2
     },
     {
-      "tested_at": "2026-11-16T14:30:43+08:00",
+      "tested_at": "2026-11-16T14:45:44+08:00",
+      "source": "Eastmoney direct",
+      "route": "Eastmoney direct",
+      "url": "https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=m%3A90%2Bt%3A3&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
+      "http_status": null,
+      "first_200_bytes": null,
+      "exception_type": "URLError",
+      "success": false,
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
+      "elapsed_seconds": 1.325,
+      "round": 1
+    },
+    {
+      "tested_at": "2026-11-16T14:45:46+08:00",
+      "source": "Investment OS /emq/",
+      "route": "Investment OS /emq/",
+      "url": "http://127.0.0.1:8080/emq/api/qt/clist/get?pn=1&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=m%3A90%2Bt%3A3&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
+      "http_status": 502,
+      "first_200_bytes": "{\"code\":502,\"message\":\"proxy error: <urlopen error [Errno 11001] getaddrinfo failed>\",\"data\":null}",
+      "exception_type": "HTTPError",
+      "success": false,
+      "error": "HTTP Error 502: Bad Gateway",
+      "elapsed_seconds": 3.814,
+      "round": 1
+    },
+    {
+      "tested_at": "2026-11-16T14:45:54+08:00",
+      "source": "Eastmoney direct",
+      "route": "Eastmoney direct",
+      "url": "https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=m%3A90%2Bt%3A3&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
+      "http_status": null,
+      "first_200_bytes": null,
+      "exception_type": "URLError",
+      "success": false,
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
+      "elapsed_seconds": 1.273,
+      "round": 2
+    },
+    {
+      "tested_at": "2026-11-16T14:45:55+08:00",
+      "source": "Investment OS /emq/",
+      "route": "Investment OS /emq/",
+      "url": "http://127.0.0.1:8080/emq/api/qt/clist/get?pn=1&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=m%3A90%2Bt%3A3&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
+      "http_status": 502,
+      "first_200_bytes": "{\"code\":502,\"message\":\"proxy error: <urlopen error [Errno 11001] getaddrinfo failed>\",\"data\":null}",
+      "exception_type": "HTTPError",
+      "success": false,
+      "error": "HTTP Error 502: Bad Gateway",
+      "elapsed_seconds": 1.665,
+      "round": 2
+    },
+    {
+      "tested_at": "2026-11-16T14:45:44+08:00",
+      "source": "Eastmoney direct",
+      "route": "Eastmoney direct",
+      "url": "https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=i%3A1.000001&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
+      "http_status": null,
+      "first_200_bytes": null,
+      "exception_type": "URLError",
+      "success": false,
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
+      "elapsed_seconds": 1.508,
+      "round": 1
+    },
+    {
+      "tested_at": "2026-11-16T14:45:46+08:00",
+      "source": "Investment OS /emq/",
+      "route": "Investment OS /emq/",
+      "url": "http://127.0.0.1:8080/emq/api/qt/clist/get?pn=1&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=i%3A1.000001&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
+      "http_status": 502,
+      "first_200_bytes": "{\"code\":502,\"message\":\"proxy error: <urlopen error [Errno 11001] getaddrinfo failed>\",\"data\":null}",
+      "exception_type": "HTTPError",
+      "success": false,
+      "error": "HTTP Error 502: Bad Gateway",
+      "elapsed_seconds": 3.999,
+      "round": 1
+    },
+    {
+      "tested_at": "2026-11-16T14:45:54+08:00",
+      "source": "Eastmoney direct",
+      "route": "Eastmoney direct",
+      "url": "https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=i%3A1.000001&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
+      "http_status": null,
+      "first_200_bytes": null,
+      "exception_type": "URLError",
+      "success": false,
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
+      "elapsed_seconds": 1.59,
+      "round": 2
+    },
+    {
+      "tested_at": "2026-11-16T14:45:56+08:00",
+      "source": "Investment OS /emq/",
+      "route": "Investment OS /emq/",
+      "url": "http://127.0.0.1:8080/emq/api/qt/clist/get?pn=1&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=i%3A1.000001&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
+      "http_status": 502,
+      "first_200_bytes": "{\"code\":502,\"message\":\"proxy error: <urlopen error [Errno 11001] getaddrinfo failed>\",\"data\":null}",
+      "exception_type": "HTTPError",
+      "success": false,
+      "error": "HTTP Error 502: Bad Gateway",
+      "elapsed_seconds": 1.803,
+      "round": 2
+    },
+    {
+      "tested_at": "2026-11-16T14:45:58+08:00",
+      "source": "Tencent direct",
+      "route": "Tencent direct",
+      "url": "https://qt.gtimg.cn/q=sh000001",
+      "http_status": null,
+      "first_200_bytes": null,
+      "exception_type": "URLError",
+      "success": false,
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
+      "elapsed_seconds": 0.574
+    },
+    {
+      "tested_at": "2026-11-16T14:45:44+08:00",
       "source": "Eastmoney direct",
       "route": "Eastmoney direct",
       "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.000001&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
@@ -4568,11 +4684,37 @@
       "exception_type": "URLError",
       "success": false,
       "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 0.727,
+      "elapsed_seconds": 0.935,
       "round": 1
     },
     {
-      "tested_at": "2026-11-16T14:30:44+08:00",
+      "tested_at": "2026-11-16T14:45:45+08:00",
+      "source": "Investment OS /emhis/",
+      "route": "Investment OS /emhis/",
+      "url": "http://127.0.0.1:8080/emhis/api/qt/stock/kline/get?secid=1.000001&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
+      "http_status": 502,
+      "first_200_bytes": "{\"code\":502,\"message\":\"proxy error: <urlopen error [Errno 11001] getaddrinfo failed>\",\"data\":null}",
+      "exception_type": "HTTPError",
+      "success": false,
+      "error": "HTTP Error 502: Bad Gateway",
+      "elapsed_seconds": 3.84,
+      "round": 1
+    },
+    {
+      "tested_at": "2026-11-16T14:45:53+08:00",
+      "source": "Eastmoney direct",
+      "route": "Eastmoney direct",
+      "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.000001&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
+      "http_status": null,
+      "first_200_bytes": null,
+      "exception_type": "URLError",
+      "success": false,
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
+      "elapsed_seconds": 0.459,
+      "round": 2
+    },
+    {
+      "tested_at": "2026-11-16T14:45:54+08:00",
       "source": "Investment OS /emhis/",
       "route": "Investment OS /emhis/",
       "url": "http://127.0.0.1:8080/emhis/api/qt/stock/kline/get?secid=1.000001&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
@@ -4581,37 +4723,115 @@
       "exception_type": "TimeoutError",
       "success": false,
       "error": "timed out",
-      "elapsed_seconds": 8.787,
-      "round": 1
+      "elapsed_seconds": 9.028,
+      "round": 2
     },
     {
-      "tested_at": "2026-11-16T14:30:57+08:00",
+      "tested_at": "2026-11-16T14:45:57+08:00",
       "source": "Eastmoney direct",
       "route": "Eastmoney direct",
-      "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.000001&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
+      "url": "https://push2.eastmoney.com/api/qt/clist/get?pn=2&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=m%3A90%2Bt%3A3&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
       "http_status": null,
       "first_200_bytes": null,
       "exception_type": "URLError",
       "success": false,
       "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 0.332,
-      "round": 2
+      "elapsed_seconds": 0.607,
+      "round": 1
     },
     {
-      "tested_at": "2026-11-16T14:30:58+08:00",
-      "source": "Investment OS /emhis/",
-      "route": "Investment OS /emhis/",
-      "url": "http://127.0.0.1:8080/emhis/api/qt/stock/kline/get?secid=1.000001&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
+      "tested_at": "2026-11-16T14:45:58+08:00",
+      "source": "Investment OS /emq/",
+      "route": "Investment OS /emq/",
+      "url": "http://127.0.0.1:8080/emq/api/qt/clist/get?pn=2&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=m%3A90%2Bt%3A3&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
       "http_status": 502,
       "first_200_bytes": "{\"code\":502,\"message\":\"proxy error: <urlopen error [Errno 11001] getaddrinfo failed>\",\"data\":null}",
       "exception_type": "HTTPError",
       "success": false,
       "error": "HTTP Error 502: Bad Gateway",
-      "elapsed_seconds": 2.247,
+      "elapsed_seconds": 1.633,
+      "round": 1
+    },
+    {
+      "tested_at": "2026-11-16T14:46:04+08:00",
+      "source": "Eastmoney direct",
+      "route": "Eastmoney direct",
+      "url": "https://push2.eastmoney.com/api/qt/clist/get?pn=2&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=m%3A90%2Bt%3A3&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
+      "http_status": null,
+      "first_200_bytes": null,
+      "exception_type": "URLError",
+      "success": false,
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
+      "elapsed_seconds": 3.065,
       "round": 2
     },
     {
-      "tested_at": "2026-11-16T14:31:00+08:00",
+      "tested_at": "2026-11-16T14:46:07+08:00",
+      "source": "Investment OS /emq/",
+      "route": "Investment OS /emq/",
+      "url": "http://127.0.0.1:8080/emq/api/qt/clist/get?pn=2&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=m%3A90%2Bt%3A3&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
+      "http_status": 502,
+      "first_200_bytes": "{\"code\":502,\"message\":\"proxy error: <urlopen error [Errno 11001] getaddrinfo failed>\",\"data\":null}",
+      "exception_type": "HTTPError",
+      "success": false,
+      "error": "HTTP Error 502: Bad Gateway",
+      "elapsed_seconds": 2.229,
+      "round": 2
+    },
+    {
+      "tested_at": "2026-11-16T14:45:57+08:00",
+      "source": "Eastmoney direct",
+      "route": "Eastmoney direct",
+      "url": "https://push2.eastmoney.com/api/qt/clist/get?pn=2&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=m%3A90%2Bt%3A2&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
+      "http_status": null,
+      "first_200_bytes": null,
+      "exception_type": "URLError",
+      "success": false,
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
+      "elapsed_seconds": 0.494,
+      "round": 1
+    },
+    {
+      "tested_at": "2026-11-16T14:45:58+08:00",
+      "source": "Investment OS /emq/",
+      "route": "Investment OS /emq/",
+      "url": "http://127.0.0.1:8080/emq/api/qt/clist/get?pn=2&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=m%3A90%2Bt%3A2&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
+      "http_status": 502,
+      "first_200_bytes": "{\"code\":502,\"message\":\"proxy error: <urlopen error [Errno 11001] getaddrinfo failed>\",\"data\":null}",
+      "exception_type": "HTTPError",
+      "success": false,
+      "error": "HTTP Error 502: Bad Gateway",
+      "elapsed_seconds": 1.484,
+      "round": 1
+    },
+    {
+      "tested_at": "2026-11-16T14:46:03+08:00",
+      "source": "Eastmoney direct",
+      "route": "Eastmoney direct",
+      "url": "https://push2.eastmoney.com/api/qt/clist/get?pn=2&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=m%3A90%2Bt%3A2&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
+      "http_status": null,
+      "first_200_bytes": null,
+      "exception_type": "URLError",
+      "success": false,
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
+      "elapsed_seconds": 3.655,
+      "round": 2
+    },
+    {
+      "tested_at": "2026-11-16T14:46:07+08:00",
+      "source": "Investment OS /emq/",
+      "route": "Investment OS /emq/",
+      "url": "http://127.0.0.1:8080/emq/api/qt/clist/get?pn=2&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=m%3A90%2Bt%3A2&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
+      "http_status": 502,
+      "first_200_bytes": "{\"code\":502,\"message\":\"proxy error: <urlopen error [Errno 11001] getaddrinfo failed>\",\"data\":null}",
+      "exception_type": "HTTPError",
+      "success": false,
+      "error": "HTTP Error 502: Bad Gateway",
+      "elapsed_seconds": 2.229,
+      "round": 2
+    },
+    {
+      "tested_at": "2026-11-16T14:46:03+08:00",
       "source": "Tencent direct",
       "route": "Tencent direct",
       "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh000001%2Cday%2C%2C%2C90%2Cqfq",
@@ -4620,104 +4840,637 @@
       "exception_type": "URLError",
       "success": false,
       "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 1.204
+      "elapsed_seconds": 11.363
     },
     {
-      "tested_at": "2026-11-16T14:30:43+08:00",
+      "tested_at": "2026-11-16T14:46:10+08:00",
       "source": "Eastmoney direct",
       "route": "Eastmoney direct",
-      "url": "https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=i%3A1.000001&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
+      "url": "https://push2.eastmoney.com/api/qt/clist/get?pn=3&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=m%3A90%2Bt%3A2&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
       "http_status": null,
       "first_200_bytes": null,
       "exception_type": "URLError",
       "success": false,
       "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 1.751,
+      "elapsed_seconds": 0.538,
       "round": 1
     },
     {
-      "tested_at": "2026-11-16T14:30:45+08:00",
+      "tested_at": "2026-11-16T14:46:10+08:00",
       "source": "Investment OS /emq/",
       "route": "Investment OS /emq/",
-      "url": "http://127.0.0.1:8080/emq/api/qt/clist/get?pn=1&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=i%3A1.000001&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
+      "url": "http://127.0.0.1:8080/emq/api/qt/clist/get?pn=3&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=m%3A90%2Bt%3A2&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
       "http_status": null,
       "first_200_bytes": null,
       "exception_type": "TimeoutError",
       "success": false,
       "error": "timed out",
-      "elapsed_seconds": 8.649,
+      "elapsed_seconds": 4.924,
       "round": 1
     },
     {
-      "tested_at": "2026-11-16T14:30:58+08:00",
+      "tested_at": "2026-11-16T14:46:10+08:00",
       "source": "Eastmoney direct",
       "route": "Eastmoney direct",
-      "url": "https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=i%3A1.000001&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
+      "url": "https://push2.eastmoney.com/api/qt/clist/get?pn=3&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=m%3A90%2Bt%3A3&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
       "http_status": null,
       "first_200_bytes": null,
       "exception_type": "URLError",
       "success": false,
       "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 1.314,
-      "round": 2
+      "elapsed_seconds": 0.549,
+      "round": 1
     },
     {
-      "tested_at": "2026-11-16T14:30:59+08:00",
+      "tested_at": "2026-11-16T14:46:10+08:00",
       "source": "Investment OS /emq/",
       "route": "Investment OS /emq/",
-      "url": "http://127.0.0.1:8080/emq/api/qt/clist/get?pn=1&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=i%3A1.000001&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
+      "url": "http://127.0.0.1:8080/emq/api/qt/clist/get?pn=3&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=m%3A90%2Bt%3A3&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
+      "http_status": null,
+      "first_200_bytes": null,
+      "exception_type": "TimeoutError",
+      "success": false,
+      "error": "timed out",
+      "elapsed_seconds": 5.008,
+      "round": 1
+    },
+    {
+      "tested_at": "2026-11-16T14:46:16+08:00",
+      "source": "Eastmoney direct",
+      "route": "Eastmoney direct",
+      "url": "https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1591&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
+      "http_status": null,
+      "first_200_bytes": null,
+      "exception_type": "URLError",
+      "success": false,
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
+      "elapsed_seconds": 0.845,
+      "round": 1
+    },
+    {
+      "tested_at": "2026-11-16T14:46:17+08:00",
+      "source": "Investment OS /emq/",
+      "route": "Investment OS /emq/",
+      "url": "http://127.0.0.1:8080/emq/api/qt/clist/get?pn=1&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1591&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
       "http_status": 502,
       "first_200_bytes": "{\"code\":502,\"message\":\"proxy error: <urlopen error [Errno 11001] getaddrinfo failed>\",\"data\":null}",
       "exception_type": "HTTPError",
       "success": false,
       "error": "HTTP Error 502: Bad Gateway",
-      "elapsed_seconds": 3.97,
-      "round": 2
+      "elapsed_seconds": 2.656,
+      "round": 1
     },
     {
-      "tested_at": "2026-11-16T14:30:43+08:00",
+      "tested_at": "2026-11-16T14:46:24+08:00",
       "source": "Eastmoney direct",
       "route": "Eastmoney direct",
-      "url": "https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=m%3A90%2Bt%3A3&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
+      "url": "https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1591&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
       "http_status": null,
       "first_200_bytes": null,
       "exception_type": "URLError",
       "success": false,
       "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 1.787,
-      "round": 1
+      "elapsed_seconds": 1.333,
+      "round": 2
     },
     {
-      "tested_at": "2026-11-16T14:30:45+08:00",
+      "tested_at": "2026-11-16T14:46:25+08:00",
       "source": "Investment OS /emq/",
       "route": "Investment OS /emq/",
-      "url": "http://127.0.0.1:8080/emq/api/qt/clist/get?pn=1&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=m%3A90%2Bt%3A3&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
+      "url": "http://127.0.0.1:8080/emq/api/qt/clist/get?pn=1&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1591&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
       "http_status": 502,
       "first_200_bytes": "{\"code\":502,\"message\":\"proxy error: <urlopen error [Errno 11001] getaddrinfo failed>\",\"data\":null}",
       "exception_type": "HTTPError",
       "success": false,
       "error": "HTTP Error 502: Bad Gateway",
-      "elapsed_seconds": 8.622,
-      "round": 1
+      "elapsed_seconds": 2.857,
+      "round": 2
     },
     {
-      "tested_at": "2026-11-16T14:30:58+08:00",
+      "tested_at": "2026-11-16T14:46:16+08:00",
       "source": "Eastmoney direct",
       "route": "Eastmoney direct",
-      "url": "https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=m%3A90%2Bt%3A3&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
+      "url": "https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1592&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
       "http_status": null,
       "first_200_bytes": null,
       "exception_type": "URLError",
       "success": false,
       "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 1.267,
+      "elapsed_seconds": 0.932,
+      "round": 1
+    },
+    {
+      "tested_at": "2026-11-16T14:46:17+08:00",
+      "source": "Investment OS /emq/",
+      "route": "Investment OS /emq/",
+      "url": "http://127.0.0.1:8080/emq/api/qt/clist/get?pn=1&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1592&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
+      "http_status": 502,
+      "first_200_bytes": "{\"code\":502,\"message\":\"proxy error: <urlopen error [Errno 11001] getaddrinfo failed>\",\"data\":null}",
+      "exception_type": "HTTPError",
+      "success": false,
+      "error": "HTTP Error 502: Bad Gateway",
+      "elapsed_seconds": 2.683,
+      "round": 1
+    },
+    {
+      "tested_at": "2026-11-16T14:46:24+08:00",
+      "source": "Eastmoney direct",
+      "route": "Eastmoney direct",
+      "url": "https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1592&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
+      "http_status": null,
+      "first_200_bytes": null,
+      "exception_type": "URLError",
+      "success": false,
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
+      "elapsed_seconds": 1.367,
       "round": 2
     },
     {
-      "tested_at": "2026-11-16T14:30:59+08:00",
+      "tested_at": "2026-11-16T14:46:25+08:00",
       "source": "Investment OS /emq/",
       "route": "Investment OS /emq/",
-      "url": "http://127.0.0.1:8080/emq/api/qt/clist/get?pn=1&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=m%3A90%2Bt%3A3&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
+      "url": "http://127.0.0.1:8080/emq/api/qt/clist/get?pn=1&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1592&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
+      "http_status": 502,
+      "first_200_bytes": "{\"code\":502,\"message\":\"proxy error: <urlopen error [Errno 11001] getaddrinfo failed>\",\"data\":null}",
+      "exception_type": "HTTPError",
+      "success": false,
+      "error": "HTTP Error 502: Bad Gateway",
+      "elapsed_seconds": 3.074,
+      "round": 2
+    },
+    {
+      "tested_at": "2026-11-16T14:46:16+08:00",
+      "source": "Eastmoney direct",
+      "route": "Eastmoney direct",
+      "url": "https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1378&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
+      "http_status": null,
+      "first_200_bytes": null,
+      "exception_type": "URLError",
+      "success": false,
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
+      "elapsed_seconds": 1.245,
+      "round": 1
+    },
+    {
+      "tested_at": "2026-11-16T14:46:17+08:00",
+      "source": "Investment OS /emq/",
+      "route": "Investment OS /emq/",
+      "url": "http://127.0.0.1:8080/emq/api/qt/clist/get?pn=1&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1378&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
+      "http_status": 502,
+      "first_200_bytes": "{\"code\":502,\"message\":\"proxy error: <urlopen error [Errno 11001] getaddrinfo failed>\",\"data\":null}",
+      "exception_type": "HTTPError",
+      "success": false,
+      "error": "HTTP Error 502: Bad Gateway",
+      "elapsed_seconds": 2.394,
+      "round": 1
+    },
+    {
+      "tested_at": "2026-11-16T14:46:24+08:00",
+      "source": "Eastmoney direct",
+      "route": "Eastmoney direct",
+      "url": "https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1378&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
+      "http_status": null,
+      "first_200_bytes": null,
+      "exception_type": "URLError",
+      "success": false,
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
+      "elapsed_seconds": 2.049,
+      "round": 2
+    },
+    {
+      "tested_at": "2026-11-16T14:46:26+08:00",
+      "source": "Investment OS /emq/",
+      "route": "Investment OS /emq/",
+      "url": "http://127.0.0.1:8080/emq/api/qt/clist/get?pn=1&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1378&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
+      "http_status": null,
+      "first_200_bytes": null,
+      "exception_type": "TimeoutError",
+      "success": false,
+      "error": "timed out",
+      "elapsed_seconds": 8.728,
+      "round": 2
+    },
+    {
+      "tested_at": "2026-11-16T14:46:16+08:00",
+      "source": "Eastmoney direct",
+      "route": "Eastmoney direct",
+      "url": "https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1295&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
+      "http_status": null,
+      "first_200_bytes": null,
+      "exception_type": "URLError",
+      "success": false,
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
+      "elapsed_seconds": 1.565,
+      "round": 1
+    },
+    {
+      "tested_at": "2026-11-16T14:46:17+08:00",
+      "source": "Investment OS /emq/",
+      "route": "Investment OS /emq/",
+      "url": "http://127.0.0.1:8080/emq/api/qt/clist/get?pn=1&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1295&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
+      "http_status": 502,
+      "first_200_bytes": "{\"code\":502,\"message\":\"proxy error: <urlopen error [Errno 11001] getaddrinfo failed>\",\"data\":null}",
+      "exception_type": "HTTPError",
+      "success": false,
+      "error": "HTTP Error 502: Bad Gateway",
+      "elapsed_seconds": 2.572,
+      "round": 1
+    },
+    {
+      "tested_at": "2026-11-16T14:46:24+08:00",
+      "source": "Eastmoney direct",
+      "route": "Eastmoney direct",
+      "url": "https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1295&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
+      "http_status": null,
+      "first_200_bytes": null,
+      "exception_type": "URLError",
+      "success": false,
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
+      "elapsed_seconds": 2.125,
+      "round": 2
+    },
+    {
+      "tested_at": "2026-11-16T14:46:26+08:00",
+      "source": "Investment OS /emq/",
+      "route": "Investment OS /emq/",
+      "url": "http://127.0.0.1:8080/emq/api/qt/clist/get?pn=1&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1295&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
+      "http_status": null,
+      "first_200_bytes": null,
+      "exception_type": "TimeoutError",
+      "success": false,
+      "error": "timed out",
+      "elapsed_seconds": 8.727,
+      "round": 2
+    },
+    {
+      "tested_at": "2026-11-16T14:46:28+08:00",
+      "source": "Eastmoney direct",
+      "route": "Eastmoney direct",
+      "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=90.BK1591&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
+      "http_status": null,
+      "first_200_bytes": null,
+      "exception_type": "URLError",
+      "success": false,
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
+      "elapsed_seconds": 11.412,
+      "round": 1
+    },
+    {
+      "tested_at": "2026-11-16T14:46:40+08:00",
+      "source": "Investment OS /emhis/",
+      "route": "Investment OS /emhis/",
+      "url": "http://127.0.0.1:8080/emhis/api/qt/stock/kline/get?secid=90.BK1591&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
+      "http_status": 502,
+      "first_200_bytes": "{\"code\":502,\"message\":\"proxy error: <urlopen error [Errno 11001] getaddrinfo failed>\",\"data\":null}",
+      "exception_type": "HTTPError",
+      "success": false,
+      "error": "HTTP Error 502: Bad Gateway",
+      "elapsed_seconds": 3.411,
+      "round": 1
+    },
+    {
+      "tested_at": "2026-11-16T14:46:48+08:00",
+      "source": "Eastmoney direct",
+      "route": "Eastmoney direct",
+      "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=90.BK1591&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
+      "http_status": null,
+      "first_200_bytes": null,
+      "exception_type": "URLError",
+      "success": false,
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
+      "elapsed_seconds": 0.562,
+      "round": 2
+    },
+    {
+      "tested_at": "2026-11-16T14:46:48+08:00",
+      "source": "Investment OS /emhis/",
+      "route": "Investment OS /emhis/",
+      "url": "http://127.0.0.1:8080/emhis/api/qt/stock/kline/get?secid=90.BK1591&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
+      "http_status": 502,
+      "first_200_bytes": "{\"code\":502,\"message\":\"proxy error: <urlopen error [Errno 11001] getaddrinfo failed>\",\"data\":null}",
+      "exception_type": "HTTPError",
+      "success": false,
+      "error": "HTTP Error 502: Bad Gateway",
+      "elapsed_seconds": 2.118,
+      "round": 2
+    },
+    {
+      "tested_at": "2026-11-16T14:46:29+08:00",
+      "source": "Eastmoney direct",
+      "route": "Eastmoney direct",
+      "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=90.BK1592&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
+      "http_status": null,
+      "first_200_bytes": null,
+      "exception_type": "URLError",
+      "success": false,
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
+      "elapsed_seconds": 11.029,
+      "round": 1
+    },
+    {
+      "tested_at": "2026-11-16T14:46:40+08:00",
+      "source": "Investment OS /emhis/",
+      "route": "Investment OS /emhis/",
+      "url": "http://127.0.0.1:8080/emhis/api/qt/stock/kline/get?secid=90.BK1592&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
+      "http_status": 502,
+      "first_200_bytes": "{\"code\":502,\"message\":\"proxy error: <urlopen error [Errno 11001] getaddrinfo failed>\",\"data\":null}",
+      "exception_type": "HTTPError",
+      "success": false,
+      "error": "HTTP Error 502: Bad Gateway",
+      "elapsed_seconds": 4.106,
+      "round": 1
+    },
+    {
+      "tested_at": "2026-11-16T14:46:48+08:00",
+      "source": "Eastmoney direct",
+      "route": "Eastmoney direct",
+      "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=90.BK1592&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
+      "http_status": null,
+      "first_200_bytes": null,
+      "exception_type": "URLError",
+      "success": false,
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
+      "elapsed_seconds": 0.72,
+      "round": 2
+    },
+    {
+      "tested_at": "2026-11-16T14:46:49+08:00",
+      "source": "Investment OS /emhis/",
+      "route": "Investment OS /emhis/",
+      "url": "http://127.0.0.1:8080/emhis/api/qt/stock/kline/get?secid=90.BK1592&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
+      "http_status": 502,
+      "first_200_bytes": "{\"code\":502,\"message\":\"proxy error: <urlopen error [Errno 11001] getaddrinfo failed>\",\"data\":null}",
+      "exception_type": "HTTPError",
+      "success": false,
+      "error": "HTTP Error 502: Bad Gateway",
+      "elapsed_seconds": 2.88,
+      "round": 2
+    },
+    {
+      "tested_at": "2026-11-16T14:46:35+08:00",
+      "source": "Eastmoney direct",
+      "route": "Eastmoney direct",
+      "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=90.BK1295&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
+      "http_status": null,
+      "first_200_bytes": null,
+      "exception_type": "URLError",
+      "success": false,
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
+      "elapsed_seconds": 4.733,
+      "round": 1
+    },
+    {
+      "tested_at": "2026-11-16T14:46:40+08:00",
+      "source": "Investment OS /emhis/",
+      "route": "Investment OS /emhis/",
+      "url": "http://127.0.0.1:8080/emhis/api/qt/stock/kline/get?secid=90.BK1295&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
+      "http_status": 502,
+      "first_200_bytes": "{\"code\":502,\"message\":\"proxy error: <urlopen error [Errno 11001] getaddrinfo failed>\",\"data\":null}",
+      "exception_type": "HTTPError",
+      "success": false,
+      "error": "HTTP Error 502: Bad Gateway",
+      "elapsed_seconds": 3.807,
+      "round": 1
+    },
+    {
+      "tested_at": "2026-11-16T14:46:48+08:00",
+      "source": "Eastmoney direct",
+      "route": "Eastmoney direct",
+      "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=90.BK1295&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
+      "http_status": null,
+      "first_200_bytes": null,
+      "exception_type": "URLError",
+      "success": false,
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
+      "elapsed_seconds": 0.779,
+      "round": 2
+    },
+    {
+      "tested_at": "2026-11-16T14:46:49+08:00",
+      "source": "Investment OS /emhis/",
+      "route": "Investment OS /emhis/",
+      "url": "http://127.0.0.1:8080/emhis/api/qt/stock/kline/get?secid=90.BK1295&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
+      "http_status": 502,
+      "first_200_bytes": "{\"code\":502,\"message\":\"proxy error: <urlopen error [Errno 11001] getaddrinfo failed>\",\"data\":null}",
+      "exception_type": "HTTPError",
+      "success": false,
+      "error": "HTTP Error 502: Bad Gateway",
+      "elapsed_seconds": 3.374,
+      "round": 2
+    },
+    {
+      "tested_at": "2026-11-16T14:46:35+08:00",
+      "source": "Eastmoney direct",
+      "route": "Eastmoney direct",
+      "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=90.BK1378&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
+      "http_status": null,
+      "first_200_bytes": null,
+      "exception_type": "URLError",
+      "success": false,
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
+      "elapsed_seconds": 4.71,
+      "round": 1
+    },
+    {
+      "tested_at": "2026-11-16T14:46:40+08:00",
+      "source": "Investment OS /emhis/",
+      "route": "Investment OS /emhis/",
+      "url": "http://127.0.0.1:8080/emhis/api/qt/stock/kline/get?secid=90.BK1378&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
+      "http_status": 502,
+      "first_200_bytes": "{\"code\":502,\"message\":\"proxy error: <urlopen error [Errno 11001] getaddrinfo failed>\",\"data\":null}",
+      "exception_type": "HTTPError",
+      "success": false,
+      "error": "HTTP Error 502: Bad Gateway",
+      "elapsed_seconds": 4.114,
+      "round": 1
+    },
+    {
+      "tested_at": "2026-11-16T14:46:48+08:00",
+      "source": "Eastmoney direct",
+      "route": "Eastmoney direct",
+      "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=90.BK1378&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
+      "http_status": null,
+      "first_200_bytes": null,
+      "exception_type": "URLError",
+      "success": false,
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
+      "elapsed_seconds": 1.17,
+      "round": 2
+    },
+    {
+      "tested_at": "2026-11-16T14:46:50+08:00",
+      "source": "Investment OS /emhis/",
+      "route": "Investment OS /emhis/",
+      "url": "http://127.0.0.1:8080/emhis/api/qt/stock/kline/get?secid=90.BK1378&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
+      "http_status": 502,
+      "first_200_bytes": "{\"code\":502,\"message\":\"proxy error: <urlopen error [Errno 11001] getaddrinfo failed>\",\"data\":null}",
+      "exception_type": "HTTPError",
+      "success": false,
+      "error": "HTTP Error 502: Bad Gateway",
+      "elapsed_seconds": 2.537,
+      "round": 2
+    },
+    {
+      "tested_at": "2026-11-16T14:46:50+08:00",
+      "source": "Eastmoney direct",
+      "route": "Eastmoney direct",
+      "url": "https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1369&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
+      "http_status": null,
+      "first_200_bytes": null,
+      "exception_type": "URLError",
+      "success": false,
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
+      "elapsed_seconds": 0.339,
+      "round": 1
+    },
+    {
+      "tested_at": "2026-11-16T14:46:51+08:00",
+      "source": "Investment OS /emq/",
+      "route": "Investment OS /emq/",
+      "url": "http://127.0.0.1:8080/emq/api/qt/clist/get?pn=1&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1369&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
+      "http_status": 502,
+      "first_200_bytes": "{\"code\":502,\"message\":\"proxy error: <urlopen error [Errno 11001] getaddrinfo failed>\",\"data\":null}",
+      "exception_type": "HTTPError",
+      "success": false,
+      "error": "HTTP Error 502: Bad Gateway",
+      "elapsed_seconds": 2.053,
+      "round": 1
+    },
+    {
+      "tested_at": "2026-11-16T14:46:52+08:00",
+      "source": "Eastmoney direct",
+      "route": "Eastmoney direct",
+      "url": "https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1340&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
+      "http_status": null,
+      "first_200_bytes": null,
+      "exception_type": "URLError",
+      "success": false,
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
+      "elapsed_seconds": 0.363,
+      "round": 1
+    },
+    {
+      "tested_at": "2026-11-16T14:46:52+08:00",
+      "source": "Investment OS /emq/",
+      "route": "Investment OS /emq/",
+      "url": "http://127.0.0.1:8080/emq/api/qt/clist/get?pn=1&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1340&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
+      "http_status": null,
+      "first_200_bytes": null,
+      "exception_type": "TimeoutError",
+      "success": false,
+      "error": "timed out",
+      "elapsed_seconds": 2.095,
+      "round": 1
+    },
+    {
+      "tested_at": "2026-11-16T14:46:52+08:00",
+      "source": "Eastmoney direct",
+      "route": "Eastmoney direct",
+      "url": "https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1536&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
+      "http_status": null,
+      "first_200_bytes": null,
+      "exception_type": "URLError",
+      "success": false,
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
+      "elapsed_seconds": 12.05,
+      "round": 1
+    },
+    {
+      "tested_at": "2026-11-16T14:46:52+08:00",
+      "source": "Eastmoney direct",
+      "route": "Eastmoney direct",
+      "url": "https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1327&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
+      "http_status": null,
+      "first_200_bytes": null,
+      "exception_type": "URLError",
+      "success": false,
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
+      "elapsed_seconds": 12.049,
+      "round": 1
+    },
+    {
+      "tested_at": "2026-11-16T14:46:53+08:00",
+      "source": "Eastmoney direct",
+      "route": "Eastmoney direct",
+      "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=90.BK1369&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
+      "http_status": null,
+      "first_200_bytes": null,
+      "exception_type": "URLError",
+      "success": false,
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
+      "elapsed_seconds": 11.479,
+      "round": 1
+    },
+    {
+      "tested_at": "2026-11-16T14:47:05+08:00",
+      "source": "Eastmoney direct",
+      "route": "Eastmoney direct",
+      "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.000063&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
+      "http_status": null,
+      "first_200_bytes": null,
+      "exception_type": "URLError",
+      "success": false,
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
+      "elapsed_seconds": 1.7,
+      "round": 1
+    },
+    {
+      "tested_at": "2026-11-16T14:47:07+08:00",
+      "source": "Investment OS /emhis/",
+      "route": "Investment OS /emhis/",
+      "url": "http://127.0.0.1:8080/emhis/api/qt/stock/kline/get?secid=0.000063&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
+      "http_status": null,
+      "first_200_bytes": null,
+      "exception_type": "TimeoutError",
+      "success": false,
+      "error": "timed out",
+      "elapsed_seconds": 9.762,
+      "round": 1
+    },
+    {
+      "tested_at": "2026-11-16T14:47:05+08:00",
+      "source": "Eastmoney direct",
+      "route": "Eastmoney direct",
+      "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.920163&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
+      "http_status": null,
+      "first_200_bytes": null,
+      "exception_type": "URLError",
+      "success": false,
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
+      "elapsed_seconds": 1.571,
+      "round": 1
+    },
+    {
+      "tested_at": "2026-11-16T14:47:06+08:00",
+      "source": "Investment OS /emhis/",
+      "route": "Investment OS /emhis/",
+      "url": "http://127.0.0.1:8080/emhis/api/qt/stock/kline/get?secid=0.920163&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
+      "http_status": 502,
+      "first_200_bytes": "{\"code\":502,\"message\":\"proxy error: <urlopen error [Errno 11001] getaddrinfo failed>\",\"data\":null}",
+      "exception_type": "HTTPError",
+      "success": false,
+      "error": "HTTP Error 502: Bad Gateway",
+      "elapsed_seconds": 5.405,
+      "round": 1
+    },
+    {
+      "tested_at": "2026-11-16T14:47:16+08:00",
+      "source": "Eastmoney direct",
+      "route": "Eastmoney direct",
+      "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.920163&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
+      "http_status": null,
+      "first_200_bytes": null,
+      "exception_type": "URLError",
+      "success": false,
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
+      "elapsed_seconds": 1.406,
+      "round": 2
+    },
+    {
+      "tested_at": "2026-11-16T14:47:17+08:00",
+      "source": "Investment OS /emhis/",
+      "route": "Investment OS /emhis/",
+      "url": "http://127.0.0.1:8080/emhis/api/qt/stock/kline/get?secid=0.920163&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
       "http_status": 502,
       "first_200_bytes": "{\"code\":502,\"message\":\"proxy error: <urlopen error [Errno 11001] getaddrinfo failed>\",\"data\":null}",
       "exception_type": "HTTPError",
@@ -4727,617 +5480,59 @@
       "round": 2
     },
     {
-      "tested_at": "2026-11-16T14:30:52+08:00",
+      "tested_at": "2026-11-16T14:47:05+08:00",
       "source": "Eastmoney direct",
       "route": "Eastmoney direct",
-      "url": "https://push2.eastmoney.com/api/qt/clist/get?pn=2&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=m%3A90%2Bt%3A2&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
+      "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.688182&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
       "http_status": null,
       "first_200_bytes": null,
       "exception_type": "URLError",
       "success": false,
       "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 0.367,
+      "elapsed_seconds": 1.9,
       "round": 1
     },
     {
-      "tested_at": "2026-11-16T14:30:53+08:00",
-      "source": "Investment OS /emq/",
-      "route": "Investment OS /emq/",
-      "url": "http://127.0.0.1:8080/emq/api/qt/clist/get?pn=2&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=m%3A90%2Bt%3A2&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
-      "http_status": 502,
-      "first_200_bytes": "{\"code\":502,\"message\":\"proxy error: <urlopen error [Errno 11001] getaddrinfo failed>\",\"data\":null}",
-      "exception_type": "HTTPError",
-      "success": false,
-      "error": "HTTP Error 502: Bad Gateway",
-      "elapsed_seconds": 1.534,
-      "round": 1
-    },
-    {
-      "tested_at": "2026-11-16T14:30:58+08:00",
-      "source": "Eastmoney direct",
-      "route": "Eastmoney direct",
-      "url": "https://push2.eastmoney.com/api/qt/clist/get?pn=2&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=m%3A90%2Bt%3A2&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "URLError",
-      "success": false,
-      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 0.934,
-      "round": 2
-    },
-    {
-      "tested_at": "2026-11-16T14:31:00+08:00",
-      "source": "Investment OS /emq/",
-      "route": "Investment OS /emq/",
-      "url": "http://127.0.0.1:8080/emq/api/qt/clist/get?pn=2&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=m%3A90%2Bt%3A2&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
-      "http_status": 502,
-      "first_200_bytes": "{\"code\":502,\"message\":\"proxy error: <urlopen error [Errno 11001] getaddrinfo failed>\",\"data\":null}",
-      "exception_type": "HTTPError",
-      "success": false,
-      "error": "HTTP Error 502: Bad Gateway",
-      "elapsed_seconds": 3.689,
-      "round": 2
-    },
-    {
-      "tested_at": "2026-11-16T14:31:03+08:00",
-      "source": "Tencent direct",
-      "route": "Tencent direct",
-      "url": "https://qt.gtimg.cn/q=sh000001",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "URLError",
-      "success": false,
-      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 0.863
-    },
-    {
-      "tested_at": "2026-11-16T14:31:03+08:00",
-      "source": "Eastmoney direct",
-      "route": "Eastmoney direct",
-      "url": "https://push2.eastmoney.com/api/qt/clist/get?pn=3&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=m%3A90%2Bt%3A2&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "URLError",
-      "success": false,
-      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 0.776,
-      "round": 1
-    },
-    {
-      "tested_at": "2026-11-16T14:31:04+08:00",
-      "source": "Investment OS /emq/",
-      "route": "Investment OS /emq/",
-      "url": "http://127.0.0.1:8080/emq/api/qt/clist/get?pn=3&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=m%3A90%2Bt%3A2&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
-      "http_status": 502,
-      "first_200_bytes": "{\"code\":502,\"message\":\"proxy error: <urlopen error [Errno 11001] getaddrinfo failed>\",\"data\":null}",
-      "exception_type": "HTTPError",
-      "success": false,
-      "error": "HTTP Error 502: Bad Gateway",
-      "elapsed_seconds": 2.583,
-      "round": 1
-    },
-    {
-      "tested_at": "2026-11-16T14:31:11+08:00",
-      "source": "Eastmoney direct",
-      "route": "Eastmoney direct",
-      "url": "https://push2.eastmoney.com/api/qt/clist/get?pn=3&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=m%3A90%2Bt%3A2&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "URLError",
-      "success": false,
-      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 5.692,
-      "round": 2
-    },
-    {
-      "tested_at": "2026-11-16T14:31:03+08:00",
-      "source": "Eastmoney direct",
-      "route": "Eastmoney direct",
-      "url": "https://push2.eastmoney.com/api/qt/clist/get?pn=2&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=m%3A90%2Bt%3A3&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "URLError",
-      "success": false,
-      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 0.85,
-      "round": 1
-    },
-    {
-      "tested_at": "2026-11-16T14:31:04+08:00",
-      "source": "Investment OS /emq/",
-      "route": "Investment OS /emq/",
-      "url": "http://127.0.0.1:8080/emq/api/qt/clist/get?pn=2&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=m%3A90%2Bt%3A3&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
-      "http_status": 502,
-      "first_200_bytes": "{\"code\":502,\"message\":\"proxy error: <urlopen error [Errno 11001] getaddrinfo failed>\",\"data\":null}",
-      "exception_type": "HTTPError",
-      "success": false,
-      "error": "HTTP Error 502: Bad Gateway",
-      "elapsed_seconds": 2.51,
-      "round": 1
-    },
-    {
-      "tested_at": "2026-11-16T14:31:11+08:00",
-      "source": "Eastmoney direct",
-      "route": "Eastmoney direct",
-      "url": "https://push2.eastmoney.com/api/qt/clist/get?pn=2&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=m%3A90%2Bt%3A3&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "URLError",
-      "success": false,
-      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 5.629,
-      "round": 2
-    },
-    {
-      "tested_at": "2026-11-16T14:31:17+08:00",
-      "source": "Eastmoney direct",
-      "route": "Eastmoney direct",
-      "url": "https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1591&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "URLError",
-      "success": false,
-      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 0.982,
-      "round": 1
-    },
-    {
-      "tested_at": "2026-11-16T14:31:18+08:00",
-      "source": "Investment OS /emq/",
-      "route": "Investment OS /emq/",
-      "url": "http://127.0.0.1:8080/emq/api/qt/clist/get?pn=1&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1591&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
-      "http_status": 502,
-      "first_200_bytes": "{\"code\":502,\"message\":\"proxy error: <urlopen error [Errno 11001] getaddrinfo failed>\",\"data\":null}",
-      "exception_type": "HTTPError",
-      "success": false,
-      "error": "HTTP Error 502: Bad Gateway",
-      "elapsed_seconds": 3.656,
-      "round": 1
-    },
-    {
-      "tested_at": "2026-11-16T14:31:26+08:00",
-      "source": "Eastmoney direct",
-      "route": "Eastmoney direct",
-      "url": "https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1591&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "URLError",
-      "success": false,
-      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 0.672,
-      "round": 2
-    },
-    {
-      "tested_at": "2026-11-16T14:31:27+08:00",
-      "source": "Investment OS /emq/",
-      "route": "Investment OS /emq/",
-      "url": "http://127.0.0.1:8080/emq/api/qt/clist/get?pn=1&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1591&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "TimeoutError",
-      "success": false,
-      "error": "timed out",
-      "elapsed_seconds": 8.942,
-      "round": 2
-    },
-    {
-      "tested_at": "2026-11-16T14:31:17+08:00",
-      "source": "Eastmoney direct",
-      "route": "Eastmoney direct",
-      "url": "https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1592&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "URLError",
-      "success": false,
-      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 0.994,
-      "round": 1
-    },
-    {
-      "tested_at": "2026-11-16T14:31:19+08:00",
-      "source": "Investment OS /emq/",
-      "route": "Investment OS /emq/",
-      "url": "http://127.0.0.1:8080/emq/api/qt/clist/get?pn=1&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1592&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
-      "http_status": 502,
-      "first_200_bytes": "{\"code\":502,\"message\":\"proxy error: <urlopen error [Errno 11001] getaddrinfo failed>\",\"data\":null}",
-      "exception_type": "HTTPError",
-      "success": false,
-      "error": "HTTP Error 502: Bad Gateway",
-      "elapsed_seconds": 3.376,
-      "round": 1
-    },
-    {
-      "tested_at": "2026-11-16T14:31:26+08:00",
-      "source": "Eastmoney direct",
-      "route": "Eastmoney direct",
-      "url": "https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1592&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "URLError",
-      "success": false,
-      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 0.69,
-      "round": 2
-    },
-    {
-      "tested_at": "2026-11-16T14:31:27+08:00",
-      "source": "Investment OS /emq/",
-      "route": "Investment OS /emq/",
-      "url": "http://127.0.0.1:8080/emq/api/qt/clist/get?pn=1&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1592&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "TimeoutError",
-      "success": false,
-      "error": "timed out",
-      "elapsed_seconds": 8.948,
-      "round": 2
-    },
-    {
-      "tested_at": "2026-11-16T14:31:17+08:00",
-      "source": "Eastmoney direct",
-      "route": "Eastmoney direct",
-      "url": "https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1295&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "URLError",
-      "success": false,
-      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 1.686,
-      "round": 1
-    },
-    {
-      "tested_at": "2026-11-16T14:31:19+08:00",
-      "source": "Investment OS /emq/",
-      "route": "Investment OS /emq/",
-      "url": "http://127.0.0.1:8080/emq/api/qt/clist/get?pn=1&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1295&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
-      "http_status": 502,
-      "first_200_bytes": "{\"code\":502,\"message\":\"proxy error: <urlopen error [Errno 11001] getaddrinfo failed>\",\"data\":null}",
-      "exception_type": "HTTPError",
-      "success": false,
-      "error": "HTTP Error 502: Bad Gateway",
-      "elapsed_seconds": 2.889,
-      "round": 1
-    },
-    {
-      "tested_at": "2026-11-16T14:31:26+08:00",
-      "source": "Eastmoney direct",
-      "route": "Eastmoney direct",
-      "url": "https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1295&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "URLError",
-      "success": false,
-      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 1.137,
-      "round": 2
-    },
-    {
-      "tested_at": "2026-11-16T14:31:28+08:00",
-      "source": "Investment OS /emq/",
-      "route": "Investment OS /emq/",
-      "url": "http://127.0.0.1:8080/emq/api/qt/clist/get?pn=1&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1295&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "TimeoutError",
-      "success": false,
-      "error": "timed out",
-      "elapsed_seconds": 8.86,
-      "round": 2
-    },
-    {
-      "tested_at": "2026-11-16T14:31:17+08:00",
-      "source": "Eastmoney direct",
-      "route": "Eastmoney direct",
-      "url": "https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1378&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "URLError",
-      "success": false,
-      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 2.293,
-      "round": 1
-    },
-    {
-      "tested_at": "2026-11-16T14:31:20+08:00",
-      "source": "Investment OS /emq/",
-      "route": "Investment OS /emq/",
-      "url": "http://127.0.0.1:8080/emq/api/qt/clist/get?pn=1&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1378&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
-      "http_status": 502,
-      "first_200_bytes": "{\"code\":502,\"message\":\"proxy error: <urlopen error [Errno 11001] getaddrinfo failed>\",\"data\":null}",
-      "exception_type": "HTTPError",
-      "success": false,
-      "error": "HTTP Error 502: Bad Gateway",
-      "elapsed_seconds": 2.942,
-      "round": 1
-    },
-    {
-      "tested_at": "2026-11-16T14:31:27+08:00",
-      "source": "Eastmoney direct",
-      "route": "Eastmoney direct",
-      "url": "https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1378&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "URLError",
-      "success": false,
-      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 1.061,
-      "round": 2
-    },
-    {
-      "tested_at": "2026-11-16T14:31:28+08:00",
-      "source": "Investment OS /emq/",
-      "route": "Investment OS /emq/",
-      "url": "http://127.0.0.1:8080/emq/api/qt/clist/get?pn=1&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1378&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "TimeoutError",
-      "success": false,
-      "error": "timed out",
-      "elapsed_seconds": 8.481,
-      "round": 2
-    },
-    {
-      "tested_at": "2026-11-16T14:31:37+08:00",
-      "source": "Eastmoney direct",
-      "route": "Eastmoney direct",
-      "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=90.BK1295&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "URLError",
-      "success": false,
-      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 11.628,
-      "round": 1
-    },
-    {
-      "tested_at": "2026-11-16T14:31:49+08:00",
+      "tested_at": "2026-11-16T14:47:07+08:00",
       "source": "Investment OS /emhis/",
       "route": "Investment OS /emhis/",
-      "url": "http://127.0.0.1:8080/emhis/api/qt/stock/kline/get?secid=90.BK1295&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
+      "url": "http://127.0.0.1:8080/emhis/api/qt/stock/kline/get?secid=1.688182&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
       "http_status": 502,
       "first_200_bytes": "{\"code\":502,\"message\":\"proxy error: <urlopen error [Errno 11001] getaddrinfo failed>\",\"data\":null}",
       "exception_type": "HTTPError",
       "success": false,
       "error": "HTTP Error 502: Bad Gateway",
-      "elapsed_seconds": 2.848,
+      "elapsed_seconds": 4.595,
       "round": 1
     },
     {
-      "tested_at": "2026-11-16T14:31:37+08:00",
+      "tested_at": "2026-11-16T14:47:16+08:00",
       "source": "Eastmoney direct",
       "route": "Eastmoney direct",
-      "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=90.BK1378&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
+      "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.688182&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
       "http_status": null,
       "first_200_bytes": null,
       "exception_type": "URLError",
       "success": false,
       "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 11.434,
-      "round": 1
+      "elapsed_seconds": 1.04,
+      "round": 2
     },
     {
-      "tested_at": "2026-11-16T14:31:49+08:00",
+      "tested_at": "2026-11-16T14:47:18+08:00",
       "source": "Investment OS /emhis/",
       "route": "Investment OS /emhis/",
-      "url": "http://127.0.0.1:8080/emhis/api/qt/stock/kline/get?secid=90.BK1378&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
-      "http_status": 502,
-      "first_200_bytes": "{\"code\":502,\"message\":\"proxy error: <urlopen error [Errno 11001] getaddrinfo failed>\",\"data\":null}",
-      "exception_type": "HTTPError",
-      "success": false,
-      "error": "HTTP Error 502: Bad Gateway",
-      "elapsed_seconds": 3.181,
-      "round": 1
-    },
-    {
-      "tested_at": "2026-11-16T14:31:36+08:00",
-      "source": "Eastmoney direct",
-      "route": "Eastmoney direct",
-      "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=90.BK1591&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "URLError",
-      "success": false,
-      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 0.412,
-      "round": 1
-    },
-    {
-      "tested_at": "2026-11-16T14:31:36+08:00",
-      "source": "Investment OS /emhis/",
-      "route": "Investment OS /emhis/",
-      "url": "http://127.0.0.1:8080/emhis/api/qt/stock/kline/get?secid=90.BK1591&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
+      "url": "http://127.0.0.1:8080/emhis/api/qt/stock/kline/get?secid=1.688182&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
       "http_status": null,
       "first_200_bytes": null,
       "exception_type": "TimeoutError",
       "success": false,
       "error": "timed out",
-      "elapsed_seconds": 8.735,
-      "round": 1
-    },
-    {
-      "tested_at": "2026-11-16T14:31:50+08:00",
-      "source": "Eastmoney direct",
-      "route": "Eastmoney direct",
-      "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=90.BK1591&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "URLError",
-      "success": false,
-      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 0.419,
+      "elapsed_seconds": 4.94,
       "round": 2
     },
     {
-      "tested_at": "2026-11-16T14:31:50+08:00",
-      "source": "Investment OS /emhis/",
-      "route": "Investment OS /emhis/",
-      "url": "http://127.0.0.1:8080/emhis/api/qt/stock/kline/get?secid=90.BK1591&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
-      "http_status": 502,
-      "first_200_bytes": "{\"code\":502,\"message\":\"proxy error: <urlopen error [Errno 11001] getaddrinfo failed>\",\"data\":null}",
-      "exception_type": "HTTPError",
-      "success": false,
-      "error": "HTTP Error 502: Bad Gateway",
-      "elapsed_seconds": 2.872,
-      "round": 2
-    },
-    {
-      "tested_at": "2026-11-16T14:31:36+08:00",
-      "source": "Eastmoney direct",
-      "route": "Eastmoney direct",
-      "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=90.BK1592&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "URLError",
-      "success": false,
-      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 0.594,
-      "round": 1
-    },
-    {
-      "tested_at": "2026-11-16T14:31:37+08:00",
-      "source": "Investment OS /emhis/",
-      "route": "Investment OS /emhis/",
-      "url": "http://127.0.0.1:8080/emhis/api/qt/stock/kline/get?secid=90.BK1592&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "TimeoutError",
-      "success": false,
-      "error": "timed out",
-      "elapsed_seconds": 8.977,
-      "round": 1
-    },
-    {
-      "tested_at": "2026-11-16T14:31:50+08:00",
-      "source": "Eastmoney direct",
-      "route": "Eastmoney direct",
-      "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=90.BK1592&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "URLError",
-      "success": false,
-      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 0.392,
-      "round": 2
-    },
-    {
-      "tested_at": "2026-11-16T14:31:51+08:00",
-      "source": "Investment OS /emhis/",
-      "route": "Investment OS /emhis/",
-      "url": "http://127.0.0.1:8080/emhis/api/qt/stock/kline/get?secid=90.BK1592&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
-      "http_status": 502,
-      "first_200_bytes": "{\"code\":502,\"message\":\"proxy error: <urlopen error [Errno 11001] getaddrinfo failed>\",\"data\":null}",
-      "exception_type": "HTTPError",
-      "success": false,
-      "error": "HTTP Error 502: Bad Gateway",
-      "elapsed_seconds": 2.15,
-      "round": 2
-    },
-    {
-      "tested_at": "2026-11-16T14:31:52+08:00",
-      "source": "Eastmoney direct",
-      "route": "Eastmoney direct",
-      "url": "https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1340&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "URLError",
-      "success": false,
-      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 0.698,
-      "round": 1
-    },
-    {
-      "tested_at": "2026-11-16T14:31:52+08:00",
-      "source": "Investment OS /emq/",
-      "route": "Investment OS /emq/",
-      "url": "http://127.0.0.1:8080/emq/api/qt/clist/get?pn=1&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1340&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "TimeoutError",
-      "success": false,
-      "error": "timed out",
-      "elapsed_seconds": 0.69,
-      "round": 1
-    },
-    {
-      "tested_at": "2026-11-16T14:31:51+08:00",
-      "source": "Eastmoney direct",
-      "route": "Eastmoney direct",
-      "url": "https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1369&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "URLError",
-      "success": false,
-      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 0.335,
-      "round": 1
-    },
-    {
-      "tested_at": "2026-11-16T14:31:52+08:00",
-      "source": "Investment OS /emq/",
-      "route": "Investment OS /emq/",
-      "url": "http://127.0.0.1:8080/emq/api/qt/clist/get?pn=1&pz=100&po=1&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1369&fields=f2%2Cf3%2Cf5%2Cf6%2Cf8%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf62%2Cf66%2Cf124",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "TimeoutError",
-      "success": false,
-      "error": "timed out",
-      "elapsed_seconds": 1.746,
-      "round": 1
-    },
-    {
-      "tested_at": "2026-11-16T14:31:54+08:00",
-      "source": "Eastmoney direct",
-      "route": "Eastmoney direct",
-      "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.000586&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "URLError",
-      "success": false,
-      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 1.406,
-      "round": 1
-    },
-    {
-      "tested_at": "2026-11-16T14:31:56+08:00",
-      "source": "Investment OS /emhis/",
-      "route": "Investment OS /emhis/",
-      "url": "http://127.0.0.1:8080/emhis/api/qt/stock/kline/get?secid=0.000586&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
-      "http_status": 502,
-      "first_200_bytes": "{\"code\":502,\"message\":\"proxy error: <urlopen error [Errno 11001] getaddrinfo failed>\",\"data\":null}",
-      "exception_type": "HTTPError",
-      "success": false,
-      "error": "HTTP Error 502: Bad Gateway",
-      "elapsed_seconds": 1.428,
-      "round": 1
-    },
-    {
-      "tested_at": "2026-11-16T14:32:02+08:00",
-      "source": "Eastmoney direct",
-      "route": "Eastmoney direct",
-      "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.000586&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "URLError",
-      "success": false,
-      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 3.865,
-      "round": 2
-    },
-    {
-      "tested_at": "2026-11-16T14:32:05+08:00",
-      "source": "Investment OS /emhis/",
-      "route": "Investment OS /emhis/",
-      "url": "http://127.0.0.1:8080/emhis/api/qt/stock/kline/get?secid=0.000586&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "TimeoutError",
-      "success": false,
-      "error": "timed out",
-      "elapsed_seconds": 10.766,
-      "round": 2
-    },
-    {
-      "tested_at": "2026-11-16T14:31:54+08:00",
+      "tested_at": "2026-11-16T14:47:05+08:00",
       "source": "Eastmoney direct",
       "route": "Eastmoney direct",
       "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.600076&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
@@ -5346,11 +5541,37 @@
       "exception_type": "URLError",
       "success": false,
       "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 11.908,
+      "elapsed_seconds": 3.62,
       "round": 1
     },
     {
-      "tested_at": "2026-11-16T14:32:05+08:00",
+      "tested_at": "2026-11-16T14:47:09+08:00",
+      "source": "Investment OS /emhis/",
+      "route": "Investment OS /emhis/",
+      "url": "http://127.0.0.1:8080/emhis/api/qt/stock/kline/get?secid=1.600076&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
+      "http_status": 502,
+      "first_200_bytes": "{\"code\":502,\"message\":\"proxy error: <urlopen error [Errno 11001] getaddrinfo failed>\",\"data\":null}",
+      "exception_type": "HTTPError",
+      "success": false,
+      "error": "HTTP Error 502: Bad Gateway",
+      "elapsed_seconds": 4.143,
+      "round": 1
+    },
+    {
+      "tested_at": "2026-11-16T14:47:17+08:00",
+      "source": "Eastmoney direct",
+      "route": "Eastmoney direct",
+      "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.600076&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
+      "http_status": null,
+      "first_200_bytes": null,
+      "exception_type": "URLError",
+      "success": false,
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
+      "elapsed_seconds": 1.93,
+      "round": 2
+    },
+    {
+      "tested_at": "2026-11-16T14:47:19+08:00",
       "source": "Investment OS /emhis/",
       "route": "Investment OS /emhis/",
       "url": "http://127.0.0.1:8080/emhis/api/qt/stock/kline/get?secid=1.600076&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
@@ -5359,240 +5580,63 @@
       "exception_type": "TimeoutError",
       "success": false,
       "error": "timed out",
-      "elapsed_seconds": 10.77,
-      "round": 1
-    },
-    {
-      "tested_at": "2026-11-16T14:31:54+08:00",
-      "source": "Eastmoney direct",
-      "route": "Eastmoney direct",
-      "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.920163&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "URLError",
-      "success": false,
-      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 11.908,
-      "round": 1
-    },
-    {
-      "tested_at": "2026-11-16T14:32:05+08:00",
-      "source": "Investment OS /emhis/",
-      "route": "Investment OS /emhis/",
-      "url": "http://127.0.0.1:8080/emhis/api/qt/stock/kline/get?secid=0.920163&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
-      "http_status": 502,
-      "first_200_bytes": "{\"code\":502,\"message\":\"proxy error: <urlopen error [Errno 11001] getaddrinfo failed>\",\"data\":null}",
-      "exception_type": "HTTPError",
-      "success": false,
-      "error": "HTTP Error 502: Bad Gateway",
-      "elapsed_seconds": 4.864,
-      "round": 1
-    },
-    {
-      "tested_at": "2026-11-16T14:32:14+08:00",
-      "source": "Eastmoney direct",
-      "route": "Eastmoney direct",
-      "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.920163&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "URLError",
-      "success": false,
-      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 0.321,
+      "elapsed_seconds": 4.217,
       "round": 2
     },
     {
-      "tested_at": "2026-11-16T14:32:15+08:00",
+      "tested_at": "2026-11-16T14:47:05+08:00",
+      "source": "Eastmoney direct",
+      "route": "Eastmoney direct",
+      "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.000586&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
+      "http_status": null,
+      "first_200_bytes": null,
+      "exception_type": "URLError",
+      "success": false,
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
+      "elapsed_seconds": 4.045,
+      "round": 1
+    },
+    {
+      "tested_at": "2026-11-16T14:47:09+08:00",
       "source": "Investment OS /emhis/",
       "route": "Investment OS /emhis/",
-      "url": "http://127.0.0.1:8080/emhis/api/qt/stock/kline/get?secid=0.920163&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
+      "url": "http://127.0.0.1:8080/emhis/api/qt/stock/kline/get?secid=0.000586&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
       "http_status": 502,
       "first_200_bytes": "{\"code\":502,\"message\":\"proxy error: <urlopen error [Errno 11001] getaddrinfo failed>\",\"data\":null}",
       "exception_type": "HTTPError",
       "success": false,
       "error": "HTTP Error 502: Bad Gateway",
-      "elapsed_seconds": 1.784,
+      "elapsed_seconds": 3.488,
+      "round": 1
+    },
+    {
+      "tested_at": "2026-11-16T14:47:17+08:00",
+      "source": "Eastmoney direct",
+      "route": "Eastmoney direct",
+      "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.000586&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
+      "http_status": null,
+      "first_200_bytes": null,
+      "exception_type": "URLError",
+      "success": false,
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
+      "elapsed_seconds": 1.64,
       "round": 2
     },
     {
-      "tested_at": "2026-11-16T14:31:54+08:00",
-      "source": "Eastmoney direct",
-      "route": "Eastmoney direct",
-      "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.688182&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "URLError",
-      "success": false,
-      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 11.418,
-      "round": 1
-    },
-    {
-      "tested_at": "2026-11-16T14:32:05+08:00",
+      "tested_at": "2026-11-16T14:47:19+08:00",
       "source": "Investment OS /emhis/",
       "route": "Investment OS /emhis/",
-      "url": "http://127.0.0.1:8080/emhis/api/qt/stock/kline/get?secid=1.688182&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
-      "http_status": 502,
-      "first_200_bytes": "{\"code\":502,\"message\":\"proxy error: <urlopen error [Errno 11001] getaddrinfo failed>\",\"data\":null}",
-      "exception_type": "HTTPError",
-      "success": false,
-      "error": "HTTP Error 502: Bad Gateway",
-      "elapsed_seconds": 5.042,
-      "round": 1
-    },
-    {
-      "tested_at": "2026-11-16T14:32:15+08:00",
-      "source": "Eastmoney direct",
-      "route": "Eastmoney direct",
-      "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.688182&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "URLError",
-      "success": false,
-      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 0.51,
-      "round": 2
-    },
-    {
-      "tested_at": "2026-11-16T14:32:15+08:00",
-      "source": "Investment OS /emhis/",
-      "route": "Investment OS /emhis/",
-      "url": "http://127.0.0.1:8080/emhis/api/qt/stock/kline/get?secid=1.688182&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
-      "http_status": 502,
-      "first_200_bytes": "{\"code\":502,\"message\":\"proxy error: <urlopen error [Errno 11001] getaddrinfo failed>\",\"data\":null}",
-      "exception_type": "HTTPError",
-      "success": false,
-      "error": "HTTP Error 502: Bad Gateway",
-      "elapsed_seconds": 1.756,
-      "round": 2
-    },
-    {
-      "tested_at": "2026-11-16T14:32:16+08:00",
-      "source": "Tencent direct",
-      "route": "Tencent direct",
-      "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz000586%2Cday%2C%2C%2C90%2Cqfq",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "URLError",
-      "success": false,
-      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 0.955
-    },
-    {
-      "tested_at": "2026-11-16T14:32:16+08:00",
-      "source": "Tencent direct",
-      "route": "Tencent direct",
-      "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh600076%2Cday%2C%2C%2C90%2Cqfq",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "URLError",
-      "success": false,
-      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 1.002
-    },
-    {
-      "tested_at": "2026-11-16T14:32:17+08:00",
-      "source": "Tencent direct",
-      "route": "Tencent direct",
-      "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz920163%2Cday%2C%2C%2C90%2Cqfq",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "URLError",
-      "success": false,
-      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 0.666
-    },
-    {
-      "tested_at": "2026-11-16T14:32:17+08:00",
-      "source": "Tencent direct",
-      "route": "Tencent direct",
-      "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh688182%2Cday%2C%2C%2C90%2Cqfq",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "URLError",
-      "success": false,
-      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 0.957
-    },
-    {
-      "tested_at": "2026-11-16T14:32:18+08:00",
-      "source": "Eastmoney direct",
-      "route": "Eastmoney direct",
-      "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.603042&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "URLError",
-      "success": false,
-      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 0.985,
-      "round": 1
-    },
-    {
-      "tested_at": "2026-11-16T14:32:19+08:00",
-      "source": "Investment OS /emhis/",
-      "route": "Investment OS /emhis/",
-      "url": "http://127.0.0.1:8080/emhis/api/qt/stock/kline/get?secid=1.603042&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
-      "http_status": 502,
-      "first_200_bytes": "{\"code\":502,\"message\":\"proxy error: <urlopen error [Errno 11001] getaddrinfo failed>\",\"data\":null}",
-      "exception_type": "HTTPError",
-      "success": false,
-      "error": "HTTP Error 502: Bad Gateway",
-      "elapsed_seconds": 1.908,
-      "round": 1
-    },
-    {
-      "tested_at": "2026-11-16T14:31:54+08:00",
-      "source": "Eastmoney direct",
-      "route": "Eastmoney direct",
-      "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.000063&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "URLError",
-      "success": false,
-      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 11.806,
-      "round": 1
-    },
-    {
-      "tested_at": "2026-11-16T14:32:06+08:00",
-      "source": "Investment OS /emhis/",
-      "route": "Investment OS /emhis/",
-      "url": "http://127.0.0.1:8080/emhis/api/qt/stock/kline/get?secid=0.000063&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
+      "url": "http://127.0.0.1:8080/emhis/api/qt/stock/kline/get?secid=0.000586&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
       "http_status": null,
       "first_200_bytes": null,
       "exception_type": "TimeoutError",
       "success": false,
       "error": "timed out",
-      "elapsed_seconds": 10.17,
-      "round": 1
-    },
-    {
-      "tested_at": "2026-11-16T14:32:20+08:00",
-      "source": "Eastmoney direct",
-      "route": "Eastmoney direct",
-      "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.000063&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "URLError",
-      "success": false,
-      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 1.276,
+      "elapsed_seconds": 5.18,
       "round": 2
     },
     {
-      "tested_at": "2026-11-16T14:32:21+08:00",
-      "source": "Tencent direct",
-      "route": "Tencent direct",
-      "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh603042%2Cday%2C%2C%2C90%2Cqfq",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "URLError",
-      "success": false,
-      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 0.907
-    },
-    {
-      "tested_at": "2026-11-16T14:31:54+08:00",
+      "tested_at": "2026-11-16T14:47:05+08:00",
       "source": "Eastmoney direct",
       "route": "Eastmoney direct",
       "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.603466&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
@@ -5601,11 +5645,37 @@
       "exception_type": "URLError",
       "success": false,
       "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 11.907,
+      "elapsed_seconds": 2.631,
       "round": 1
     },
     {
-      "tested_at": "2026-11-16T14:32:06+08:00",
+      "tested_at": "2026-11-16T14:47:08+08:00",
+      "source": "Investment OS /emhis/",
+      "route": "Investment OS /emhis/",
+      "url": "http://127.0.0.1:8080/emhis/api/qt/stock/kline/get?secid=1.603466&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
+      "http_status": 502,
+      "first_200_bytes": "{\"code\":502,\"message\":\"proxy error: <urlopen error [Errno 11001] getaddrinfo failed>\",\"data\":null}",
+      "exception_type": "HTTPError",
+      "success": false,
+      "error": "HTTP Error 502: Bad Gateway",
+      "elapsed_seconds": 5.201,
+      "round": 1
+    },
+    {
+      "tested_at": "2026-11-16T14:47:17+08:00",
+      "source": "Eastmoney direct",
+      "route": "Eastmoney direct",
+      "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.603466&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
+      "http_status": null,
+      "first_200_bytes": null,
+      "exception_type": "URLError",
+      "success": false,
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
+      "elapsed_seconds": 1.452,
+      "round": 2
+    },
+    {
+      "tested_at": "2026-11-16T14:47:19+08:00",
       "source": "Investment OS /emhis/",
       "route": "Investment OS /emhis/",
       "url": "http://127.0.0.1:8080/emhis/api/qt/stock/kline/get?secid=1.603466&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
@@ -5614,24 +5684,23 @@
       "exception_type": "TimeoutError",
       "success": false,
       "error": "timed out",
-      "elapsed_seconds": 10.667,
-      "round": 1
+      "elapsed_seconds": 5.178,
+      "round": 2
     },
     {
-      "tested_at": "2026-11-16T14:32:20+08:00",
-      "source": "Eastmoney direct",
-      "route": "Eastmoney direct",
-      "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.603466&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
+      "tested_at": "2026-11-16T14:47:21+08:00",
+      "source": "Tencent direct",
+      "route": "Tencent direct",
+      "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz920163%2Cday%2C%2C%2C90%2Cqfq",
       "http_status": null,
       "first_200_bytes": null,
       "exception_type": "URLError",
       "success": false,
       "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 1.482,
-      "round": 2
+      "elapsed_seconds": 12.476
     },
     {
-      "tested_at": "2026-11-16T14:32:22+08:00",
+      "tested_at": "2026-11-16T14:47:21+08:00",
       "source": "Tencent direct",
       "route": "Tencent direct",
       "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz000063%2Cday%2C%2C%2C90%2Cqfq",
@@ -5640,87 +5709,34 @@
       "exception_type": "URLError",
       "success": false,
       "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 0.699
+      "elapsed_seconds": 12.771
     },
     {
-      "tested_at": "2026-11-16T14:32:18+08:00",
-      "source": "Eastmoney direct",
-      "route": "Eastmoney direct",
-      "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.002796&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "URLError",
-      "success": false,
-      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 1.32,
-      "round": 1
-    },
-    {
-      "tested_at": "2026-11-16T14:32:20+08:00",
-      "source": "Investment OS /emhis/",
-      "route": "Investment OS /emhis/",
-      "url": "http://127.0.0.1:8080/emhis/api/qt/stock/kline/get?secid=0.002796&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "TimeoutError",
-      "success": false,
-      "error": "timed out",
-      "elapsed_seconds": 2.5,
-      "round": 1
-    },
-    {
-      "tested_at": "2026-11-16T14:32:18+08:00",
-      "source": "Eastmoney direct",
-      "route": "Eastmoney direct",
-      "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.003003&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "URLError",
-      "success": false,
-      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 4.144,
-      "round": 1
-    },
-    {
-      "tested_at": "2026-11-16T14:32:22+08:00",
+      "tested_at": "2026-11-16T14:47:23+08:00",
       "source": "Tencent direct",
       "route": "Tencent direct",
-      "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz000717%2Cday%2C%2C%2C90%2Cqfq",
+      "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh688182%2Cday%2C%2C%2C90%2Cqfq",
       "http_status": null,
       "first_200_bytes": null,
       "exception_type": "URLError",
       "success": false,
       "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 0.978
+      "elapsed_seconds": 11.265
     },
     {
-      "tested_at": "2026-11-16T14:32:17+08:00",
-      "source": "Eastmoney direct",
-      "route": "Eastmoney direct",
-      "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.300913&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
+      "tested_at": "2026-11-16T14:47:24+08:00",
+      "source": "Tencent direct",
+      "route": "Tencent direct",
+      "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh600076%2Cday%2C%2C%2C90%2Cqfq",
       "http_status": null,
       "first_200_bytes": null,
       "exception_type": "URLError",
       "success": false,
       "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 1.461,
-      "round": 1
+      "elapsed_seconds": 10.351
     },
     {
-      "tested_at": "2026-11-16T14:32:20+08:00",
-      "source": "Investment OS /emhis/",
-      "route": "Investment OS /emhis/",
-      "url": "http://127.0.0.1:8080/emhis/api/qt/stock/kline/get?secid=0.300913&klt=101&fqt=1&end=20500101&lmt=90&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "TimeoutError",
-      "success": false,
-      "error": "timed out",
-      "elapsed_seconds": 3.19,
-      "round": 1
-    },
-    {
-      "tested_at": "2026-11-16T14:32:22+08:00",
+      "tested_at": "2026-11-16T14:47:24+08:00",
       "source": "Tencent direct",
       "route": "Tencent direct",
       "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh603466%2Cday%2C%2C%2C90%2Cqfq",
@@ -5729,70 +5745,22 @@
       "exception_type": "URLError",
       "success": false,
       "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 1.467
+      "elapsed_seconds": 9.883
     },
     {
-      "tested_at": "2026-11-16T14:32:23+08:00",
+      "tested_at": "2026-11-16T14:47:24+08:00",
       "source": "Tencent direct",
       "route": "Tencent direct",
-      "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz300565%2Cday%2C%2C%2C90%2Cqfq",
+      "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz000586%2Cday%2C%2C%2C90%2Cqfq",
       "http_status": null,
       "first_200_bytes": null,
       "exception_type": "URLError",
       "success": false,
       "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 1.402
+      "elapsed_seconds": 9.885
     },
     {
-      "tested_at": "2026-11-16T14:32:22+08:00",
-      "source": "Tencent direct",
-      "route": "Tencent direct",
-      "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz002796%2Cday%2C%2C%2C90%2Cqfq",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "URLError",
-      "success": false,
-      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 1.827
-    },
-    {
-      "tested_at": "2026-11-16T14:32:23+08:00",
-      "source": "Tencent direct",
-      "route": "Tencent direct",
-      "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz002396%2Cday%2C%2C%2C90%2Cqfq",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "URLError",
-      "success": false,
-      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 1.175
-    },
-    {
-      "tested_at": "2026-11-16T14:32:23+08:00",
-      "source": "Tencent direct",
-      "route": "Tencent direct",
-      "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz003003%2Cday%2C%2C%2C90%2Cqfq",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "URLError",
-      "success": false,
-      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 1.72
-    },
-    {
-      "tested_at": "2026-11-16T14:32:23+08:00",
-      "source": "Tencent direct",
-      "route": "Tencent direct",
-      "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz300913%2Cday%2C%2C%2C90%2Cqfq",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "URLError",
-      "success": false,
-      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 1.576
-    },
-    {
-      "tested_at": "2026-11-16T14:32:24+08:00",
+      "tested_at": "2026-11-16T14:47:34+08:00",
       "source": "Eastmoney direct",
       "route": "Eastmoney direct",
       "url": "https://push2his.eastmoney.com/api/qt/stock/trends2/get?secid=90.BK1591&ndays=1&iscr=0&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6%2Cf7%2Cf8%2Cf9%2Cf10%2Cf11&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58",
@@ -5801,11 +5769,11 @@
       "exception_type": "URLError",
       "success": false,
       "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 0.357,
+      "elapsed_seconds": 0.388,
       "round": 1
     },
     {
-      "tested_at": "2026-11-16T14:32:25+08:00",
+      "tested_at": "2026-11-16T14:47:34+08:00",
       "source": "Investment OS /emhis/",
       "route": "Investment OS /emhis/",
       "url": "http://127.0.0.1:8080/emhis/api/qt/stock/trends2/get?secid=90.BK1591&ndays=1&iscr=0&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6%2Cf7%2Cf8%2Cf9%2Cf10%2Cf11&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58",
@@ -5814,11 +5782,11 @@
       "exception_type": "HTTPError",
       "success": false,
       "error": "HTTP Error 502: Bad Gateway",
-      "elapsed_seconds": 1.149,
+      "elapsed_seconds": 1.553,
       "round": 1
     },
     {
-      "tested_at": "2026-11-16T14:32:30+08:00",
+      "tested_at": "2026-11-16T14:47:40+08:00",
       "source": "Eastmoney direct",
       "route": "Eastmoney direct",
       "url": "https://push2his.eastmoney.com/api/qt/stock/trends2/get?secid=90.BK1591&ndays=1&iscr=0&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6%2Cf7%2Cf8%2Cf9%2Cf10%2Cf11&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58",
@@ -5827,154 +5795,24 @@
       "exception_type": "URLError",
       "success": false,
       "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 0.324,
+      "elapsed_seconds": 0.279,
       "round": 2
     },
     {
-      "tested_at": "2026-11-16T14:32:30+08:00",
+      "tested_at": "2026-11-16T14:47:40+08:00",
       "source": "Investment OS /emhis/",
       "route": "Investment OS /emhis/",
       "url": "http://127.0.0.1:8080/emhis/api/qt/stock/trends2/get?secid=90.BK1591&ndays=1&iscr=0&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6%2Cf7%2Cf8%2Cf9%2Cf10%2Cf11&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58",
-      "http_status": 502,
-      "first_200_bytes": "{\"code\":502,\"message\":\"proxy error: <urlopen error [Errno 11001] getaddrinfo failed>\",\"data\":null}",
-      "exception_type": "HTTPError",
+      "http_status": null,
+      "first_200_bytes": null,
+      "exception_type": "TimeoutError",
       "success": false,
-      "error": "HTTP Error 502: Bad Gateway",
-      "elapsed_seconds": 1.326,
+      "error": "timed out",
+      "elapsed_seconds": 3.491,
       "round": 2
     },
     {
-      "tested_at": "2026-11-16T14:32:32+08:00",
-      "source": "Eastmoney direct",
-      "route": "Eastmoney direct",
-      "url": "https://push2his.eastmoney.com/api/qt/stock/trends2/get?secid=0.300308&ndays=1&iscr=0&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6%2Cf7%2Cf8%2Cf9%2Cf10%2Cf11&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "URLError",
-      "success": false,
-      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 0.312,
-      "round": 1
-    },
-    {
-      "tested_at": "2026-11-16T14:32:32+08:00",
-      "source": "Investment OS /emhis/",
-      "route": "Investment OS /emhis/",
-      "url": "http://127.0.0.1:8080/emhis/api/qt/stock/trends2/get?secid=0.300308&ndays=1&iscr=0&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6%2Cf7%2Cf8%2Cf9%2Cf10%2Cf11&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58",
-      "http_status": 502,
-      "first_200_bytes": "{\"code\":502,\"message\":\"proxy error: <urlopen error [Errno 11001] getaddrinfo failed>\",\"data\":null}",
-      "exception_type": "HTTPError",
-      "success": false,
-      "error": "HTTP Error 502: Bad Gateway",
-      "elapsed_seconds": 1.429,
-      "round": 1
-    },
-    {
-      "tested_at": "2026-11-16T14:32:38+08:00",
-      "source": "Eastmoney direct",
-      "route": "Eastmoney direct",
-      "url": "https://push2his.eastmoney.com/api/qt/stock/trends2/get?secid=0.300308&ndays=1&iscr=0&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6%2Cf7%2Cf8%2Cf9%2Cf10%2Cf11&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "URLError",
-      "success": false,
-      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 0.385,
-      "round": 2
-    },
-    {
-      "tested_at": "2026-11-16T14:32:38+08:00",
-      "source": "Investment OS /emhis/",
-      "route": "Investment OS /emhis/",
-      "url": "http://127.0.0.1:8080/emhis/api/qt/stock/trends2/get?secid=0.300308&ndays=1&iscr=0&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6%2Cf7%2Cf8%2Cf9%2Cf10%2Cf11&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "TimeoutError",
-      "success": false,
-      "error": "timed out",
-      "elapsed_seconds": 5.128,
-      "round": 2
-    },
-    {
-      "tested_at": "2026-11-16T14:32:44+08:00",
-      "source": "Eastmoney direct",
-      "route": "Eastmoney direct",
-      "url": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=1.688182&klt=101&lmt=12&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "URLError",
-      "success": false,
-      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 5.545,
-      "round": 1
-    },
-    {
-      "tested_at": "2026-11-16T14:32:50+08:00",
-      "source": "Investment OS /emhis/",
-      "route": "Investment OS /emhis/",
-      "url": "http://127.0.0.1:8080/emhis/api/qt/stock/fflow/daykline/get?secid=1.688182&klt=101&lmt=12&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "TimeoutError",
-      "success": false,
-      "error": "timed out",
-      "elapsed_seconds": 9.988,
-      "round": 1
-    },
-    {
-      "tested_at": "2026-11-16T14:32:43+08:00",
-      "source": "Eastmoney direct",
-      "route": "Eastmoney direct",
-      "url": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=0.920163&klt=101&lmt=12&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "URLError",
-      "success": false,
-      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 6.661,
-      "round": 1
-    },
-    {
-      "tested_at": "2026-11-16T14:32:50+08:00",
-      "source": "Investment OS /emhis/",
-      "route": "Investment OS /emhis/",
-      "url": "http://127.0.0.1:8080/emhis/api/qt/stock/fflow/daykline/get?secid=0.920163&klt=101&lmt=12&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "TimeoutError",
-      "success": false,
-      "error": "timed out",
-      "elapsed_seconds": 10.083,
-      "round": 1
-    },
-    {
-      "tested_at": "2026-11-16T14:32:44+08:00",
-      "source": "Eastmoney direct",
-      "route": "Eastmoney direct",
-      "url": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=0.000063&klt=101&lmt=12&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "URLError",
-      "success": false,
-      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 6.336,
-      "round": 1
-    },
-    {
-      "tested_at": "2026-11-16T14:32:51+08:00",
-      "source": "Investment OS /emhis/",
-      "route": "Investment OS /emhis/",
-      "url": "http://127.0.0.1:8080/emhis/api/qt/stock/fflow/daykline/get?secid=0.000063&klt=101&lmt=12&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "TimeoutError",
-      "success": false,
-      "error": "timed out",
-      "elapsed_seconds": 9.624,
-      "round": 1
-    },
-    {
-      "tested_at": "2026-11-16T14:32:43+08:00",
+      "tested_at": "2026-11-16T14:47:44+08:00",
       "source": "Eastmoney direct",
       "route": "Eastmoney direct",
       "url": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=1.600076&klt=101&lmt=12&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56",
@@ -5983,11 +5821,11 @@
       "exception_type": "URLError",
       "success": false,
       "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 6.658,
+      "elapsed_seconds": 1.292,
       "round": 1
     },
     {
-      "tested_at": "2026-11-16T14:32:50+08:00",
+      "tested_at": "2026-11-16T14:47:46+08:00",
       "source": "Investment OS /emhis/",
       "route": "Investment OS /emhis/",
       "url": "http://127.0.0.1:8080/emhis/api/qt/stock/fflow/daykline/get?secid=1.600076&klt=101&lmt=12&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56",
@@ -5996,11 +5834,11 @@
       "exception_type": "HTTPError",
       "success": false,
       "error": "HTTP Error 502: Bad Gateway",
-      "elapsed_seconds": 3.317,
+      "elapsed_seconds": 1.984,
       "round": 1
     },
     {
-      "tested_at": "2026-11-16T14:32:58+08:00",
+      "tested_at": "2026-11-16T14:47:52+08:00",
       "source": "Eastmoney direct",
       "route": "Eastmoney direct",
       "url": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=1.600076&klt=101&lmt=12&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56",
@@ -6009,11 +5847,11 @@
       "exception_type": "URLError",
       "success": false,
       "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 0.639,
+      "elapsed_seconds": 0.574,
       "round": 2
     },
     {
-      "tested_at": "2026-11-16T14:32:58+08:00",
+      "tested_at": "2026-11-16T14:47:53+08:00",
       "source": "Investment OS /emhis/",
       "route": "Investment OS /emhis/",
       "url": "http://127.0.0.1:8080/emhis/api/qt/stock/fflow/daykline/get?secid=1.600076&klt=101&lmt=12&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56",
@@ -6022,63 +5860,11 @@
       "exception_type": "HTTPError",
       "success": false,
       "error": "HTTP Error 502: Bad Gateway",
-      "elapsed_seconds": 3.279,
+      "elapsed_seconds": 2.086,
       "round": 2
     },
     {
-      "tested_at": "2026-11-16T14:32:43+08:00",
-      "source": "Eastmoney direct",
-      "route": "Eastmoney direct",
-      "url": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=1.603466&klt=101&lmt=12&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "URLError",
-      "success": false,
-      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 6.609,
-      "round": 1
-    },
-    {
-      "tested_at": "2026-11-16T14:32:50+08:00",
-      "source": "Investment OS /emhis/",
-      "route": "Investment OS /emhis/",
-      "url": "http://127.0.0.1:8080/emhis/api/qt/stock/fflow/daykline/get?secid=1.603466&klt=101&lmt=12&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56",
-      "http_status": 502,
-      "first_200_bytes": "{\"code\":502,\"message\":\"proxy error: <urlopen error [Errno 11001] getaddrinfo failed>\",\"data\":null}",
-      "exception_type": "HTTPError",
-      "success": false,
-      "error": "HTTP Error 502: Bad Gateway",
-      "elapsed_seconds": 3.408,
-      "round": 1
-    },
-    {
-      "tested_at": "2026-11-16T14:32:58+08:00",
-      "source": "Eastmoney direct",
-      "route": "Eastmoney direct",
-      "url": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=1.603466&klt=101&lmt=12&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "URLError",
-      "success": false,
-      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 0.67,
-      "round": 2
-    },
-    {
-      "tested_at": "2026-11-16T14:32:58+08:00",
-      "source": "Investment OS /emhis/",
-      "route": "Investment OS /emhis/",
-      "url": "http://127.0.0.1:8080/emhis/api/qt/stock/fflow/daykline/get?secid=1.603466&klt=101&lmt=12&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56",
-      "http_status": 502,
-      "first_200_bytes": "{\"code\":502,\"message\":\"proxy error: <urlopen error [Errno 11001] getaddrinfo failed>\",\"data\":null}",
-      "exception_type": "HTTPError",
-      "success": false,
-      "error": "HTTP Error 502: Bad Gateway",
-      "elapsed_seconds": 3.567,
-      "round": 2
-    },
-    {
-      "tested_at": "2026-11-16T14:32:45+08:00",
+      "tested_at": "2026-11-16T14:47:45+08:00",
       "source": "Eastmoney direct",
       "route": "Eastmoney direct",
       "url": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=0.000586&klt=101&lmt=12&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56",
@@ -6087,11 +5873,11 @@
       "exception_type": "URLError",
       "success": false,
       "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 5.277,
+      "elapsed_seconds": 0.929,
       "round": 1
     },
     {
-      "tested_at": "2026-11-16T14:32:50+08:00",
+      "tested_at": "2026-11-16T14:47:46+08:00",
       "source": "Investment OS /emhis/",
       "route": "Investment OS /emhis/",
       "url": "http://127.0.0.1:8080/emhis/api/qt/stock/fflow/daykline/get?secid=0.000586&klt=101&lmt=12&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56",
@@ -6100,11 +5886,11 @@
       "exception_type": "HTTPError",
       "success": false,
       "error": "HTTP Error 502: Bad Gateway",
-      "elapsed_seconds": 4.075,
+      "elapsed_seconds": 2.833,
       "round": 1
     },
     {
-      "tested_at": "2026-11-16T14:32:59+08:00",
+      "tested_at": "2026-11-16T14:47:54+08:00",
       "source": "Eastmoney direct",
       "route": "Eastmoney direct",
       "url": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=0.000586&klt=101&lmt=12&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56",
@@ -6113,11 +5899,11 @@
       "exception_type": "URLError",
       "success": false,
       "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 0.871,
+      "elapsed_seconds": 0.57,
       "round": 2
     },
     {
-      "tested_at": "2026-11-16T14:33:00+08:00",
+      "tested_at": "2026-11-16T14:47:54+08:00",
       "source": "Investment OS /emhis/",
       "route": "Investment OS /emhis/",
       "url": "http://127.0.0.1:8080/emhis/api/qt/stock/fflow/daykline/get?secid=0.000586&klt=101&lmt=12&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56",
@@ -6126,102 +5912,11 @@
       "exception_type": "HTTPError",
       "success": false,
       "error": "HTTP Error 502: Bad Gateway",
-      "elapsed_seconds": 2.489,
+      "elapsed_seconds": 2.243,
       "round": 2
     },
     {
-      "tested_at": "2026-11-16T14:33:00+08:00",
-      "source": "Eastmoney direct",
-      "route": "Eastmoney direct",
-      "url": "https://push2his.eastmoney.com/api/qt/stock/trends2/get?secid=0.920163&ndays=1&iscr=0&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6%2Cf7%2Cf8%2Cf9%2Cf10%2Cf11&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "URLError",
-      "success": false,
-      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 1.511,
-      "round": 1
-    },
-    {
-      "tested_at": "2026-11-16T14:33:02+08:00",
-      "source": "Investment OS /emhis/",
-      "route": "Investment OS /emhis/",
-      "url": "http://127.0.0.1:8080/emhis/api/qt/stock/trends2/get?secid=0.920163&ndays=1&iscr=0&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6%2Cf7%2Cf8%2Cf9%2Cf10%2Cf11&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "TimeoutError",
-      "success": false,
-      "error": "timed out",
-      "elapsed_seconds": 2.059,
-      "round": 1
-    },
-    {
-      "tested_at": "2026-11-16T14:33:00+08:00",
-      "source": "Eastmoney direct",
-      "route": "Eastmoney direct",
-      "url": "https://push2his.eastmoney.com/api/qt/stock/trends2/get?secid=0.000063&ndays=1&iscr=0&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6%2Cf7%2Cf8%2Cf9%2Cf10%2Cf11&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "URLError",
-      "success": false,
-      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 0.917,
-      "round": 1
-    },
-    {
-      "tested_at": "2026-11-16T14:33:01+08:00",
-      "source": "Investment OS /emhis/",
-      "route": "Investment OS /emhis/",
-      "url": "http://127.0.0.1:8080/emhis/api/qt/stock/trends2/get?secid=0.000063&ndays=1&iscr=0&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6%2Cf7%2Cf8%2Cf9%2Cf10%2Cf11&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "TimeoutError",
-      "success": false,
-      "error": "timed out",
-      "elapsed_seconds": 2.965,
-      "round": 1
-    },
-    {
-      "tested_at": "2026-11-16T14:33:00+08:00",
-      "source": "Eastmoney direct",
-      "route": "Eastmoney direct",
-      "url": "https://push2his.eastmoney.com/api/qt/stock/trends2/get?secid=1.688182&ndays=1&iscr=0&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6%2Cf7%2Cf8%2Cf9%2Cf10%2Cf11&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "URLError",
-      "success": false,
-      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 1.107,
-      "round": 1
-    },
-    {
-      "tested_at": "2026-11-16T14:33:02+08:00",
-      "source": "Investment OS /emhis/",
-      "route": "Investment OS /emhis/",
-      "url": "http://127.0.0.1:8080/emhis/api/qt/stock/trends2/get?secid=1.688182&ndays=1&iscr=0&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6%2Cf7%2Cf8%2Cf9%2Cf10%2Cf11&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "TimeoutError",
-      "success": false,
-      "error": "timed out",
-      "elapsed_seconds": 2.767,
-      "round": 1
-    },
-    {
-      "tested_at": "2026-11-16T14:33:02+08:00",
-      "source": "Eastmoney direct",
-      "route": "Eastmoney direct",
-      "url": "https://push2his.eastmoney.com/api/qt/stock/trends2/get?secid=1.603466&ndays=1&iscr=0&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6%2Cf7%2Cf8%2Cf9%2Cf10%2Cf11&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "URLError",
-      "success": false,
-      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 4.46,
-      "round": 1
-    },
-    {
-      "tested_at": "2026-11-16T14:33:02+08:00",
+      "tested_at": "2026-11-16T14:47:55+08:00",
       "source": "Eastmoney direct",
       "route": "Eastmoney direct",
       "url": "https://push2his.eastmoney.com/api/qt/stock/trends2/get?secid=1.600076&ndays=1&iscr=0&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6%2Cf7%2Cf8%2Cf9%2Cf10%2Cf11&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58",
@@ -6230,11 +5925,24 @@
       "exception_type": "URLError",
       "success": false,
       "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 4.834,
+      "elapsed_seconds": 1.19,
       "round": 1
     },
     {
-      "tested_at": "2026-11-16T14:33:02+08:00",
+      "tested_at": "2026-11-16T14:47:56+08:00",
+      "source": "Investment OS /emhis/",
+      "route": "Investment OS /emhis/",
+      "url": "http://127.0.0.1:8080/emhis/api/qt/stock/trends2/get?secid=1.600076&ndays=1&iscr=0&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6%2Cf7%2Cf8%2Cf9%2Cf10%2Cf11&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58",
+      "http_status": 502,
+      "first_200_bytes": "{\"code\":502,\"message\":\"proxy error: <urlopen error [Errno 11001] getaddrinfo failed>\",\"data\":null}",
+      "exception_type": "HTTPError",
+      "success": false,
+      "error": "HTTP Error 502: Bad Gateway",
+      "elapsed_seconds": 2.502,
+      "round": 1
+    },
+    {
+      "tested_at": "2026-11-16T14:47:57+08:00",
       "source": "Eastmoney direct",
       "route": "Eastmoney direct",
       "url": "https://push2his.eastmoney.com/api/qt/stock/trends2/get?secid=0.000586&ndays=1&iscr=0&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6%2Cf7%2Cf8%2Cf9%2Cf10%2Cf11&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58",
@@ -6243,8 +5951,242 @@
       "exception_type": "URLError",
       "success": false,
       "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-      "elapsed_seconds": 4.334,
+      "elapsed_seconds": 1.045,
       "round": 1
+    },
+    {
+      "tested_at": "2026-11-16T14:47:58+08:00",
+      "source": "Investment OS /emhis/",
+      "route": "Investment OS /emhis/",
+      "url": "http://127.0.0.1:8080/emhis/api/qt/stock/trends2/get?secid=0.000586&ndays=1&iscr=0&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6%2Cf7%2Cf8%2Cf9%2Cf10%2Cf11&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58",
+      "http_status": null,
+      "first_200_bytes": null,
+      "exception_type": "TimeoutError",
+      "success": false,
+      "error": "timed out",
+      "elapsed_seconds": 5.774,
+      "round": 1
+    },
+    {
+      "tested_at": "2026-11-16T14:47:59+08:00",
+      "source": "Eastmoney direct",
+      "route": "Eastmoney direct",
+      "url": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=0.300913&klt=101&lmt=12&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56",
+      "http_status": null,
+      "first_200_bytes": null,
+      "exception_type": "URLError",
+      "success": false,
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
+      "elapsed_seconds": 4.763,
+      "round": 1
+    },
+    {
+      "tested_at": "2026-11-16T14:47:44+08:00",
+      "source": "Eastmoney direct",
+      "route": "Eastmoney direct",
+      "url": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=0.920163&klt=101&lmt=12&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56",
+      "http_status": null,
+      "first_200_bytes": null,
+      "exception_type": "URLError",
+      "success": false,
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
+      "elapsed_seconds": 2.013,
+      "round": 1
+    },
+    {
+      "tested_at": "2026-11-16T14:47:46+08:00",
+      "source": "Investment OS /emhis/",
+      "route": "Investment OS /emhis/",
+      "url": "http://127.0.0.1:8080/emhis/api/qt/stock/fflow/daykline/get?secid=0.920163&klt=101&lmt=12&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56",
+      "http_status": 502,
+      "first_200_bytes": "{\"code\":502,\"message\":\"proxy error: <urlopen error [Errno 11001] getaddrinfo failed>\",\"data\":null}",
+      "exception_type": "HTTPError",
+      "success": false,
+      "error": "HTTP Error 502: Bad Gateway",
+      "elapsed_seconds": 3.82,
+      "round": 1
+    },
+    {
+      "tested_at": "2026-11-16T14:47:54+08:00",
+      "source": "Eastmoney direct",
+      "route": "Eastmoney direct",
+      "url": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=0.920163&klt=101&lmt=12&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56",
+      "http_status": null,
+      "first_200_bytes": null,
+      "exception_type": "URLError",
+      "success": false,
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
+      "elapsed_seconds": 2.083,
+      "round": 2
+    },
+    {
+      "tested_at": "2026-11-16T14:47:57+08:00",
+      "source": "Investment OS /emhis/",
+      "route": "Investment OS /emhis/",
+      "url": "http://127.0.0.1:8080/emhis/api/qt/stock/fflow/daykline/get?secid=0.920163&klt=101&lmt=12&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56",
+      "http_status": 502,
+      "first_200_bytes": "{\"code\":502,\"message\":\"proxy error: <urlopen error [Errno 11001] getaddrinfo failed>\",\"data\":null}",
+      "exception_type": "HTTPError",
+      "success": false,
+      "error": "HTTP Error 502: Bad Gateway",
+      "elapsed_seconds": 7.078,
+      "round": 2
+    },
+    {
+      "tested_at": "2026-11-16T14:47:44+08:00",
+      "source": "Eastmoney direct",
+      "route": "Eastmoney direct",
+      "url": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=1.603466&klt=101&lmt=12&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56",
+      "http_status": null,
+      "first_200_bytes": null,
+      "exception_type": "URLError",
+      "success": false,
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
+      "elapsed_seconds": 8.186,
+      "round": 1
+    },
+    {
+      "tested_at": "2026-11-16T14:47:52+08:00",
+      "source": "Investment OS /emhis/",
+      "route": "Investment OS /emhis/",
+      "url": "http://127.0.0.1:8080/emhis/api/qt/stock/fflow/daykline/get?secid=1.603466&klt=101&lmt=12&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56",
+      "http_status": 502,
+      "first_200_bytes": "{\"code\":502,\"message\":\"proxy error: <urlopen error [Errno 11001] getaddrinfo failed>\",\"data\":null}",
+      "exception_type": "HTTPError",
+      "success": false,
+      "error": "HTTP Error 502: Bad Gateway",
+      "elapsed_seconds": 2.071,
+      "round": 1
+    },
+    {
+      "tested_at": "2026-11-16T14:47:59+08:00",
+      "source": "Eastmoney direct",
+      "route": "Eastmoney direct",
+      "url": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=1.603466&klt=101&lmt=12&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56",
+      "http_status": null,
+      "first_200_bytes": null,
+      "exception_type": "URLError",
+      "success": false,
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
+      "elapsed_seconds": 0.4,
+      "round": 2
+    },
+    {
+      "tested_at": "2026-11-16T14:47:59+08:00",
+      "source": "Investment OS /emhis/",
+      "route": "Investment OS /emhis/",
+      "url": "http://127.0.0.1:8080/emhis/api/qt/stock/fflow/daykline/get?secid=1.603466&klt=101&lmt=12&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56",
+      "http_status": null,
+      "first_200_bytes": null,
+      "exception_type": "TimeoutError",
+      "success": false,
+      "error": "timed out",
+      "elapsed_seconds": 4.811,
+      "round": 2
+    },
+    {
+      "tested_at": "2026-11-16T14:47:45+08:00",
+      "source": "Eastmoney direct",
+      "route": "Eastmoney direct",
+      "url": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=1.688182&klt=101&lmt=12&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56",
+      "http_status": null,
+      "first_200_bytes": null,
+      "exception_type": "URLError",
+      "success": false,
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
+      "elapsed_seconds": 1.313,
+      "round": 1
+    },
+    {
+      "tested_at": "2026-11-16T14:47:47+08:00",
+      "source": "Investment OS /emhis/",
+      "route": "Investment OS /emhis/",
+      "url": "http://127.0.0.1:8080/emhis/api/qt/stock/fflow/daykline/get?secid=1.688182&klt=101&lmt=12&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56",
+      "http_status": 502,
+      "first_200_bytes": "{\"code\":502,\"message\":\"proxy error: <urlopen error [Errno 11001] getaddrinfo failed>\",\"data\":null}",
+      "exception_type": "HTTPError",
+      "success": false,
+      "error": "HTTP Error 502: Bad Gateway",
+      "elapsed_seconds": 3.196,
+      "round": 1
+    },
+    {
+      "tested_at": "2026-11-16T14:47:55+08:00",
+      "source": "Eastmoney direct",
+      "route": "Eastmoney direct",
+      "url": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=1.688182&klt=101&lmt=12&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56",
+      "http_status": null,
+      "first_200_bytes": null,
+      "exception_type": "URLError",
+      "success": false,
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
+      "elapsed_seconds": 1.949,
+      "round": 2
+    },
+    {
+      "tested_at": "2026-11-16T14:47:57+08:00",
+      "source": "Investment OS /emhis/",
+      "route": "Investment OS /emhis/",
+      "url": "http://127.0.0.1:8080/emhis/api/qt/stock/fflow/daykline/get?secid=1.688182&klt=101&lmt=12&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56",
+      "http_status": null,
+      "first_200_bytes": null,
+      "exception_type": "TimeoutError",
+      "success": false,
+      "error": "timed out",
+      "elapsed_seconds": 7.139,
+      "round": 2
+    },
+    {
+      "tested_at": "2026-11-16T14:47:44+08:00",
+      "source": "Eastmoney direct",
+      "route": "Eastmoney direct",
+      "url": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=0.000063&klt=101&lmt=12&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56",
+      "http_status": null,
+      "first_200_bytes": null,
+      "exception_type": "URLError",
+      "success": false,
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
+      "elapsed_seconds": 1.78,
+      "round": 1
+    },
+    {
+      "tested_at": "2026-11-16T14:47:46+08:00",
+      "source": "Investment OS /emhis/",
+      "route": "Investment OS /emhis/",
+      "url": "http://127.0.0.1:8080/emhis/api/qt/stock/fflow/daykline/get?secid=0.000063&klt=101&lmt=12&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56",
+      "http_status": 502,
+      "first_200_bytes": "{\"code\":502,\"message\":\"proxy error: <urlopen error [Errno 11001] getaddrinfo failed>\",\"data\":null}",
+      "exception_type": "HTTPError",
+      "success": false,
+      "error": "HTTP Error 502: Bad Gateway",
+      "elapsed_seconds": 3.832,
+      "round": 1
+    },
+    {
+      "tested_at": "2026-11-16T14:47:54+08:00",
+      "source": "Eastmoney direct",
+      "route": "Eastmoney direct",
+      "url": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=0.000063&klt=101&lmt=12&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56",
+      "http_status": null,
+      "first_200_bytes": null,
+      "exception_type": "URLError",
+      "success": false,
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
+      "elapsed_seconds": 2.164,
+      "round": 2
+    },
+    {
+      "tested_at": "2026-11-16T14:47:57+08:00",
+      "source": "Investment OS /emhis/",
+      "route": "Investment OS /emhis/",
+      "url": "http://127.0.0.1:8080/emhis/api/qt/stock/fflow/daykline/get?secid=0.000063&klt=101&lmt=12&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56",
+      "http_status": null,
+      "first_200_bytes": null,
+      "exception_type": "TimeoutError",
+      "success": false,
+      "error": "timed out",
+      "elapsed_seconds": 8.42,
+      "round": 2
     }
   ],
   "coverage": {
@@ -6318,7 +6260,7 @@
           {
             "fs": "m:90+t:2",
             "page": 3,
-            "error": "https://push2.eastmoney.com/api/qt/clist/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway, URLError: <urlopen error [Errno 11001] getaddrinfo failed>",
+            "error": "https://push2.eastmoney.com/api/qt/clist/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, TimeoutError: timed out",
             "cache_used": true
           },
           {
@@ -6355,7 +6297,7 @@
           {
             "fs": "m:90+t:2",
             "page": 3,
-            "error": "https://push2.eastmoney.com/api/qt/clist/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway, URLError: <urlopen error [Errno 11001] getaddrinfo failed>",
+            "error": "https://push2.eastmoney.com/api/qt/clist/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, TimeoutError: timed out",
             "cache_used": true
           },
           {
@@ -6441,13 +6383,13 @@
           {
             "fs": "m:90+t:3",
             "page": 2,
-            "error": "https://push2.eastmoney.com/api/qt/clist/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway, URLError: <urlopen error [Errno 11001] getaddrinfo failed>",
+            "error": "https://push2.eastmoney.com/api/qt/clist/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway, URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway",
             "cache_used": true
           },
           {
             "fs": "m:90+t:3",
             "page": 3,
-            "error": "scan collection budget exhausted",
+            "error": "https://push2.eastmoney.com/api/qt/clist/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, TimeoutError: timed out",
             "cache_used": true
           },
           {
@@ -6484,13 +6426,13 @@
           {
             "fs": "m:90+t:3",
             "page": 2,
-            "error": "https://push2.eastmoney.com/api/qt/clist/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway, URLError: <urlopen error [Errno 11001] getaddrinfo failed>",
+            "error": "https://push2.eastmoney.com/api/qt/clist/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway, URLError: <urlopen error [Errno 11001] getaddrinfo failed>, HTTPError: HTTP Error 502: Bad Gateway",
             "cache_used": true
           },
           {
             "fs": "m:90+t:3",
             "page": 3,
-            "error": "scan collection budget exhausted",
+            "error": "https://push2.eastmoney.com/api/qt/clist/get: URLError: <urlopen error [Errno 11001] getaddrinfo failed>, TimeoutError: timed out",
             "cache_used": true
           },
           {
@@ -6523,7 +6465,7 @@
     "daily_histories": 0,
     "board_limit": 8,
     "stock_limit": 100,
-    "collection_budget_seconds": 139.5364622999914,
+    "collection_budget_seconds": 139.28106340003433,
     "preselection": "price <=30 preferred, positive main flow and flow/turnover; overlapping boards deduplicated"
   },
   "rules": {
