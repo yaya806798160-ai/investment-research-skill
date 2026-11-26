@@ -1,0 +1,734 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-11-26T11:00:42+08:00",
+  "source_time": "2026-11-26T08:00:00+08:00",
+  "expires_at": "2026-11-26T08:08:00+08:00",
+  "trade_date": "2026-11-26",
+  "market_time": "08:00:00",
+  "data_sources": [
+    {
+      "source": "index:上证",
+      "via": "Eastmoney direct",
+      "source_time": "2026-11-26T11:00:06+08:00",
+      "fallback_used": false,
+      "stale": false
+    },
+    {
+      "source": "index:创业板",
+      "via": "Eastmoney direct",
+      "source_time": "2026-11-26T11:00:06+08:00",
+      "fallback_used": false,
+      "stale": false
+    },
+    {
+      "source": "index:科创50",
+      "via": "Eastmoney direct",
+      "source_time": "2026-11-26T11:00:06+08:00",
+      "fallback_used": false,
+      "stale": false
+    },
+    {
+      "source": "clist:m:90+t:2,m:90+t:3",
+      "via": "Eastmoney direct",
+      "fallback_used": false,
+      "rows": 1050,
+      "pages": 11
+    },
+    {
+      "source": "clist:m:0+t:6,m:0+t:80,m:1+t:2,m:1+t:23",
+      "via": "Eastmoney direct",
+      "fallback_used": false,
+      "rows": 5565,
+      "pages": 56
+    }
+  ],
+  "source_errors": [],
+  "source": [
+    "Investment OS local proxy",
+    "Eastmoney push2 via /emq/",
+    "Eastmoney public push2 IPv4 fallback"
+  ],
+  "stale": true,
+  "partial": false,
+  "stale_after_minutes": 8,
+  "stale_sources": [
+    "breadth"
+  ],
+  "missing": [],
+  "indices": {
+    "上证": {
+      "code": "000001",
+      "name": "上证指数",
+      "price": 3487.75,
+      "pct": 0.32,
+      "turnover": 331734729039.9,
+      "volume": 244972732,
+      "source_time": "2026-11-26T11:00:06+08:00"
+    },
+    "创业板": {
+      "code": "399006",
+      "name": "创业板指",
+      "price": 2190.56,
+      "pct": 0.32,
+      "turnover": 185490020345.7,
+      "volume": 87267868,
+      "source_time": "2026-11-26T11:00:06+08:00"
+    },
+    "科创50": {
+      "code": "000688",
+      "name": "科创50",
+      "price": 1179.56,
+      "pct": -0.55,
+      "turnover": 41245910655.2,
+      "volume": 4474904,
+      "source_time": "2026-11-26T11:00:06+08:00"
+    }
+  },
+  "breadth": {
+    "source_time": "2026-11-26T08:00:00+08:00",
+    "oldest_quote_time": "2026-11-26T08:00:00+08:00",
+    "stock_count": 5565,
+    "up": 2914,
+    "down": 2054,
+    "flat": 597,
+    "limit_up_20cm_count": 4,
+    "limit_up_10cm_count": 51,
+    "limit_up_20cm": [
+      {
+        "code": "301190",
+        "name": "善水科技",
+        "pct": 20.0,
+        "main_flow": 48740783.0
+      },
+      {
+        "code": "301112",
+        "name": "信邦智能",
+        "pct": 19.99,
+        "main_flow": 15730159.0
+      },
+      {
+        "code": "301059",
+        "name": "金三江",
+        "pct": 20.04,
+        "main_flow": 19924123.0
+      },
+      {
+        "code": "301041",
+        "name": "金百泽",
+        "pct": 20.01,
+        "main_flow": 76182637.0
+      }
+    ],
+    "limit_up_10cm": [
+      {
+        "code": "605598",
+        "name": "上海港湾",
+        "pct": 10.01,
+        "main_flow": 65961399.0
+      },
+      {
+        "code": "605058",
+        "name": "澳弘电子",
+        "pct": 9.99,
+        "main_flow": 131715011.0
+      },
+      {
+        "code": "603703",
+        "name": "盛洋科技",
+        "pct": 9.95,
+        "main_flow": 46433520.0
+      },
+      {
+        "code": "603396",
+        "name": "金辰股份",
+        "pct": 10.02,
+        "main_flow": 30282037.0
+      },
+      {
+        "code": "603386",
+        "name": "骏亚科技",
+        "pct": 10.0,
+        "main_flow": 89438623.0
+      },
+      {
+        "code": "603336",
+        "name": "宏辉果蔬",
+        "pct": 10.07,
+        "main_flow": 37212300.0
+      },
+      {
+        "code": "603278",
+        "name": "大业股份",
+        "pct": 10.01,
+        "main_flow": 83323415.0
+      },
+      {
+        "code": "603203",
+        "name": "快克智能",
+        "pct": 9.99,
+        "main_flow": 51850889.0
+      },
+      {
+        "code": "603030",
+        "name": "全筑股份",
+        "pct": 9.96,
+        "main_flow": -99335335.0
+      },
+      {
+        "code": "600722",
+        "name": "金牛化工",
+        "pct": 10.04,
+        "main_flow": 140723104.0
+      },
+      {
+        "code": "600629",
+        "name": "华建集团",
+        "pct": 10.01,
+        "main_flow": 59697075.0
+      },
+      {
+        "code": "600628",
+        "name": "新世界",
+        "pct": 10.0,
+        "main_flow": 65759946.0
+      },
+      {
+        "code": "600610",
+        "name": "中毅达",
+        "pct": 9.97,
+        "main_flow": 94308482.0
+      },
+      {
+        "code": "600567",
+        "name": "山鹰国际",
+        "pct": 9.78,
+        "main_flow": 20060003.0
+      },
+      {
+        "code": "600520",
+        "name": "三佳科技",
+        "pct": 9.98,
+        "main_flow": 87932960.0
+      },
+      {
+        "code": "600499",
+        "name": "科达制造",
+        "pct": 10.03,
+        "main_flow": 84582453.0
+      },
+      {
+        "code": "600467",
+        "name": "好当家",
+        "pct": 10.0,
+        "main_flow": -231685581.0
+      },
+      {
+        "code": "600397",
+        "name": "江钨装备",
+        "pct": 10.04,
+        "main_flow": 82758362.0
+      },
+      {
+        "code": "600280",
+        "name": "中央商场",
+        "pct": 9.93,
+        "main_flow": 23757832.0
+      },
+      {
+        "code": "600229",
+        "name": "城市传媒",
+        "pct": 9.98,
+        "main_flow": 33296351.0
+      },
+      {
+        "code": "600185",
+        "name": "珠免集团",
+        "pct": 10.05,
+        "main_flow": 25669500.0
+      },
+      {
+        "code": "600180",
+        "name": "*ST瑞茂",
+        "pct": 9.84,
+        "main_flow": 2123926.0
+      },
+      {
+        "code": "600127",
+        "name": "金健米业",
+        "pct": 10.06,
+        "main_flow": 431336316.0
+      },
+      {
+        "code": "003040",
+        "name": "楚天龙",
+        "pct": 10.04,
+        "main_flow": 47343513.0
+      },
+      {
+        "code": "002949",
+        "name": "华阳国际",
+        "pct": 10.02,
+        "main_flow": 21035266.0
+      },
+      {
+        "code": "002872",
+        "name": "天圣制药",
+        "pct": 10.0,
+        "main_flow": 9411440.0
+      },
+      {
+        "code": "002721",
+        "name": "金一文化",
+        "pct": 10.05,
+        "main_flow": 55517634.0
+      },
+      {
+        "code": "002713",
+        "name": "东易日盛",
+        "pct": 9.99,
+        "main_flow": 16764583.0
+      },
+      {
+        "code": "002651",
+        "name": "利君股份",
+        "pct": 10.0,
+        "main_flow": 65670503.0
+      },
+      {
+        "code": "002639",
+        "name": "雪人集团",
+        "pct": 10.03,
+        "main_flow": 288534100.0
+      },
+      {
+        "code": "002565",
+        "name": "顺灏股份",
+        "pct": 10.05,
+        "main_flow": 116000172.0
+      },
+      {
+        "code": "002470",
+        "name": "金正大",
+        "pct": 10.06,
+        "main_flow": 115614728.0
+      },
+      {
+        "code": "002453",
+        "name": "华软科技",
+        "pct": 10.12,
+        "main_flow": 34142020.0
+      },
+      {
+        "code": "002324",
+        "name": "普利特",
+        "pct": 9.96,
+        "main_flow": 72609934.0
+      },
+      {
+        "code": "002246",
+        "name": "北化股份",
+        "pct": 9.99,
+        "main_flow": 62941417.0
+      },
+      {
+        "code": "002226",
+        "name": "江南化工",
+        "pct": 10.04,
+        "main_flow": 109241979.0
+      },
+      {
+        "code": "002199",
+        "name": "东晶电子",
+        "pct": 10.04,
+        "main_flow": 47685106.0
+      },
+      {
+        "code": "002197",
+        "name": "证通电子",
+        "pct": 9.98,
+        "main_flow": 92192764.0
+      },
+      {
+        "code": "002149",
+        "name": "西部材料",
+        "pct": 9.99,
+        "main_flow": 343165558.0
+      },
+      {
+        "code": "002144",
+        "name": "宏达高科",
+        "pct": 10.02,
+        "main_flow": -26374336.0
+      },
+      {
+        "code": "002141",
+        "name": "贤丰控股",
+        "pct": 9.95,
+        "main_flow": 185612562.0
+      },
+      {
+        "code": "002086",
+        "name": "东方海洋",
+        "pct": 9.68,
+        "main_flow": 527972816.0
+      },
+      {
+        "code": "002081",
+        "name": "金 螳 螂",
+        "pct": 10.05,
+        "main_flow": 425142833.0
+      },
+      {
+        "code": "002077",
+        "name": "大港股份",
+        "pct": 9.97,
+        "main_flow": 269927785.0
+      },
+      {
+        "code": "001226",
+        "name": "拓山重工",
+        "pct": 9.99,
+        "main_flow": 10056567.0
+      },
+      {
+        "code": "000993",
+        "name": "闽东电力",
+        "pct": 10.01,
+        "main_flow": 62276510.0
+      },
+      {
+        "code": "000912",
+        "name": "泸天化",
+        "pct": 10.1,
+        "main_flow": 36028395.0
+      },
+      {
+        "code": "000798",
+        "name": "中水渔业",
+        "pct": 10.05,
+        "main_flow": 51717757.0
+      },
+      {
+        "code": "000603",
+        "name": "盛达资源",
+        "pct": 10.0,
+        "main_flow": 141436746.0
+      },
+      {
+        "code": "000506",
+        "name": "招金黄金",
+        "pct": 9.97,
+        "main_flow": 145865992.0
+      },
+      {
+        "code": "000158",
+        "name": "常山北明",
+        "pct": 9.98,
+        "main_flow": 529378847.0
+      }
+    ]
+  },
+  "themes": {
+    "PCB": {
+      "board_code": "BK0877",
+      "board_name": "PCB",
+      "pct": 1.88,
+      "main_flow": 4238991616.0,
+      "super_large_flow": 3390892032.0,
+      "large_flow": 848099584.0,
+      "medium_flow": -2011291648.0,
+      "small_flow": -2197451008.0,
+      "main_flow_ratio": 5.37,
+      "source_time": "2026-11-26T11:00:12+08:00",
+      "limit_up_diffusion": {
+        "count": 0,
+        "stocks": [],
+        "note": "name-keyword approximation; board-level limit-up diffusion still preserved separately",
+        "board_name": "PCB"
+      }
+    },
+    "CPO/光模块": {
+      "board_code": "BK1128",
+      "board_name": "CPO概念",
+      "pct": 1.7,
+      "main_flow": 5190552320.0,
+      "super_large_flow": 3888215808.0,
+      "large_flow": 1302336512.0,
+      "medium_flow": -2738216448.0,
+      "small_flow": -2442749696.0,
+      "main_flow_ratio": 5.82,
+      "source_time": "2026-11-26T11:00:12+08:00",
+      "limit_up_diffusion": {
+        "count": 0,
+        "stocks": [],
+        "note": "name-keyword approximation; board-level limit-up diffusion still preserved separately",
+        "board_name": "CPO概念"
+      }
+    },
+    "AI算力": {
+      "board_code": "BK0922",
+      "board_name": "数据中心",
+      "pct": 0.82,
+      "main_flow": 3840638208.0,
+      "super_large_flow": 3299577856.0,
+      "large_flow": 541060352.0,
+      "medium_flow": -1823432448.0,
+      "small_flow": -1984253696.0,
+      "main_flow_ratio": 5.02,
+      "source_time": "2026-11-26T11:00:12+08:00",
+      "limit_up_diffusion": {
+        "count": 0,
+        "stocks": [],
+        "note": "name-keyword approximation; board-level limit-up diffusion still preserved separately",
+        "board_name": "数据中心"
+      }
+    },
+    "半导体设备": {
+      "board_code": "BK1326",
+      "board_name": "半导体设备",
+      "pct": -0.26,
+      "main_flow": -701213552.0,
+      "super_large_flow": -138948272.0,
+      "large_flow": -562265280.0,
+      "medium_flow": 495731456.0,
+      "small_flow": 205377104.0,
+      "main_flow_ratio": -3.99,
+      "source_time": "2026-11-26T11:00:12+08:00",
+      "limit_up_diffusion": {
+        "count": 0,
+        "stocks": [],
+        "note": "name-keyword approximation; board-level limit-up diffusion still preserved separately",
+        "board_name": "半导体设备"
+      }
+    },
+    "国产GPU/AI芯片": {
+      "board_code": "BK1101",
+      "board_name": "先进封装",
+      "pct": 1.02,
+      "main_flow": 1598455296.0,
+      "super_large_flow": 1607693568.0,
+      "large_flow": -9238272.0,
+      "medium_flow": -967092992.0,
+      "small_flow": -639709184.0,
+      "main_flow_ratio": 2.79,
+      "source_time": "2026-11-26T11:00:12+08:00",
+      "limit_up_diffusion": {
+        "count": 0,
+        "stocks": [],
+        "note": "name-keyword approximation; board-level limit-up diffusion still preserved separately",
+        "board_name": "先进封装"
+      }
+    }
+  },
+  "fund_mapping": {
+    "021528": {
+      "name": "财通成长C",
+      "themes": [
+        "CPO/光模块",
+        "PCB",
+        "AI算力"
+      ],
+      "theme_pct_avg": 1.467,
+      "theme_main_flow_sum": 13270182144.0
+    },
+    "017811": {
+      "name": "东方人工智能",
+      "themes": [
+        "半导体设备"
+      ],
+      "theme_pct_avg": -0.26,
+      "theme_main_flow_sum": -701213552.0
+    },
+    "018123": {
+      "name": "永赢数字经济智选C",
+      "themes": [
+        "国产GPU/AI芯片",
+        "AI算力"
+      ],
+      "theme_pct_avg": 0.92,
+      "theme_main_flow_sum": 5439093504.0
+    },
+    "008888": {
+      "name": "华夏国证半导体",
+      "themes": [
+        "半导体设备",
+        "国产GPU/AI芯片"
+      ],
+      "theme_pct_avg": 0.38,
+      "theme_main_flow_sum": 897241744.0
+    }
+  },
+  "rules": {
+    "local_strength_independent_confirmation": true,
+    "note": "PCB/CPO/etc can be locally strong even when broad communication/semiconductor flow is negative; do not require whole-tech confirmation.",
+    "empty_themes_breadth_means_source_failure_not_no_activity": true,
+    "reader_must_recheck_age_minutes": 8
+  },
+  "short_scan": {
+    "generated_at": "2026-11-26T11:02:38+08:00",
+    "market_time": "2026-11-26T11:00:42+08:00",
+    "stale": false,
+    "partial": false,
+    "coverage": {
+      "industry_boards": 496,
+      "concept_boards": 554,
+      "pagination": {
+        "industry": {
+          "fs": "m:90+t:2",
+          "fid": "f12",
+          "pz": 100,
+          "fields": "f2,f3,f5,f6,f8,f10,f12,f13,f14,f15,f16,f17,f18,f62,f66,f124",
+          "expected_rows": 496,
+          "collected_rows": 496,
+          "succeeded_pages": [
+            {
+              "page": 1,
+              "route": "live"
+            },
+            {
+              "page": 2,
+              "route": "live"
+            },
+            {
+              "page": 3,
+              "route": "live"
+            },
+            {
+              "page": 4,
+              "route": "live"
+            },
+            {
+              "page": 5,
+              "route": "live"
+            }
+          ],
+          "pages_succeeded": [
+            {
+              "page": 1,
+              "route": "live"
+            },
+            {
+              "page": 2,
+              "route": "live"
+            },
+            {
+              "page": 3,
+              "route": "live"
+            },
+            {
+              "page": 4,
+              "route": "live"
+            },
+            {
+              "page": 5,
+              "route": "live"
+            }
+          ],
+          "failed_pages": [],
+          "partial": false,
+          "cache_used": false,
+          "route": "Eastmoney",
+          "source_time": "2026-11-26T11:00:42+08:00",
+          "stale": false,
+          "source_errors": []
+        },
+        "concept": {
+          "fs": "m:90+t:3",
+          "fid": "f12",
+          "pz": 100,
+          "fields": "f2,f3,f5,f6,f8,f10,f12,f13,f14,f15,f16,f17,f18,f62,f66,f124",
+          "expected_rows": 554,
+          "collected_rows": 554,
+          "succeeded_pages": [
+            {
+              "page": 1,
+              "route": "live"
+            },
+            {
+              "page": 2,
+              "route": "live"
+            },
+            {
+              "page": 3,
+              "route": "live"
+            },
+            {
+              "page": 4,
+              "route": "live"
+            },
+            {
+              "page": 5,
+              "route": "live"
+            },
+            {
+              "page": 6,
+              "route": "live"
+            }
+          ],
+          "pages_succeeded": [
+            {
+              "page": 1,
+              "route": "live"
+            },
+            {
+              "page": 2,
+              "route": "live"
+            },
+            {
+              "page": 3,
+              "route": "live"
+            },
+            {
+              "page": 4,
+              "route": "live"
+            },
+            {
+              "page": 5,
+              "route": "live"
+            },
+            {
+              "page": 6,
+              "route": "live"
+            }
+          ],
+          "failed_pages": [],
+          "partial": false,
+          "cache_used": false,
+          "route": "Eastmoney",
+          "source_time": "2026-11-26T11:00:42+08:00",
+          "stale": false,
+          "source_errors": []
+        }
+      },
+      "partial": false,
+      "positive_price_and_flow_boards": 525,
+      "selected_boards": 8,
+      "unique_constituents": 95,
+      "fully_assessed": 95,
+      "assessed_records": 95,
+      "daily_histories": 95,
+      "board_limit": 8,
+      "stock_limit": 100,
+      "collection_budget_seconds": 143.66483229992446,
+      "preselection": "price <=30 preferred, positive main flow and flow/turnover; overlapping boards deduplicated"
+    },
+    "strong_boards": 8,
+    "candidates": [
+      "000975",
+      "600610",
+      "002815",
+      "000902",
+      "600988",
+      "000798",
+      "688183",
+      "603386",
+      "603395",
+      "301282"
+    ],
+    "top3": [
+      "000975",
+      "600610",
+      "002815"
+    ]
+  }
+}
