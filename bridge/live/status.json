@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "worker_alive": true,
-  "generated_at": "2026-11-26T13:30:43+08:00",
-  "last_collection_at": "2026-11-26T13:30:43+08:00",
+  "generated_at": "2026-11-26T14:30:42+08:00",
+  "last_collection_at": "2026-11-26T14:30:42+08:00",
   "last_success_at": null,
   "last_push_at": "2026-11-13T14:45:42+08:00",
   "current_commit": "5a168a9babf5b47b0019aed30f654a7cec4f179b",
@@ -11,80 +11,80 @@
   "market_source_status": {
     "investment_os_proxy": "failed",
     "eastmoney_public_fallback": "ok",
-    "tencent_backup": "ok",
+    "tencent_backup": "unused",
     "indices_ok": true,
-    "boards_ok": false,
+    "boards_ok": true,
     "breadth_ok": true
   },
   "short_scan_status": "stale",
   "short_scan_errors": [
     {
+      "source": "board_history:BK0732",
+      "error": "https://push2his.eastmoney.com/api/qt/stock/kline/get: RemoteDisconnected: Remote end closed connection without response, HTTPError: HTTP Error 502: Bad Gateway, RemoteDisconnected: Remote end closed connection without response, HTTPError: HTTP Error 502: Bad Gateway"
+    },
+    {
       "source": "board_history:BK1433",
       "error": "https://push2his.eastmoney.com/api/qt/stock/kline/get: RemoteDisconnected: Remote end closed connection without response, HTTPError: HTTP Error 502: Bad Gateway, RemoteDisconnected: Remote end closed connection without response, HTTPError: HTTP Error 502: Bad Gateway"
     },
     {
-      "source": "board_history:BK1340",
-      "error": "https://push2his.eastmoney.com/api/qt/stock/kline/get: RemoteDisconnected: Remote end closed connection without response, HTTPError: HTTP Error 502: Bad Gateway, RemoteDisconnected: Remote end closed connection without response, HTTPError: HTTP Error 502: Bad Gateway"
+      "source": "core_minutes:200992",
+      "error": "https://push2his.eastmoney.com/api/qt/stock/trends2/get: RemoteDisconnected: Remote end closed connection without response, HTTPError: HTTP Error 502: Bad Gateway, RemoteDisconnected: Remote end closed connection without response, HTTPError: HTTP Error 502: Bad Gateway"
     },
     {
-      "source": "board_history:BK1516",
-      "error": "https://push2his.eastmoney.com/api/qt/stock/kline/get: RemoteDisconnected: Remote end closed connection without response, HTTPError: HTTP Error 502: Bad Gateway, RemoteDisconnected: Remote end closed connection without response, HTTPError: HTTP Error 502: Bad Gateway"
+      "source": "board_minutes:BK1432",
+      "error": "https://push2his.eastmoney.com/api/qt/stock/trends2/get: RemoteDisconnected: Remote end closed connection without response, HTTPError: HTTP Error 502: Bad Gateway, RemoteDisconnected: Remote end closed connection without response, HTTPError: HTTP Error 502: Bad Gateway"
     },
     {
-      "source": "board_history:BK1574",
-      "error": "https://push2his.eastmoney.com/api/qt/stock/kline/get: RemoteDisconnected: Remote end closed connection without response, HTTPError: HTTP Error 502: Bad Gateway, RemoteDisconnected: Remote end closed connection without response, HTTPError: HTTP Error 502: Bad Gateway"
-    },
-    {
-      "source": "daily:688655",
-      "error": "scan collection budget exhausted before daily fallback"
+      "source": "core_minutes:600938",
+      "error": "scan collection budget exhausted"
     }
   ],
   "partial": true,
-  "successful_pages": 8,
-  "cached_pages": 3,
+  "successful_pages": 10,
+  "cached_pages": 1,
   "proxy_health": "ok",
   "proxy_errors": [
     {
-      "tested_at": "2026-11-26T13:33:03+08:00",
+      "tested_at": "2026-11-26T14:32:45+08:00",
       "source": "Investment OS /emhis/",
       "route": "Investment OS /emhis/",
-      "url": "http://127.0.0.1:8080/emhis/api/qt/stock/fflow/daykline/get?secid=0.002237&klt=101&lmt=12&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56",
+      "url": "http://127.0.0.1:8080/emhis/api/qt/stock/fflow/daykline/get?secid=0.000912&klt=101&lmt=12&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56",
       "http_status": 502,
       "first_200_bytes": "{\"code\":502,\"message\":\"proxy error: Remote end closed connection without response\",\"data\":null}",
       "exception_type": "HTTPError",
       "success": false,
       "error": "HTTP Error 502: Bad Gateway",
-      "elapsed_seconds": 4.366,
+      "elapsed_seconds": 4.358,
       "round": 1
     },
     {
-      "tested_at": "2026-11-26T13:33:02+08:00",
+      "tested_at": "2026-11-26T14:32:55+08:00",
       "source": "Investment OS /emhis/",
       "route": "Investment OS /emhis/",
-      "url": "http://127.0.0.1:8080/emhis/api/qt/stock/trends2/get?secid=0.920821&ndays=1&iscr=0&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6%2Cf7%2Cf8%2Cf9%2Cf10%2Cf11&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58",
+      "url": "http://127.0.0.1:8080/emhis/api/qt/stock/fflow/daykline/get?secid=0.000912&klt=101&lmt=12&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56",
       "http_status": 502,
       "first_200_bytes": "{\"code\":502,\"message\":\"proxy error: Remote end closed connection without response\",\"data\":null}",
       "exception_type": "HTTPError",
       "success": false,
       "error": "HTTP Error 502: Bad Gateway",
-      "elapsed_seconds": 5.186,
-      "round": 1
+      "elapsed_seconds": 5.43,
+      "round": 2
     },
     {
-      "tested_at": "2026-11-26T13:33:02+08:00",
+      "tested_at": "2026-11-26T14:32:45+08:00",
       "source": "Investment OS /emhis/",
       "route": "Investment OS /emhis/",
-      "url": "http://127.0.0.1:8080/emhis/api/qt/stock/fflow/daykline/get?secid=1.600547&klt=101&lmt=12&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56",
+      "url": "http://127.0.0.1:8080/emhis/api/qt/stock/fflow/daykline/get?secid=0.000506&klt=101&lmt=12&fields1=f1%2Cf2%2Cf3&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56",
       "http_status": 502,
       "first_200_bytes": "{\"code\":502,\"message\":\"proxy error: Remote end closed connection without response\",\"data\":null}",
       "exception_type": "HTTPError",
       "success": false,
       "error": "HTTP Error 502: Bad Gateway",
-      "elapsed_seconds": 4.913,
+      "elapsed_seconds": 4.284,
       "round": 1
     }
   ],
-  "failed_pages": 3,
+  "failed_pages": 1,
   "pagination": {
     "industry": {
       "fs": "m:90+t:2",
@@ -169,11 +169,11 @@
       "succeeded_pages": [
         {
           "page": 1,
-          "route": "cache"
+          "route": "live"
         },
         {
           "page": 2,
-          "route": "cache"
+          "route": "live"
         },
         {
           "page": 3,
@@ -195,11 +195,11 @@
       "pages_succeeded": [
         {
           "page": 1,
-          "route": "cache"
+          "route": "live"
         },
         {
           "page": 2,
-          "route": "cache"
+          "route": "live"
         },
         {
           "page": 3,
@@ -218,50 +218,23 @@
           "route": "live"
         }
       ],
-      "failed_pages": [
-        {
-          "fs": "m:90+t:3",
-          "page": 1,
-          "error": "https://push2.eastmoney.com/api/qt/clist/get: RemoteDisconnected: Remote end closed connection without response, HTTPError: HTTP Error 502: Bad Gateway, RemoteDisconnected: Remote end closed connection without response, HTTPError: HTTP Error 502: Bad Gateway",
-          "cache_used": true
-        },
-        {
-          "fs": "m:90+t:3",
-          "page": 2,
-          "error": "https://push2.eastmoney.com/api/qt/clist/get: RemoteDisconnected: Remote end closed connection without response, HTTPError: HTTP Error 502: Bad Gateway, RemoteDisconnected: Remote end closed connection without response, HTTPError: HTTP Error 502: Bad Gateway",
-          "cache_used": true
-        }
-      ],
-      "partial": true,
-      "cache_used": true,
+      "failed_pages": [],
+      "partial": false,
+      "cache_used": false,
       "route": "Eastmoney",
-      "source_time": "2026-11-26T11:00:42+08:00",
-      "stale": true,
-      "source_errors": [
-        {
-          "fs": "m:90+t:3",
-          "page": 1,
-          "error": "https://push2.eastmoney.com/api/qt/clist/get: RemoteDisconnected: Remote end closed connection without response, HTTPError: HTTP Error 502: Bad Gateway, RemoteDisconnected: Remote end closed connection without response, HTTPError: HTTP Error 502: Bad Gateway",
-          "cache_used": true
-        },
-        {
-          "fs": "m:90+t:3",
-          "page": 2,
-          "error": "https://push2.eastmoney.com/api/qt/clist/get: RemoteDisconnected: Remote end closed connection without response, HTTPError: HTTP Error 502: Bad Gateway, RemoteDisconnected: Remote end closed connection without response, HTTPError: HTTP Error 502: Bad Gateway",
-          "cache_used": true
-        }
-      ]
+      "source_time": "2026-11-26T14:30:51+08:00",
+      "stale": false,
+      "source_errors": []
     }
   },
-  "last_data_success_at": "2026-11-26T13:32:59+08:00",
+  "last_data_success_at": "2026-11-26T14:33:01+08:00",
   "consecutive_data_failures": 0,
-  "scan_generated_at": "2026-11-26T13:33:07+08:00",
-  "consecutive_failures": 227,
+  "scan_generated_at": "2026-11-26T14:33:03+08:00",
+  "consecutive_failures": 228,
   "stale_after_minutes": 8,
   "market_window": true,
   "rules": {
     "reader_must_recheck_age_minutes": 8,
     "empty_candidates_means_scanner_failed_not_no_opportunities": true
-  },
-  "status_publication_error": "CalledProcessError: Command '['git', 'push']' returned non-zero exit status 128."
+  }
 }
