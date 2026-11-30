@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T13:30:42+08:00",
+  "generated_at": "2026-11-30T14:30:42+08:00",
   "source_time": "2026-11-30T08:00:00+08:00",
   "expires_at": "2026-11-30T08:08:00+08:00",
   "trade_date": "2026-11-30",
@@ -9,135 +9,187 @@
     {
       "source": "index:上证",
       "via": "Eastmoney direct",
-      "source_time": "2026-11-30T13:30:06+08:00",
+      "source_time": "2026-11-30T14:30:03+08:00",
       "fallback_used": false,
       "stale": false
     },
     {
       "source": "index:创业板",
       "via": "Eastmoney direct",
-      "source_time": "2026-11-30T13:30:06+08:00",
+      "source_time": "2026-11-30T14:30:00+08:00",
       "fallback_used": false,
       "stale": false
     },
     {
       "source": "index:科创50",
       "via": "Eastmoney direct",
-      "source_time": "2026-11-30T13:30:06+08:00",
+      "source_time": "2026-11-30T14:30:03+08:00",
       "fallback_used": false,
       "stale": false
     },
     {
       "source": "clist:m:90+t:2,m:90+t:3",
       "via": "Eastmoney direct",
-      "fallback_used": false,
+      "fallback_used": true,
       "rows": 1058,
       "pages": 11
     },
     {
       "source": "clist:m:0+t:6,m:0+t:80,m:1+t:2,m:1+t:23",
-      "rows": 2300,
-      "pages": 23,
+      "rows": 400,
+      "pages": 4,
       "partial": true,
-      "failed_page": 24,
+      "failed_page": 5,
       "failure": "request failed"
     }
   ],
   "source_errors": [
     {
-      "tested_at": "2026-11-30T13:30:27+08:00",
+      "tested_at": "2026-11-30T14:30:04+08:00",
       "source": "Eastmoney direct",
       "route": "Eastmoney direct",
-      "url": "https://push2.eastmoney.com/api/qt/clist/get?po=1&np=1&fltt=2&invt=2&fid=f12&fs=m%3A0%2Bt%3A6%2Cm%3A0%2Bt%3A80%2Cm%3A1%2Bt%3A2%2Cm%3A1%2Bt%3A23&fields=f12%2Cf14%2Cf2%2Cf3%2Cf62%2Cf124&pn=20&pz=100",
+      "url": "https://push2.eastmoney.com/api/qt/clist/get?po=1&np=1&fltt=2&invt=2&fs=m%3A90%2Bt%3A2%2Cm%3A90%2Bt%3A3&fields=f12%2Cf14%2Cf2%2Cf3%2Cf62%2Cf66%2Cf69%2Cf72%2Cf75%2Cf78%2Cf81%2Cf84%2Cf87%2Cf124%2Cf184&pn=1&pz=100&fid=f12",
       "http_status": null,
       "first_200_bytes": null,
       "exception_type": "RemoteDisconnected",
       "success": false,
       "error": "Remote end closed connection without response",
-      "elapsed_seconds": 0.592,
+      "elapsed_seconds": 0.581,
       "round": 1
     },
     {
-      "tested_at": "2026-11-30T13:30:29+08:00",
-      "source": "Eastmoney direct",
-      "route": "Eastmoney direct",
-      "url": "https://push2.eastmoney.com/api/qt/clist/get?po=1&np=1&fltt=2&invt=2&fid=f12&fs=m%3A0%2Bt%3A6%2Cm%3A0%2Bt%3A80%2Cm%3A1%2Bt%3A2%2Cm%3A1%2Bt%3A23&fields=f12%2Cf14%2Cf2%2Cf3%2Cf62%2Cf124&pn=21&pz=100",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "RemoteDisconnected",
-      "success": false,
-      "error": "Remote end closed connection without response",
-      "elapsed_seconds": 0.563,
-      "round": 1
-    },
-    {
-      "tested_at": "2026-11-30T13:30:31+08:00",
-      "source": "Eastmoney direct",
-      "route": "Eastmoney direct",
-      "url": "https://push2.eastmoney.com/api/qt/clist/get?po=1&np=1&fltt=2&invt=2&fid=f12&fs=m%3A0%2Bt%3A6%2Cm%3A0%2Bt%3A80%2Cm%3A1%2Bt%3A2%2Cm%3A1%2Bt%3A23&fields=f12%2Cf14%2Cf2%2Cf3%2Cf62%2Cf124&pn=22&pz=100",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "RemoteDisconnected",
-      "success": false,
-      "error": "Remote end closed connection without response",
-      "elapsed_seconds": 0.463,
-      "round": 1
-    },
-    {
-      "tested_at": "2026-11-30T13:30:31+08:00",
+      "tested_at": "2026-11-30T14:30:04+08:00",
       "source": "Investment OS /emq/",
       "route": "Investment OS /emq/",
-      "url": "http://127.0.0.1:8080/emq/api/qt/clist/get?po=1&np=1&fltt=2&invt=2&fid=f12&fs=m%3A0%2Bt%3A6%2Cm%3A0%2Bt%3A80%2Cm%3A1%2Bt%3A2%2Cm%3A1%2Bt%3A23&fields=f12%2Cf14%2Cf2%2Cf3%2Cf62%2Cf124&pn=22&pz=100",
+      "url": "http://127.0.0.1:8080/emq/api/qt/clist/get?po=1&np=1&fltt=2&invt=2&fs=m%3A90%2Bt%3A2%2Cm%3A90%2Bt%3A3&fields=f12%2Cf14%2Cf2%2Cf3%2Cf62%2Cf66%2Cf69%2Cf72%2Cf75%2Cf78%2Cf81%2Cf84%2Cf87%2Cf124%2Cf184&pn=1&pz=100&fid=f12",
       "http_status": 502,
       "first_200_bytes": "{\"code\":502,\"message\":\"proxy error: Remote end closed connection without response\",\"data\":null}",
       "exception_type": "HTTPError",
       "success": false,
       "error": "HTTP Error 502: Bad Gateway",
-      "elapsed_seconds": 1.409,
+      "elapsed_seconds": 1.745,
       "round": 1
     },
     {
-      "tested_at": "2026-11-30T13:30:37+08:00",
+      "tested_at": "2026-11-30T14:30:10+08:00",
       "source": "Eastmoney direct",
       "route": "Eastmoney direct",
-      "url": "https://push2.eastmoney.com/api/qt/clist/get?po=1&np=1&fltt=2&invt=2&fid=f12&fs=m%3A0%2Bt%3A6%2Cm%3A0%2Bt%3A80%2Cm%3A1%2Bt%3A2%2Cm%3A1%2Bt%3A23&fields=f12%2Cf14%2Cf2%2Cf3%2Cf62%2Cf124&pn=22&pz=100",
+      "url": "https://push2.eastmoney.com/api/qt/clist/get?po=1&np=1&fltt=2&invt=2&fs=m%3A90%2Bt%3A2%2Cm%3A90%2Bt%3A3&fields=f12%2Cf14%2Cf2%2Cf3%2Cf62%2Cf66%2Cf69%2Cf72%2Cf75%2Cf78%2Cf81%2Cf84%2Cf87%2Cf124%2Cf184&pn=1&pz=100&fid=f12",
       "http_status": null,
       "first_200_bytes": null,
       "exception_type": "RemoteDisconnected",
       "success": false,
       "error": "Remote end closed connection without response",
-      "elapsed_seconds": 0.484,
+      "elapsed_seconds": 0.685,
       "round": 2
     },
     {
-      "tested_at": "2026-11-30T13:30:40+08:00",
+      "tested_at": "2026-11-30T14:30:16+08:00",
       "source": "Eastmoney direct",
       "route": "Eastmoney direct",
-      "url": "https://push2.eastmoney.com/api/qt/clist/get?po=1&np=1&fltt=2&invt=2&fid=f12&fs=m%3A0%2Bt%3A6%2Cm%3A0%2Bt%3A80%2Cm%3A1%2Bt%3A2%2Cm%3A1%2Bt%3A23&fields=f12%2Cf14%2Cf2%2Cf3%2Cf62%2Cf124&pn=24&pz=100",
+      "url": "https://push2.eastmoney.com/api/qt/clist/get?po=1&np=1&fltt=2&invt=2&fs=m%3A90%2Bt%3A2%2Cm%3A90%2Bt%3A3&fields=f12%2Cf14%2Cf2%2Cf3%2Cf62%2Cf66%2Cf69%2Cf72%2Cf75%2Cf78%2Cf81%2Cf84%2Cf87%2Cf124%2Cf184&pn=6&pz=100&fid=f12",
       "http_status": null,
       "first_200_bytes": null,
       "exception_type": "RemoteDisconnected",
       "success": false,
       "error": "Remote end closed connection without response",
-      "elapsed_seconds": 0.534,
+      "elapsed_seconds": 0.548,
       "round": 1
     },
     {
-      "tested_at": "2026-11-30T13:30:40+08:00",
+      "tested_at": "2026-11-30T14:30:16+08:00",
       "source": "Investment OS /emq/",
       "route": "Investment OS /emq/",
-      "url": "http://127.0.0.1:8080/emq/api/qt/clist/get?po=1&np=1&fltt=2&invt=2&fid=f12&fs=m%3A0%2Bt%3A6%2Cm%3A0%2Bt%3A80%2Cm%3A1%2Bt%3A2%2Cm%3A1%2Bt%3A23&fields=f12%2Cf14%2Cf2%2Cf3%2Cf62%2Cf124&pn=24&pz=100",
+      "url": "http://127.0.0.1:8080/emq/api/qt/clist/get?po=1&np=1&fltt=2&invt=2&fs=m%3A90%2Bt%3A2%2Cm%3A90%2Bt%3A3&fields=f12%2Cf14%2Cf2%2Cf3%2Cf62%2Cf66%2Cf69%2Cf72%2Cf75%2Cf78%2Cf81%2Cf84%2Cf87%2Cf124%2Cf184&pn=6&pz=100&fid=f12",
       "http_status": 502,
       "first_200_bytes": "{\"code\":502,\"message\":\"proxy error: Remote end closed connection without response\",\"data\":null}",
       "exception_type": "HTTPError",
       "success": false,
       "error": "HTTP Error 502: Bad Gateway",
-      "elapsed_seconds": 1.42,
+      "elapsed_seconds": 1.616,
+      "round": 1
+    },
+    {
+      "tested_at": "2026-11-30T14:30:22+08:00",
+      "source": "Eastmoney direct",
+      "route": "Eastmoney direct",
+      "url": "https://push2.eastmoney.com/api/qt/clist/get?po=1&np=1&fltt=2&invt=2&fs=m%3A90%2Bt%3A2%2Cm%3A90%2Bt%3A3&fields=f12%2Cf14%2Cf2%2Cf3%2Cf62%2Cf66%2Cf69%2Cf72%2Cf75%2Cf78%2Cf81%2Cf84%2Cf87%2Cf124%2Cf184&pn=6&pz=100&fid=f12",
+      "http_status": null,
+      "first_200_bytes": null,
+      "exception_type": "RemoteDisconnected",
+      "success": false,
+      "error": "Remote end closed connection without response",
+      "elapsed_seconds": 0.577,
+      "round": 2
+    },
+    {
+      "tested_at": "2026-11-30T14:30:25+08:00",
+      "source": "Eastmoney direct",
+      "route": "Eastmoney direct",
+      "url": "https://push2.eastmoney.com/api/qt/clist/get?po=1&np=1&fltt=2&invt=2&fs=m%3A90%2Bt%3A2%2Cm%3A90%2Bt%3A3&fields=f12%2Cf14%2Cf2%2Cf3%2Cf62%2Cf66%2Cf69%2Cf72%2Cf75%2Cf78%2Cf81%2Cf84%2Cf87%2Cf124%2Cf184&pn=7&pz=100&fid=f12",
+      "http_status": null,
+      "first_200_bytes": null,
+      "exception_type": "RemoteDisconnected",
+      "success": false,
+      "error": "Remote end closed connection without response",
+      "elapsed_seconds": 0.617,
+      "round": 1
+    },
+    {
+      "tested_at": "2026-11-30T14:30:31+08:00",
+      "source": "Eastmoney direct",
+      "route": "Eastmoney direct",
+      "url": "https://push2.eastmoney.com/api/qt/clist/get?po=1&np=1&fltt=2&invt=2&fid=f12&fs=m%3A0%2Bt%3A6%2Cm%3A0%2Bt%3A80%2Cm%3A1%2Bt%3A2%2Cm%3A1%2Bt%3A23&fields=f12%2Cf14%2Cf2%2Cf3%2Cf62%2Cf124&pn=3&pz=100",
+      "http_status": null,
+      "first_200_bytes": null,
+      "exception_type": "RemoteDisconnected",
+      "success": false,
+      "error": "Remote end closed connection without response",
+      "elapsed_seconds": 0.601,
+      "round": 1
+    },
+    {
+      "tested_at": "2026-11-30T14:30:32+08:00",
+      "source": "Investment OS /emq/",
+      "route": "Investment OS /emq/",
+      "url": "http://127.0.0.1:8080/emq/api/qt/clist/get?po=1&np=1&fltt=2&invt=2&fid=f12&fs=m%3A0%2Bt%3A6%2Cm%3A0%2Bt%3A80%2Cm%3A1%2Bt%3A2%2Cm%3A1%2Bt%3A23&fields=f12%2Cf14%2Cf2%2Cf3%2Cf62%2Cf124&pn=3&pz=100",
+      "http_status": 502,
+      "first_200_bytes": "{\"code\":502,\"message\":\"proxy error: Remote end closed connection without response\",\"data\":null}",
+      "exception_type": "HTTPError",
+      "success": false,
+      "error": "HTTP Error 502: Bad Gateway",
+      "elapsed_seconds": 1.621,
+      "round": 1
+    },
+    {
+      "tested_at": "2026-11-30T14:30:38+08:00",
+      "source": "Eastmoney direct",
+      "route": "Eastmoney direct",
+      "url": "https://push2.eastmoney.com/api/qt/clist/get?po=1&np=1&fltt=2&invt=2&fid=f12&fs=m%3A0%2Bt%3A6%2Cm%3A0%2Bt%3A80%2Cm%3A1%2Bt%3A2%2Cm%3A1%2Bt%3A23&fields=f12%2Cf14%2Cf2%2Cf3%2Cf62%2Cf124&pn=3&pz=100",
+      "http_status": null,
+      "first_200_bytes": null,
+      "exception_type": "RemoteDisconnected",
+      "success": false,
+      "error": "Remote end closed connection without response",
+      "elapsed_seconds": 0.587,
+      "round": 2
+    },
+    {
+      "tested_at": "2026-11-30T14:30:40+08:00",
+      "source": "Eastmoney direct",
+      "route": "Eastmoney direct",
+      "url": "https://push2.eastmoney.com/api/qt/clist/get?po=1&np=1&fltt=2&invt=2&fid=f12&fs=m%3A0%2Bt%3A6%2Cm%3A0%2Bt%3A80%2Cm%3A1%2Bt%3A2%2Cm%3A1%2Bt%3A23&fields=f12%2Cf14%2Cf2%2Cf3%2Cf62%2Cf124&pn=4&pz=100",
+      "http_status": null,
+      "first_200_bytes": null,
+      "exception_type": "RemoteDisconnected",
+      "success": false,
+      "error": "Remote end closed connection without response",
+      "elapsed_seconds": 0.619,
       "round": 1
     },
     {
       "source": "breadth",
-      "error": "page 24 failed",
+      "error": "page 5 failed",
       "partial": true
     }
   ],
@@ -159,501 +211,104 @@
     "上证": {
       "code": "000001",
       "name": "上证指数",
-      "price": 3645.13,
-      "pct": 1.07,
-      "turnover": 816811784743.9,
-      "volume": 468461643,
-      "source_time": "2026-11-30T13:30:06+08:00"
+      "price": 3660.28,
+      "pct": 1.49,
+      "turnover": 975805688109.3,
+      "volume": 565039856,
+      "source_time": "2026-11-30T14:30:03+08:00"
     },
     "创业板": {
       "code": "399006",
       "name": "创业板指",
-      "price": 2494.22,
-      "pct": 2.06,
-      "turnover": 491237273077.54,
-      "volume": 195650517,
-      "source_time": "2026-11-30T13:30:06+08:00"
+      "price": 2542.62,
+      "pct": 4.04,
+      "turnover": 585597813874.23,
+      "volume": 232082052,
+      "source_time": "2026-11-30T14:30:00+08:00"
     },
     "科创50": {
       "code": "000688",
       "name": "科创50",
-      "price": 1398.35,
-      "pct": 3.87,
-      "turnover": 127912528961.2,
-      "volume": 12288941,
-      "source_time": "2026-11-30T13:30:06+08:00"
+      "price": 1421.76,
+      "pct": 5.61,
+      "turnover": 150300609333.1,
+      "volume": 14630532,
+      "source_time": "2026-11-30T14:30:03+08:00"
     }
   },
   "breadth": {
     "source_time": "2026-11-30T08:00:00+08:00",
     "oldest_quote_time": "2026-11-30T08:00:00+08:00",
-    "stock_count": 2300,
-    "up": 1736,
-    "down": 378,
-    "flat": 186,
+    "stock_count": 400,
+    "up": 391,
+    "down": 5,
+    "flat": 4,
     "limit_up_20cm_count": 8,
-    "limit_up_10cm_count": 66,
+    "limit_up_10cm_count": 0,
     "limit_up_20cm": [
       {
         "code": "688827",
         "name": "钶锐锶",
         "pct": 20.0,
-        "main_flow": 39500841.0
+        "main_flow": 39668411.0
       },
       {
         "code": "688636",
         "name": "智明达",
         "pct": 19.99,
-        "main_flow": 44696479.0
+        "main_flow": 47160120.0
+      },
+      {
+        "code": "688630",
+        "name": "芯碁微装",
+        "pct": 20.0,
+        "main_flow": 294285376.0
+      },
+      {
+        "code": "688629",
+        "name": "华丰科技",
+        "pct": 20.0,
+        "main_flow": 214533664.0
+      },
+      {
+        "code": "688627",
+        "name": "精智达",
+        "pct": 20.0,
+        "main_flow": 170305248.0
       },
       {
         "code": "688535",
         "name": "华海诚科",
         "pct": 20.0,
-        "main_flow": 147551664.0
+        "main_flow": 153256128.0
       },
       {
         "code": "688489",
         "name": "三未信安",
         "pct": 19.98,
-        "main_flow": 34254695.0
+        "main_flow": 34929423.0
       },
       {
-        "code": "688203",
-        "name": "海正生材",
-        "pct": 19.97,
-        "main_flow": 38320146.0
-      },
-      {
-        "code": "688195",
-        "name": "腾景科技",
-        "pct": 20.0,
-        "main_flow": 286657984.0
-      },
-      {
-        "code": "688179",
-        "name": "阿拉丁",
-        "pct": 20.0,
-        "main_flow": 82217637.0
-      },
-      {
-        "code": "688165",
-        "name": "埃夫特-U",
+        "code": "688485",
+        "name": "九州一轨",
         "pct": 20.01,
-        "main_flow": 91231847.0
+        "main_flow": 79493087.0
       }
     ],
-    "limit_up_10cm": [
-      {
-        "code": "605376",
-        "name": "博迁新材",
-        "pct": 10.0,
-        "main_flow": 34634273.0
-      },
-      {
-        "code": "605358",
-        "name": "立昂微",
-        "pct": 9.75,
-        "main_flow": 11720361.0
-      },
-      {
-        "code": "605288",
-        "name": "凯迪股份",
-        "pct": 9.99,
-        "main_flow": 19579027.0
-      },
-      {
-        "code": "605178",
-        "name": "时空科技",
-        "pct": 10.0,
-        "main_flow": 14836124.0
-      },
-      {
-        "code": "605168",
-        "name": "三人行",
-        "pct": 10.0,
-        "main_flow": 75296076.0
-      },
-      {
-        "code": "605133",
-        "name": "嵘泰股份",
-        "pct": 9.98,
-        "main_flow": 16602703.0
-      },
-      {
-        "code": "605018",
-        "name": "长华集团",
-        "pct": 9.97,
-        "main_flow": 90110286.0
-      },
-      {
-        "code": "603990",
-        "name": "麦迪科技",
-        "pct": 9.99,
-        "main_flow": -30761082.0
-      },
-      {
-        "code": "603956",
-        "name": "威派格",
-        "pct": 10.08,
-        "main_flow": 36144603.0
-      },
-      {
-        "code": "603955",
-        "name": "灵动股份",
-        "pct": 10.01,
-        "main_flow": 8595943.0
-      },
-      {
-        "code": "603880",
-        "name": "南卫股份",
-        "pct": 10.09,
-        "main_flow": 17682937.0
-      },
-      {
-        "code": "603686",
-        "name": "福龙马",
-        "pct": 10.0,
-        "main_flow": 83078286.0
-      },
-      {
-        "code": "603667",
-        "name": "五洲新春",
-        "pct": 10.0,
-        "main_flow": 171511685.0
-      },
-      {
-        "code": "603636",
-        "name": "南威软件",
-        "pct": 10.01,
-        "main_flow": 72502514.0
-      },
-      {
-        "code": "603629",
-        "name": "利通电子",
-        "pct": 10.01,
-        "main_flow": 323500720.0
-      },
-      {
-        "code": "603626",
-        "name": "科森科技",
-        "pct": 10.01,
-        "main_flow": 135530179.0
-      },
-      {
-        "code": "603608",
-        "name": "天创股份",
-        "pct": 10.0,
-        "main_flow": 16474073.0
-      },
-      {
-        "code": "603500",
-        "name": "祥和实业",
-        "pct": 9.97,
-        "main_flow": 28587190.0
-      },
-      {
-        "code": "603496",
-        "name": "恒为科技",
-        "pct": 10.02,
-        "main_flow": 82257981.0
-      },
-      {
-        "code": "603421",
-        "name": "鼎信通讯",
-        "pct": 9.96,
-        "main_flow": 45949857.0
-      },
-      {
-        "code": "603398",
-        "name": "ST沐邦",
-        "pct": 10.09,
-        "main_flow": 1469745.0
-      },
-      {
-        "code": "603386",
-        "name": "骏亚科技",
-        "pct": 10.02,
-        "main_flow": -3083799.0
-      },
-      {
-        "code": "603373",
-        "name": "安邦护卫",
-        "pct": 10.01,
-        "main_flow": 7862195.0
-      },
-      {
-        "code": "603306",
-        "name": "华懋科技",
-        "pct": 10.0,
-        "main_flow": 47958043.0
-      },
-      {
-        "code": "603297",
-        "name": "永新光学",
-        "pct": 10.0,
-        "main_flow": 19702522.0
-      },
-      {
-        "code": "603256",
-        "name": "宏和科技",
-        "pct": 10.0,
-        "main_flow": 27326045.0
-      },
-      {
-        "code": "603236",
-        "name": "移远通信",
-        "pct": 10.01,
-        "main_flow": 226770736.0
-      },
-      {
-        "code": "603232",
-        "name": "格尔软件",
-        "pct": 9.97,
-        "main_flow": 59209975.0
-      },
-      {
-        "code": "603226",
-        "name": "菲林格尔",
-        "pct": 10.0,
-        "main_flow": 10203912.0
-      },
-      {
-        "code": "603220",
-        "name": "中贝通信",
-        "pct": 10.03,
-        "main_flow": 49241615.0
-      },
-      {
-        "code": "603186",
-        "name": "华正新材",
-        "pct": 10.0,
-        "main_flow": 288789840.0
-      },
-      {
-        "code": "603179",
-        "name": "新泉股份",
-        "pct": 9.99,
-        "main_flow": 123711040.0
-      },
-      {
-        "code": "603124",
-        "name": "江南新材",
-        "pct": 9.75,
-        "main_flow": 42094285.0
-      },
-      {
-        "code": "603119",
-        "name": "浙江荣泰",
-        "pct": 10.0,
-        "main_flow": 62701668.0
-      },
-      {
-        "code": "603105",
-        "name": "芯能科技",
-        "pct": 10.0,
-        "main_flow": 51192151.0
-      },
-      {
-        "code": "603090",
-        "name": "宏盛股份",
-        "pct": 10.01,
-        "main_flow": 26138468.0
-      },
-      {
-        "code": "603080",
-        "name": "新疆火炬",
-        "pct": 9.98,
-        "main_flow": 14842521.0
-      },
-      {
-        "code": "603061",
-        "name": "金海通",
-        "pct": 10.0,
-        "main_flow": 72282092.0
-      },
-      {
-        "code": "603051",
-        "name": "鹿山新材",
-        "pct": 10.02,
-        "main_flow": 43998187.0
-      },
-      {
-        "code": "603040",
-        "name": "新坐标",
-        "pct": 9.99,
-        "main_flow": 30925584.0
-      },
-      {
-        "code": "603030",
-        "name": "全筑股份",
-        "pct": 10.13,
-        "main_flow": 37094016.0
-      },
-      {
-        "code": "603021",
-        "name": "*ST华鹏",
-        "pct": 10.0,
-        "main_flow": -528655.0
-      },
-      {
-        "code": "603009",
-        "name": "北特科技",
-        "pct": 10.01,
-        "main_flow": 84937503.0
-      },
-      {
-        "code": "603007",
-        "name": "顺景科技",
-        "pct": 10.14,
-        "main_flow": 24652409.0
-      },
-      {
-        "code": "601908",
-        "name": "京运通",
-        "pct": 10.04,
-        "main_flow": 35918661.0
-      },
-      {
-        "code": "601869",
-        "name": "长飞光纤",
-        "pct": 10.0,
-        "main_flow": 237726928.0
-      },
-      {
-        "code": "601595",
-        "name": "上海电影",
-        "pct": 10.01,
-        "main_flow": 86853890.0
-      },
-      {
-        "code": "601208",
-        "name": "东材科技",
-        "pct": 9.99,
-        "main_flow": 107886352.0
-      },
-      {
-        "code": "600839",
-        "name": "四川长虹",
-        "pct": 9.95,
-        "main_flow": 309443552.0
-      },
-      {
-        "code": "600825",
-        "name": "新华传媒",
-        "pct": 10.03,
-        "main_flow": -177520848.0
-      },
-      {
-        "code": "600797",
-        "name": "浙大网新",
-        "pct": 10.0,
-        "main_flow": 69565330.0
-      },
-      {
-        "code": "600715",
-        "name": "文投控股",
-        "pct": 10.18,
-        "main_flow": 439108093.0
-      },
-      {
-        "code": "600619",
-        "name": "海立股份",
-        "pct": 10.02,
-        "main_flow": 182980781.0
-      },
-      {
-        "code": "600589",
-        "name": "大位科技",
-        "pct": 9.95,
-        "main_flow": 107656454.0
-      },
-      {
-        "code": "600584",
-        "name": "长电科技",
-        "pct": 10.0,
-        "main_flow": 509921648.0
-      },
-      {
-        "code": "600560",
-        "name": "金自天正",
-        "pct": 10.0,
-        "main_flow": 12183404.0
-      },
-      {
-        "code": "600545",
-        "name": "卓郎智能",
-        "pct": 9.93,
-        "main_flow": 42044161.0
-      },
-      {
-        "code": "600525",
-        "name": "长园集团",
-        "pct": 10.0,
-        "main_flow": 19957406.0
-      },
-      {
-        "code": "600520",
-        "name": "三佳科技",
-        "pct": 10.01,
-        "main_flow": 34348916.0
-      },
-      {
-        "code": "600467",
-        "name": "好当家",
-        "pct": 10.0,
-        "main_flow": 91790486.0
-      },
-      {
-        "code": "600410",
-        "name": "华胜天成",
-        "pct": 10.0,
-        "main_flow": 280741505.0
-      },
-      {
-        "code": "600381",
-        "name": "青海春天",
-        "pct": 9.9,
-        "main_flow": 1225243.0
-      },
-      {
-        "code": "600371",
-        "name": "万向德农",
-        "pct": 10.04,
-        "main_flow": 139861207.0
-      },
-      {
-        "code": "600330",
-        "name": "天通股份",
-        "pct": 9.6,
-        "main_flow": 136884789.0
-      },
-      {
-        "code": "600246",
-        "name": "万通发展",
-        "pct": 9.99,
-        "main_flow": 48266307.0
-      },
-      {
-        "code": "600222",
-        "name": "太龙药业",
-        "pct": 10.07,
-        "main_flow": 25391246.0
-      }
-    ]
+    "limit_up_10cm": []
   },
   "themes": {
     "PCB": {
       "board_code": "BK0877",
       "board_name": "PCB",
-      "pct": 4.29,
-      "main_flow": 2617281280.0,
-      "super_large_flow": 1697772032.0,
-      "large_flow": 919509248.0,
-      "medium_flow": -97374464.0,
-      "small_flow": -2514559232.0,
-      "main_flow_ratio": 1.42,
-      "source_time": "2026-11-30T13:30:12+08:00",
+      "pct": 5.97,
+      "main_flow": 4898288128.0,
+      "super_large_flow": 3585825280.0,
+      "large_flow": 1312462848.0,
+      "medium_flow": -760157952.0,
+      "small_flow": -4056570368.0,
+      "main_flow_ratio": 2.27,
+      "source_time": "2026-11-30T14:30:27+08:00",
       "limit_up_diffusion": {
         "count": 0,
         "stocks": [],
@@ -664,14 +319,14 @@
     "CPO/光模块": {
       "board_code": "BK1136",
       "board_name": "光通信模块",
-      "pct": 5.29,
-      "main_flow": 286073600.0,
-      "super_large_flow": -2750574848.0,
-      "large_flow": 3036648448.0,
-      "medium_flow": 1456384000.0,
-      "small_flow": -1843216384.0,
-      "main_flow_ratio": 0.14,
-      "source_time": "2026-11-30T13:30:12+08:00",
+      "pct": 7.44,
+      "main_flow": 3676585472.0,
+      "super_large_flow": -296050176.0,
+      "large_flow": 3972635648.0,
+      "medium_flow": -124948480.0,
+      "small_flow": -3579645440.0,
+      "main_flow_ratio": 1.47,
+      "source_time": "2026-11-30T14:30:24+08:00",
       "limit_up_diffusion": {
         "count": 0,
         "stocks": [],
@@ -682,14 +337,14 @@
     "AI算力": {
       "board_code": "BK0922",
       "board_name": "数据中心",
-      "pct": 3.46,
-      "main_flow": 3258106368.0,
-      "super_large_flow": 2395032064.0,
-      "large_flow": 863074304.0,
-      "medium_flow": -1687843072.0,
-      "small_flow": -1643323904.0,
-      "main_flow_ratio": 1.5,
-      "source_time": "2026-11-30T13:30:09+08:00",
+      "pct": 4.65,
+      "main_flow": 5436918016.0,
+      "super_large_flow": 4144363776.0,
+      "large_flow": 1292554240.0,
+      "medium_flow": -2534191104.0,
+      "small_flow": -2901857280.0,
+      "main_flow_ratio": 2.12,
+      "source_time": "2026-11-30T14:30:27+08:00",
       "limit_up_diffusion": {
         "count": 0,
         "stocks": [],
@@ -700,14 +355,14 @@
     "半导体设备": {
       "board_code": "BK1326",
       "board_name": "半导体设备",
-      "pct": 7.92,
-      "main_flow": 2188514048.0,
-      "super_large_flow": 810068736.0,
-      "large_flow": 1378445312.0,
-      "medium_flow": -1784262144.0,
-      "small_flow": -403353600.0,
-      "main_flow_ratio": 4.09,
-      "source_time": "2026-11-30T13:30:09+08:00",
+      "pct": 10.0,
+      "main_flow": 2678420992.0,
+      "super_large_flow": 1214855936.0,
+      "large_flow": 1463565056.0,
+      "medium_flow": -2385972480.0,
+      "small_flow": -292383488.0,
+      "main_flow_ratio": 4.29,
+      "source_time": "2026-11-30T14:30:15+08:00",
       "limit_up_diffusion": {
         "count": 0,
         "stocks": [],
@@ -718,14 +373,14 @@
     "国产GPU/AI芯片": {
       "board_code": "BK1101",
       "board_name": "先进封装",
-      "pct": 6.07,
-      "main_flow": 5117752064.0,
-      "super_large_flow": 2557025536.0,
-      "large_flow": 2560726528.0,
-      "medium_flow": -2783627008.0,
-      "small_flow": -2275502336.0,
-      "main_flow_ratio": 3.15,
-      "source_time": "2026-11-30T13:30:12+08:00",
+      "pct": 8.07,
+      "main_flow": 7026360320.0,
+      "super_large_flow": 3990411264.0,
+      "large_flow": 3035949056.0,
+      "medium_flow": -3950854400.0,
+      "small_flow": -2910871808.0,
+      "main_flow_ratio": 3.7,
+      "source_time": "2026-11-30T14:30:24+08:00",
       "limit_up_diffusion": {
         "count": 0,
         "stocks": [],
@@ -742,16 +397,16 @@
         "PCB",
         "AI算力"
       ],
-      "theme_pct_avg": 4.347,
-      "theme_main_flow_sum": 6161461248.0
+      "theme_pct_avg": 6.02,
+      "theme_main_flow_sum": 14011791616.0
     },
     "017811": {
       "name": "东方人工智能",
       "themes": [
         "半导体设备"
       ],
-      "theme_pct_avg": 7.92,
-      "theme_main_flow_sum": 2188514048.0
+      "theme_pct_avg": 10.0,
+      "theme_main_flow_sum": 2678420992.0
     },
     "018123": {
       "name": "永赢数字经济智选C",
@@ -759,8 +414,8 @@
         "国产GPU/AI芯片",
         "AI算力"
       ],
-      "theme_pct_avg": 4.765,
-      "theme_main_flow_sum": 8375858432.0
+      "theme_pct_avg": 6.36,
+      "theme_main_flow_sum": 12463278336.0
     },
     "008888": {
       "name": "华夏国证半导体",
@@ -768,8 +423,8 @@
         "半导体设备",
         "国产GPU/AI芯片"
       ],
-      "theme_pct_avg": 6.995,
-      "theme_main_flow_sum": 7306266112.0
+      "theme_pct_avg": 9.035,
+      "theme_main_flow_sum": 9704781312.0
     }
   },
   "rules": {
@@ -779,8 +434,8 @@
     "reader_must_recheck_age_minutes": 8
   },
   "short_scan": {
-    "generated_at": "2026-11-30T13:33:07+08:00",
-    "market_time": "2026-11-30T13:30:51+08:00",
+    "generated_at": "2026-11-30T14:33:04+08:00",
+    "market_time": "2026-11-30T14:30:45+08:00",
     "stale": true,
     "partial": true,
     "coverage": {
@@ -797,7 +452,7 @@
           "succeeded_pages": [
             {
               "page": 1,
-              "route": "cache"
+              "route": "live"
             },
             {
               "page": 2,
@@ -813,13 +468,13 @@
             },
             {
               "page": 5,
-              "route": "live"
+              "route": "cache"
             }
           ],
           "pages_succeeded": [
             {
               "page": 1,
-              "route": "cache"
+              "route": "live"
             },
             {
               "page": 2,
@@ -835,13 +490,13 @@
             },
             {
               "page": 5,
-              "route": "live"
+              "route": "cache"
             }
           ],
           "failed_pages": [
             {
               "fs": "m:90+t:2",
-              "page": 1,
+              "page": 5,
               "error": "https://push2.eastmoney.com/api/qt/clist/get: RemoteDisconnected: Remote end closed connection without response, HTTPError: HTTP Error 502: Bad Gateway, RemoteDisconnected: Remote end closed connection without response, HTTPError: HTTP Error 502: Bad Gateway",
               "cache_used": true
             }
@@ -849,12 +504,12 @@
           "partial": true,
           "cache_used": true,
           "route": "Eastmoney",
-          "source_time": "2026-11-30T11:00:45+08:00",
+          "source_time": "2026-11-30T13:30:57+08:00",
           "stale": true,
           "source_errors": [
             {
               "fs": "m:90+t:2",
-              "page": 1,
+              "page": 5,
               "error": "https://push2.eastmoney.com/api/qt/clist/get: RemoteDisconnected: Remote end closed connection without response, HTTPError: HTTP Error 502: Bad Gateway, RemoteDisconnected: Remote end closed connection without response, HTTPError: HTTP Error 502: Bad Gateway",
               "cache_used": true
             }
@@ -882,7 +537,7 @@
             },
             {
               "page": 4,
-              "route": "live"
+              "route": "cache"
             },
             {
               "page": 5,
@@ -890,7 +545,7 @@
             },
             {
               "page": 6,
-              "route": "cache"
+              "route": "live"
             }
           ],
           "pages_succeeded": [
@@ -908,7 +563,7 @@
             },
             {
               "page": 4,
-              "route": "live"
+              "route": "cache"
             },
             {
               "page": 5,
@@ -916,13 +571,13 @@
             },
             {
               "page": 6,
-              "route": "cache"
+              "route": "live"
             }
           ],
           "failed_pages": [
             {
               "fs": "m:90+t:3",
-              "page": 6,
+              "page": 4,
               "error": "https://push2.eastmoney.com/api/qt/clist/get: RemoteDisconnected: Remote end closed connection without response, HTTPError: HTTP Error 502: Bad Gateway, RemoteDisconnected: Remote end closed connection without response, HTTPError: HTTP Error 502: Bad Gateway",
               "cache_used": true
             }
@@ -930,12 +585,12 @@
           "partial": true,
           "cache_used": true,
           "route": "Eastmoney",
-          "source_time": "2026-11-30T11:00:48+08:00",
+          "source_time": "2026-11-30T13:30:54+08:00",
           "stale": true,
           "source_errors": [
             {
               "fs": "m:90+t:3",
-              "page": 6,
+              "page": 4,
               "error": "https://push2.eastmoney.com/api/qt/clist/get: RemoteDisconnected: Remote end closed connection without response, HTTPError: HTTP Error 502: Bad Gateway, RemoteDisconnected: Remote end closed connection without response, HTTPError: HTTP Error 502: Bad Gateway",
               "cache_used": true
             }
@@ -943,34 +598,34 @@
         }
       },
       "partial": true,
-      "positive_price_and_flow_boards": 678,
+      "positive_price_and_flow_boards": 782,
       "selected_boards": 8,
-      "unique_constituents": 190,
+      "unique_constituents": 173,
       "fully_assessed": 0,
       "assessed_records": 100,
-      "daily_histories": 37,
+      "daily_histories": 80,
       "board_limit": 8,
       "stock_limit": 100,
-      "collection_budget_seconds": 143.51950699998997,
+      "collection_budget_seconds": 139.67885320005007,
       "preselection": "price <=30 preferred, positive main flow and flow/turnover; overlapping boards deduplicated"
     },
     "strong_boards": 8,
     "candidates": [
       "000837",
-      "600536",
-      "300047",
-      "300403",
+      "000410",
       "300024",
-      "920579",
-      "301199",
-      "002600",
-      "603809",
-      "688558"
+      "600536",
+      "002559",
+      "603915",
+      "301112",
+      "300403",
+      "688126",
+      "301279"
     ],
     "top3": [
       "000837",
-      "600536",
-      "300047"
+      "000410",
+      "300024"
     ]
   }
 }
