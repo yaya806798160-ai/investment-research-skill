@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T14:45:43+08:00",
-  "source_time": "2026-12-02T14:45:12+08:00",
-  "expires_at": "2026-12-02T14:53:12+08:00",
-  "trade_date": "2026-12-02",
-  "market_time": "14:45:12",
+  "generated_at": "2026-12-03T11:01:07+08:00",
+  "source_time": "2026-12-03T11:00:36+08:00",
+  "expires_at": "2026-12-03T11:08:36+08:00",
+  "trade_date": "2026-12-03",
+  "market_time": "11:00:36",
   "data_sources": [
     {
       "source": "index:上证",
       "via": "Tencent direct",
-      "source_time": "2026-12-02T14:45:12+08:00",
+      "source_time": "2026-12-03T11:00:36+08:00",
       "fallback_used": true,
       "stale": false,
       "missing_fields": [
@@ -18,38 +18,38 @@
     },
     {
       "source": "index:创业板",
-      "via": "Investment OS /emq/",
-      "source_time": "2026-12-02T14:45:15+08:00",
-      "fallback_used": true,
+      "via": "Eastmoney direct",
+      "source_time": "2026-12-03T11:00:48+08:00",
+      "fallback_used": false,
       "stale": false
     },
     {
       "source": "index:科创50",
       "via": "Eastmoney direct",
-      "source_time": "2026-12-02T14:45:18+08:00",
+      "source_time": "2026-12-03T11:00:51+08:00",
       "fallback_used": false,
       "stale": false
     },
     {
       "source": "clist:m:90+t:2,m:90+t:3",
-      "rows": 600,
-      "pages": 6,
-      "partial": true,
-      "failed_page": 7,
+      "rows": 0,
+      "pages": 0,
+      "partial": false,
+      "failed_page": 1,
       "failure": "request failed"
     },
     {
       "source": "clist:m:0+t:6,m:0+t:80,m:1+t:2,m:1+t:23",
-      "rows": 100,
-      "pages": 1,
-      "partial": true,
-      "failed_page": 2,
+      "rows": 0,
+      "pages": 0,
+      "partial": false,
+      "failed_page": 1,
       "failure": "request failed"
     }
   ],
   "source_errors": [
     {
-      "tested_at": "2026-12-02T14:45:03+08:00",
+      "tested_at": "2026-12-03T11:00:25+08:00",
       "source": "Eastmoney direct",
       "route": "Eastmoney direct",
       "url": "https://push2.eastmoney.com/api/qt/stock/get?secid=1.000001&fields=f43%2Cf44%2Cf45%2Cf46%2Cf47%2Cf48%2Cf57%2Cf58%2Cf60%2Cf86%2Cf169%2Cf170&fltt=2&invt=2",
@@ -58,50 +58,24 @@
       "exception_type": "RemoteDisconnected",
       "success": false,
       "error": "Remote end closed connection without response",
-      "elapsed_seconds": 0.825,
+      "elapsed_seconds": 1.944,
       "round": 1
     },
     {
-      "tested_at": "2026-12-02T14:45:04+08:00",
+      "tested_at": "2026-12-03T11:00:28+08:00",
       "source": "Investment OS /emq/",
       "route": "Investment OS /emq/",
       "url": "http://127.0.0.1:8080/emq/api/qt/stock/get?secid=1.000001&fields=f43%2Cf44%2Cf45%2Cf46%2Cf47%2Cf48%2Cf57%2Cf58%2Cf60%2Cf86%2Cf169%2Cf170&fltt=2&invt=2",
-      "http_status": 502,
-      "first_200_bytes": "{\"code\":502,\"message\":\"proxy error: Remote end closed connection without response\",\"data\":null}",
-      "exception_type": "HTTPError",
-      "success": false,
-      "error": "HTTP Error 502: Bad Gateway",
-      "elapsed_seconds": 2.576,
-      "round": 1
-    },
-    {
-      "tested_at": "2026-12-02T14:45:11+08:00",
-      "source": "Eastmoney direct",
-      "route": "Eastmoney direct",
-      "url": "https://push2.eastmoney.com/api/qt/stock/get?secid=1.000001&fields=f43%2Cf44%2Cf45%2Cf46%2Cf47%2Cf48%2Cf57%2Cf58%2Cf60%2Cf86%2Cf169%2Cf170&fltt=2&invt=2",
       "http_status": null,
       "first_200_bytes": null,
-      "exception_type": "RemoteDisconnected",
+      "exception_type": "TimeoutError",
       "success": false,
-      "error": "Remote end closed connection without response",
-      "elapsed_seconds": 0.607,
-      "round": 2
+      "error": "timed out",
+      "elapsed_seconds": 9.858,
+      "round": 1
     },
     {
-      "tested_at": "2026-12-02T14:45:11+08:00",
-      "source": "Investment OS /emq/",
-      "route": "Investment OS /emq/",
-      "url": "http://127.0.0.1:8080/emq/api/qt/stock/get?secid=1.000001&fields=f43%2Cf44%2Cf45%2Cf46%2Cf47%2Cf48%2Cf57%2Cf58%2Cf60%2Cf86%2Cf169%2Cf170&fltt=2&invt=2",
-      "http_status": 502,
-      "first_200_bytes": "{\"code\":502,\"message\":\"proxy error: Remote end closed connection without response\",\"data\":null}",
-      "exception_type": "HTTPError",
-      "success": false,
-      "error": "HTTP Error 502: Bad Gateway",
-      "elapsed_seconds": 1.945,
-      "round": 2
-    },
-    {
-      "tested_at": "2026-12-02T14:45:14+08:00",
+      "tested_at": "2026-12-03T11:00:39+08:00",
       "source": "Eastmoney direct",
       "route": "Eastmoney direct",
       "url": "https://push2.eastmoney.com/api/qt/stock/get?secid=0.399006&fields=f43%2Cf44%2Cf45%2Cf46%2Cf47%2Cf48%2Cf57%2Cf58%2Cf60%2Cf86%2Cf169%2Cf170&fltt=2&invt=2",
@@ -110,122 +84,55 @@
       "exception_type": "RemoteDisconnected",
       "success": false,
       "error": "Remote end closed connection without response",
-      "elapsed_seconds": 0.721,
+      "elapsed_seconds": 0.859,
       "round": 1
     },
     {
-      "tested_at": "2026-12-02T14:45:19+08:00",
-      "source": "Eastmoney direct",
-      "route": "Eastmoney direct",
-      "url": "https://push2.eastmoney.com/api/qt/clist/get?po=1&np=1&fltt=2&invt=2&fs=m%3A90%2Bt%3A2%2Cm%3A90%2Bt%3A3&fields=f12%2Cf14%2Cf2%2Cf3%2Cf62%2Cf66%2Cf69%2Cf72%2Cf75%2Cf78%2Cf81%2Cf84%2Cf87%2Cf124%2Cf184&pn=2&pz=100&fid=f12",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "RemoteDisconnected",
-      "success": false,
-      "error": "Remote end closed connection without response",
-      "elapsed_seconds": 0.625,
-      "round": 1
-    },
-    {
-      "tested_at": "2026-12-02T14:45:25+08:00",
-      "source": "Eastmoney direct",
-      "route": "Eastmoney direct",
-      "url": "https://push2.eastmoney.com/api/qt/clist/get?po=1&np=1&fltt=2&invt=2&fs=m%3A90%2Bt%3A2%2Cm%3A90%2Bt%3A3&fields=f12%2Cf14%2Cf2%2Cf3%2Cf62%2Cf66%2Cf69%2Cf72%2Cf75%2Cf78%2Cf81%2Cf84%2Cf87%2Cf124%2Cf184&pn=7&pz=100&fid=f12",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "RemoteDisconnected",
-      "success": false,
-      "error": "Remote end closed connection without response",
-      "elapsed_seconds": 0.631,
-      "round": 1
-    },
-    {
-      "tested_at": "2026-12-02T14:45:25+08:00",
+      "tested_at": "2026-12-03T11:00:39+08:00",
       "source": "Investment OS /emq/",
       "route": "Investment OS /emq/",
-      "url": "http://127.0.0.1:8080/emq/api/qt/clist/get?po=1&np=1&fltt=2&invt=2&fs=m%3A90%2Bt%3A2%2Cm%3A90%2Bt%3A3&fields=f12%2Cf14%2Cf2%2Cf3%2Cf62%2Cf66%2Cf69%2Cf72%2Cf75%2Cf78%2Cf81%2Cf84%2Cf87%2Cf124%2Cf184&pn=7&pz=100&fid=f12",
+      "url": "http://127.0.0.1:8080/emq/api/qt/stock/get?secid=0.399006&fields=f43%2Cf44%2Cf45%2Cf46%2Cf47%2Cf48%2Cf57%2Cf58%2Cf60%2Cf86%2Cf169%2Cf170&fltt=2&invt=2",
       "http_status": 502,
       "first_200_bytes": "{\"code\":502,\"message\":\"proxy error: Remote end closed connection without response\",\"data\":null}",
       "exception_type": "HTTPError",
       "success": false,
       "error": "HTTP Error 502: Bad Gateway",
-      "elapsed_seconds": 1.995,
+      "elapsed_seconds": 3.729,
       "round": 1
     },
     {
-      "tested_at": "2026-12-02T14:45:31+08:00",
+      "tested_at": "2026-12-03T11:00:52+08:00",
       "source": "Eastmoney direct",
       "route": "Eastmoney direct",
-      "url": "https://push2.eastmoney.com/api/qt/clist/get?po=1&np=1&fltt=2&invt=2&fs=m%3A90%2Bt%3A2%2Cm%3A90%2Bt%3A3&fields=f12%2Cf14%2Cf2%2Cf3%2Cf62%2Cf66%2Cf69%2Cf72%2Cf75%2Cf78%2Cf81%2Cf84%2Cf87%2Cf124%2Cf184&pn=7&pz=100&fid=f12",
+      "url": "https://push2.eastmoney.com/api/qt/clist/get?po=1&np=1&fltt=2&invt=2&fs=m%3A90%2Bt%3A2%2Cm%3A90%2Bt%3A3&fields=f12%2Cf14%2Cf2%2Cf3%2Cf62%2Cf66%2Cf69%2Cf72%2Cf75%2Cf78%2Cf81%2Cf84%2Cf87%2Cf124%2Cf184&pn=1&pz=100&fid=f12",
       "http_status": null,
       "first_200_bytes": null,
       "exception_type": "RemoteDisconnected",
       "success": false,
       "error": "Remote end closed connection without response",
-      "elapsed_seconds": 0.641,
-      "round": 2
+      "elapsed_seconds": 1.686,
+      "round": 1
     },
     {
-      "tested_at": "2026-12-02T14:45:32+08:00",
+      "tested_at": "2026-12-03T11:00:53+08:00",
       "source": "Investment OS /emq/",
       "route": "Investment OS /emq/",
-      "url": "http://127.0.0.1:8080/emq/api/qt/clist/get?po=1&np=1&fltt=2&invt=2&fs=m%3A90%2Bt%3A2%2Cm%3A90%2Bt%3A3&fields=f12%2Cf14%2Cf2%2Cf3%2Cf62%2Cf66%2Cf69%2Cf72%2Cf75%2Cf78%2Cf81%2Cf84%2Cf87%2Cf124%2Cf184&pn=7&pz=100&fid=f12",
-      "http_status": 502,
-      "first_200_bytes": "{\"code\":502,\"message\":\"proxy error: Remote end closed connection without response\",\"data\":null}",
-      "exception_type": "HTTPError",
+      "url": "http://127.0.0.1:8080/emq/api/qt/clist/get?po=1&np=1&fltt=2&invt=2&fs=m%3A90%2Bt%3A2%2Cm%3A90%2Bt%3A3&fields=f12%2Cf14%2Cf2%2Cf3%2Cf62%2Cf66%2Cf69%2Cf72%2Cf75%2Cf78%2Cf81%2Cf84%2Cf87%2Cf124%2Cf184&pn=1&pz=100&fid=f12",
+      "http_status": null,
+      "first_200_bytes": null,
+      "exception_type": "TimeoutError",
       "success": false,
-      "error": "HTTP Error 502: Bad Gateway",
-      "elapsed_seconds": 1.857,
-      "round": 2
+      "error": "timed out",
+      "elapsed_seconds": 13.565,
+      "round": 1
     },
     {
       "source": "boards",
-      "error": "page 7 failed",
-      "partial": true
-    },
-    {
-      "tested_at": "2026-12-02T14:45:34+08:00",
-      "source": "Eastmoney direct",
-      "route": "Eastmoney direct",
-      "url": "https://push2.eastmoney.com/api/qt/clist/get?po=1&np=1&fltt=2&invt=2&fid=f12&fs=m%3A0%2Bt%3A6%2Cm%3A0%2Bt%3A80%2Cm%3A1%2Bt%3A2%2Cm%3A1%2Bt%3A23&fields=f12%2Cf14%2Cf2%2Cf3%2Cf62%2Cf124&pn=1&pz=100",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "RemoteDisconnected",
-      "success": false,
-      "error": "Remote end closed connection without response",
-      "elapsed_seconds": 0.605,
-      "round": 1
-    },
-    {
-      "tested_at": "2026-12-02T14:45:34+08:00",
-      "source": "Investment OS /emq/",
-      "route": "Investment OS /emq/",
-      "url": "http://127.0.0.1:8080/emq/api/qt/clist/get?po=1&np=1&fltt=2&invt=2&fid=f12&fs=m%3A0%2Bt%3A6%2Cm%3A0%2Bt%3A80%2Cm%3A1%2Bt%3A2%2Cm%3A1%2Bt%3A23&fields=f12%2Cf14%2Cf2%2Cf3%2Cf62%2Cf124&pn=1&pz=100",
-      "http_status": 502,
-      "first_200_bytes": "{\"code\":502,\"message\":\"proxy error: Remote end closed connection without response\",\"data\":null}",
-      "exception_type": "HTTPError",
-      "success": false,
-      "error": "HTTP Error 502: Bad Gateway",
-      "elapsed_seconds": 1.867,
-      "round": 1
-    },
-    {
-      "tested_at": "2026-12-02T14:45:40+08:00",
-      "source": "Eastmoney direct",
-      "route": "Eastmoney direct",
-      "url": "https://push2.eastmoney.com/api/qt/clist/get?po=1&np=1&fltt=2&invt=2&fid=f12&fs=m%3A0%2Bt%3A6%2Cm%3A0%2Bt%3A80%2Cm%3A1%2Bt%3A2%2Cm%3A1%2Bt%3A23&fields=f12%2Cf14%2Cf2%2Cf3%2Cf62%2Cf124&pn=1&pz=100",
-      "http_status": null,
-      "first_200_bytes": null,
-      "exception_type": "RemoteDisconnected",
-      "success": false,
-      "error": "Remote end closed connection without response",
-      "elapsed_seconds": 0.618,
-      "round": 2
+      "error": "ValueError: page 1 failed: ['Remote end closed connection without response', 'timed out']"
     },
     {
       "source": "breadth",
-      "error": "page 2 failed",
-      "partial": true
+      "error": "ValueError: page 1 failed: []"
     }
   ],
   "source": [
@@ -236,123 +143,49 @@
   "stale": true,
   "partial": true,
   "stale_after_minutes": 8,
-  "stale_sources": [],
+  "stale_sources": [
+    "breadth"
+  ],
   "missing": [
-    "boards:partial",
-    "breadth:partial",
+    "boards",
+    "breadth",
+    "theme:AI算力",
     "theme:CPO/光模块",
+    "theme:PCB",
+    "theme:半导体设备",
     "theme:国产GPU/AI芯片"
   ],
   "indices": {
     "上证": {
       "code": "000001",
       "name": "上证指数",
-      "price": 3670.3,
-      "pct": 0.47,
+      "price": 3667.44,
+      "pct": -0.01,
       "turnover": null,
-      "volume": 443415883.0,
-      "source_time": "2026-12-02T14:45:12+08:00"
+      "volume": 247731004.0,
+      "source_time": "2026-12-03T11:00:36+08:00"
     },
     "创业板": {
       "code": "399006",
       "name": "创业板指",
-      "price": 2483.54,
-      "pct": 0.59,
-      "turnover": 457993784569.71,
-      "volume": 191349489,
-      "source_time": "2026-12-02T14:45:15+08:00"
+      "price": 2479.47,
+      "pct": -0.19,
+      "turnover": 239959771882.33,
+      "volume": 109318933,
+      "source_time": "2026-12-03T11:00:48+08:00"
     },
     "科创50": {
       "code": "000688",
       "name": "科创50",
-      "price": 1401.84,
-      "pct": 2.2,
-      "turnover": 110399720995.8,
-      "volume": 9569415,
-      "source_time": "2026-12-02T14:45:18+08:00"
+      "price": 1388.19,
+      "pct": -0.68,
+      "turnover": 49369447190.5,
+      "volume": 4473783,
+      "source_time": "2026-12-03T11:00:51+08:00"
     }
   },
-  "breadth": {
-    "source_time": "2026-12-02T14:45:32+08:00",
-    "oldest_quote_time": "2026-12-02T14:45:32+08:00",
-    "stock_count": 100,
-    "up": 84,
-    "down": 15,
-    "flat": 1,
-    "limit_up_20cm_count": 2,
-    "limit_up_10cm_count": 0,
-    "limit_up_20cm": [
-      {
-        "code": "688845",
-        "name": "N傲拓",
-        "pct": 309.68,
-        "main_flow": 681908025.0
-      },
-      {
-        "code": "688801",
-        "name": "燧原科技-U",
-        "pct": 20.0,
-        "main_flow": 196235520.0
-      }
-    ],
-    "limit_up_10cm": []
-  },
-  "themes": {
-    "PCB": {
-      "board_code": "BK1340",
-      "board_name": "印制电路板",
-      "pct": 4.03,
-      "main_flow": 1630374912.0,
-      "super_large_flow": 2178413824.0,
-      "large_flow": -548038912.0,
-      "medium_flow": -1720098560.0,
-      "small_flow": 94867200.0,
-      "main_flow_ratio": 1.78,
-      "source_time": "2026-12-02T14:45:24+08:00",
-      "limit_up_diffusion": {
-        "count": 0,
-        "stocks": [],
-        "note": "name-keyword approximation; board-level limit-up diffusion still preserved separately",
-        "board_name": "印制电路板"
-      }
-    },
-    "AI算力": {
-      "board_code": "BK1792",
-      "board_name": "算力租赁",
-      "pct": 4.13,
-      "main_flow": 2132385024.0,
-      "super_large_flow": 2215612672.0,
-      "large_flow": -83227648.0,
-      "medium_flow": -1155955968.0,
-      "small_flow": -946368768.0,
-      "main_flow_ratio": 2.83,
-      "source_time": "2026-12-02T14:45:18+08:00",
-      "limit_up_diffusion": {
-        "count": 0,
-        "stocks": [],
-        "note": "name-keyword approximation; board-level limit-up diffusion still preserved separately",
-        "board_name": "算力租赁"
-      }
-    },
-    "半导体设备": {
-      "board_code": "BK1326",
-      "board_name": "半导体设备",
-      "pct": 3.93,
-      "main_flow": 1523145728.0,
-      "super_large_flow": 204503552.0,
-      "large_flow": 1318642176.0,
-      "medium_flow": -723580672.0,
-      "small_flow": -799665920.0,
-      "main_flow_ratio": 3.26,
-      "source_time": "2026-12-02T14:45:24+08:00",
-      "limit_up_diffusion": {
-        "count": 0,
-        "stocks": [],
-        "note": "name-keyword approximation; board-level limit-up diffusion still preserved separately",
-        "board_name": "半导体设备"
-      }
-    }
-  },
+  "breadth": {},
+  "themes": {},
   "fund_mapping": {
     "021528": {
       "name": "财通成长C",
@@ -361,16 +194,16 @@
         "PCB",
         "AI算力"
       ],
-      "theme_pct_avg": 4.08,
-      "theme_main_flow_sum": 3762759936.0
+      "theme_pct_avg": null,
+      "theme_main_flow_sum": null
     },
     "017811": {
       "name": "东方人工智能",
       "themes": [
         "半导体设备"
       ],
-      "theme_pct_avg": 3.93,
-      "theme_main_flow_sum": 1523145728.0
+      "theme_pct_avg": null,
+      "theme_main_flow_sum": null
     },
     "018123": {
       "name": "永赢数字经济智选C",
@@ -378,8 +211,8 @@
         "国产GPU/AI芯片",
         "AI算力"
       ],
-      "theme_pct_avg": 4.13,
-      "theme_main_flow_sum": 2132385024.0
+      "theme_pct_avg": null,
+      "theme_main_flow_sum": null
     },
     "008888": {
       "name": "华夏国证半导体",
@@ -387,8 +220,8 @@
         "半导体设备",
         "国产GPU/AI芯片"
       ],
-      "theme_pct_avg": 3.93,
-      "theme_main_flow_sum": 1523145728.0
+      "theme_pct_avg": null,
+      "theme_main_flow_sum": null
     }
   },
   "rules": {
@@ -398,8 +231,8 @@
     "reader_must_recheck_age_minutes": 8
   },
   "short_scan": {
-    "generated_at": "2026-12-02T14:48:04+08:00",
-    "market_time": "2026-12-02T14:45:45+08:00",
+    "generated_at": "2026-12-03T11:03:27+08:00",
+    "market_time": "2026-12-03T11:01:21+08:00",
     "stale": true,
     "partial": true,
     "coverage": {
@@ -461,7 +294,7 @@
           "partial": false,
           "cache_used": false,
           "route": "Eastmoney",
-          "source_time": "2026-12-02T14:45:45+08:00",
+          "source_time": "2026-12-03T11:01:18+08:00",
           "stale": false,
           "source_errors": []
         },
@@ -479,11 +312,11 @@
             },
             {
               "page": 2,
-              "route": "cache"
+              "route": "live"
             },
             {
               "page": 3,
-              "route": "cache"
+              "route": "live"
             },
             {
               "page": 4,
@@ -505,11 +338,11 @@
             },
             {
               "page": 2,
-              "route": "cache"
+              "route": "live"
             },
             {
               "page": 3,
-              "route": "cache"
+              "route": "live"
             },
             {
               "page": 4,
@@ -527,20 +360,8 @@
           "failed_pages": [
             {
               "fs": "m:90+t:3",
-              "page": 2,
-              "error": "https://push2.eastmoney.com/api/qt/clist/get: RemoteDisconnected: Remote end closed connection without response, HTTPError: HTTP Error 502: Bad Gateway, RemoteDisconnected: Remote end closed connection without response, HTTPError: HTTP Error 502: Bad Gateway",
-              "cache_used": true
-            },
-            {
-              "fs": "m:90+t:3",
-              "page": 3,
-              "error": "https://push2.eastmoney.com/api/qt/clist/get: RemoteDisconnected: Remote end closed connection without response, HTTPError: HTTP Error 502: Bad Gateway, RemoteDisconnected: Remote end closed connection without response, HTTPError: HTTP Error 502: Bad Gateway",
-              "cache_used": true
-            },
-            {
-              "fs": "m:90+t:3",
               "page": 4,
-              "error": "https://push2.eastmoney.com/api/qt/clist/get: RemoteDisconnected: Remote end closed connection without response, HTTPError: HTTP Error 502: Bad Gateway, RemoteDisconnected: Remote end closed connection without response, HTTPError: HTTP Error 502: Bad Gateway",
+              "error": "https://push2.eastmoney.com/api/qt/clist/get: RemoteDisconnected: Remote end closed connection without response, HTTPError: HTTP Error 502: Bad Gateway",
               "cache_used": true
             },
             {
@@ -564,20 +385,8 @@
           "source_errors": [
             {
               "fs": "m:90+t:3",
-              "page": 2,
-              "error": "https://push2.eastmoney.com/api/qt/clist/get: RemoteDisconnected: Remote end closed connection without response, HTTPError: HTTP Error 502: Bad Gateway, RemoteDisconnected: Remote end closed connection without response, HTTPError: HTTP Error 502: Bad Gateway",
-              "cache_used": true
-            },
-            {
-              "fs": "m:90+t:3",
-              "page": 3,
-              "error": "https://push2.eastmoney.com/api/qt/clist/get: RemoteDisconnected: Remote end closed connection without response, HTTPError: HTTP Error 502: Bad Gateway, RemoteDisconnected: Remote end closed connection without response, HTTPError: HTTP Error 502: Bad Gateway",
-              "cache_used": true
-            },
-            {
-              "fs": "m:90+t:3",
               "page": 4,
-              "error": "https://push2.eastmoney.com/api/qt/clist/get: RemoteDisconnected: Remote end closed connection without response, HTTPError: HTTP Error 502: Bad Gateway, RemoteDisconnected: Remote end closed connection without response, HTTPError: HTTP Error 502: Bad Gateway",
+              "error": "https://push2.eastmoney.com/api/qt/clist/get: RemoteDisconnected: Remote end closed connection without response, HTTPError: HTTP Error 502: Bad Gateway",
               "cache_used": true
             },
             {
@@ -596,34 +405,34 @@
         }
       },
       "partial": true,
-      "positive_price_and_flow_boards": 487,
+      "positive_price_and_flow_boards": 394,
       "selected_boards": 8,
-      "unique_constituents": 134,
+      "unique_constituents": 80,
       "fully_assessed": 0,
-      "assessed_records": 100,
-      "daily_histories": 29,
+      "assessed_records": 80,
+      "daily_histories": 15,
       "board_limit": 8,
       "stock_limit": 100,
-      "collection_budget_seconds": 139.4193130999338,
+      "collection_budget_seconds": 135.6220728000626,
       "preselection": "price <=30 preferred, positive main flow and flow/turnover; overlapping boards deduplicated"
     },
     "strong_boards": 8,
     "candidates": [
-      "000721",
-      "002439",
-      "600198",
-      "002429",
-      "002406",
-      "300098",
-      "002152",
-      "002236",
-      "300377",
-      "000938"
+      "000795",
+      "000970",
+      "300797",
+      "002645",
+      "603072",
+      "600392",
+      "600366",
+      "300066",
+      "600010",
+      "600602"
     ],
     "top3": [
-      "000721",
-      "002439",
-      "600198"
+      "000795",
+      "000970",
+      "300797"
     ]
   }
 }
