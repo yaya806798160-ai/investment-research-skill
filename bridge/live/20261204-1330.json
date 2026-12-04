@@ -1,0 +1,552 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-04T13:30:48+08:00",
+  "source_time": "2026-12-04T08:00:00+08:00",
+  "expires_at": "2026-12-04T08:08:00+08:00",
+  "trade_date": "2026-12-04",
+  "market_time": "08:00:00",
+  "data_sources": [
+    {
+      "source": "index:上证",
+      "via": "Eastmoney direct",
+      "source_time": "2026-12-04T13:30:09+08:00",
+      "fallback_used": false,
+      "stale": false
+    },
+    {
+      "source": "index:创业板",
+      "via": "Eastmoney direct",
+      "source_time": "2026-12-04T13:30:06+08:00",
+      "fallback_used": false,
+      "stale": false
+    },
+    {
+      "source": "index:科创50",
+      "via": "Eastmoney direct",
+      "source_time": "2026-12-04T13:30:09+08:00",
+      "fallback_used": false,
+      "stale": false
+    },
+    {
+      "source": "clist:m:90+t:2,m:90+t:3",
+      "via": "Eastmoney direct",
+      "fallback_used": false,
+      "rows": 1058,
+      "pages": 11
+    },
+    {
+      "source": "clist:m:0+t:6,m:0+t:80,m:1+t:2,m:1+t:23",
+      "rows": 1500,
+      "pages": 15,
+      "partial": true,
+      "failed_page": 16,
+      "failure": "request failed"
+    }
+  ],
+  "source_errors": [
+    {
+      "tested_at": "2026-12-04T13:30:21+08:00",
+      "source": "Eastmoney direct",
+      "route": "Eastmoney direct",
+      "url": "https://push2.eastmoney.com/api/qt/clist/get?po=1&np=1&fltt=2&invt=2&fid=f12&fs=m%3A0%2Bt%3A6%2Cm%3A0%2Bt%3A80%2Cm%3A1%2Bt%3A2%2Cm%3A1%2Bt%3A23&fields=f12%2Cf14%2Cf2%2Cf3%2Cf62%2Cf124&pn=3&pz=100",
+      "http_status": null,
+      "first_200_bytes": null,
+      "exception_type": "RemoteDisconnected",
+      "success": false,
+      "error": "Remote end closed connection without response",
+      "elapsed_seconds": 0.567,
+      "round": 1
+    },
+    {
+      "tested_at": "2026-12-04T13:30:23+08:00",
+      "source": "Eastmoney direct",
+      "route": "Eastmoney direct",
+      "url": "https://push2.eastmoney.com/api/qt/clist/get?po=1&np=1&fltt=2&invt=2&fid=f12&fs=m%3A0%2Bt%3A6%2Cm%3A0%2Bt%3A80%2Cm%3A1%2Bt%3A2%2Cm%3A1%2Bt%3A23&fields=f12%2Cf14%2Cf2%2Cf3%2Cf62%2Cf124&pn=4&pz=100",
+      "http_status": null,
+      "first_200_bytes": null,
+      "exception_type": "RemoteDisconnected",
+      "success": false,
+      "error": "Remote end closed connection without response",
+      "elapsed_seconds": 0.644,
+      "round": 1
+    },
+    {
+      "tested_at": "2026-12-04T13:30:23+08:00",
+      "source": "Investment OS /emq/",
+      "route": "Investment OS /emq/",
+      "url": "http://127.0.0.1:8080/emq/api/qt/clist/get?po=1&np=1&fltt=2&invt=2&fid=f12&fs=m%3A0%2Bt%3A6%2Cm%3A0%2Bt%3A80%2Cm%3A1%2Bt%3A2%2Cm%3A1%2Bt%3A23&fields=f12%2Cf14%2Cf2%2Cf3%2Cf62%2Cf124&pn=4&pz=100",
+      "http_status": 502,
+      "first_200_bytes": "{\"code\":502,\"message\":\"proxy error: Remote end closed connection without response\",\"data\":null}",
+      "exception_type": "HTTPError",
+      "success": false,
+      "error": "HTTP Error 502: Bad Gateway",
+      "elapsed_seconds": 2.146,
+      "round": 1
+    },
+    {
+      "tested_at": "2026-12-04T13:30:31+08:00",
+      "source": "Eastmoney direct",
+      "route": "Eastmoney direct",
+      "url": "https://push2.eastmoney.com/api/qt/clist/get?po=1&np=1&fltt=2&invt=2&fid=f12&fs=m%3A0%2Bt%3A6%2Cm%3A0%2Bt%3A80%2Cm%3A1%2Bt%3A2%2Cm%3A1%2Bt%3A23&fields=f12%2Cf14%2Cf2%2Cf3%2Cf62%2Cf124&pn=5&pz=100",
+      "http_status": null,
+      "first_200_bytes": null,
+      "exception_type": "RemoteDisconnected",
+      "success": false,
+      "error": "Remote end closed connection without response",
+      "elapsed_seconds": 0.649,
+      "round": 1
+    },
+    {
+      "tested_at": "2026-12-04T13:30:40+08:00",
+      "source": "Eastmoney direct",
+      "route": "Eastmoney direct",
+      "url": "https://push2.eastmoney.com/api/qt/clist/get?po=1&np=1&fltt=2&invt=2&fid=f12&fs=m%3A0%2Bt%3A6%2Cm%3A0%2Bt%3A80%2Cm%3A1%2Bt%3A2%2Cm%3A1%2Bt%3A23&fields=f12%2Cf14%2Cf2%2Cf3%2Cf62%2Cf124&pn=15&pz=100",
+      "http_status": null,
+      "first_200_bytes": null,
+      "exception_type": "RemoteDisconnected",
+      "success": false,
+      "error": "Remote end closed connection without response",
+      "elapsed_seconds": 0.661,
+      "round": 1
+    },
+    {
+      "tested_at": "2026-12-04T13:30:41+08:00",
+      "source": "Investment OS /emq/",
+      "route": "Investment OS /emq/",
+      "url": "http://127.0.0.1:8080/emq/api/qt/clist/get?po=1&np=1&fltt=2&invt=2&fid=f12&fs=m%3A0%2Bt%3A6%2Cm%3A0%2Bt%3A80%2Cm%3A1%2Bt%3A2%2Cm%3A1%2Bt%3A23&fields=f12%2Cf14%2Cf2%2Cf3%2Cf62%2Cf124&pn=15&pz=100",
+      "http_status": 502,
+      "first_200_bytes": "{\"code\":502,\"message\":\"proxy error: Remote end closed connection without response\",\"data\":null}",
+      "exception_type": "HTTPError",
+      "success": false,
+      "error": "HTTP Error 502: Bad Gateway",
+      "elapsed_seconds": 1.88,
+      "round": 1
+    },
+    {
+      "tested_at": "2026-12-04T13:30:47+08:00",
+      "source": "Eastmoney direct",
+      "route": "Eastmoney direct",
+      "url": "https://push2.eastmoney.com/api/qt/clist/get?po=1&np=1&fltt=2&invt=2&fid=f12&fs=m%3A0%2Bt%3A6%2Cm%3A0%2Bt%3A80%2Cm%3A1%2Bt%3A2%2Cm%3A1%2Bt%3A23&fields=f12%2Cf14%2Cf2%2Cf3%2Cf62%2Cf124&pn=16&pz=100",
+      "http_status": null,
+      "first_200_bytes": null,
+      "exception_type": "TimeoutError",
+      "success": false,
+      "error": "The read operation timed out",
+      "elapsed_seconds": 0.707,
+      "round": 1
+    },
+    {
+      "source": "breadth",
+      "error": "page 16 failed",
+      "partial": true
+    }
+  ],
+  "source": [
+    "Investment OS local proxy",
+    "Eastmoney push2 via /emq/",
+    "Eastmoney public push2 IPv4 fallback"
+  ],
+  "stale": true,
+  "partial": true,
+  "stale_after_minutes": 8,
+  "stale_sources": [
+    "breadth"
+  ],
+  "missing": [
+    "breadth:partial"
+  ],
+  "indices": {
+    "上证": {
+      "code": "000001",
+      "name": "上证指数",
+      "price": 3617.15,
+      "pct": -1.28,
+      "turnover": 681032872065.2,
+      "volume": 383512524,
+      "source_time": "2026-12-04T13:30:09+08:00"
+    },
+    "创业板": {
+      "code": "399006",
+      "name": "创业板指",
+      "price": 2379.56,
+      "pct": -3.45,
+      "turnover": 390626275162.11,
+      "volume": 163503114,
+      "source_time": "2026-12-04T13:30:06+08:00"
+    },
+    "科创50": {
+      "code": "000688",
+      "name": "科创50",
+      "price": 1363.54,
+      "pct": -1.42,
+      "turnover": 90236911205.1,
+      "volume": 8624457,
+      "source_time": "2026-12-04T13:30:09+08:00"
+    }
+  },
+  "breadth": {
+    "source_time": "2026-12-04T08:00:00+08:00",
+    "oldest_quote_time": "2026-12-04T08:00:00+08:00",
+    "stock_count": 1500,
+    "up": 117,
+    "down": 1357,
+    "flat": 26,
+    "limit_up_20cm_count": 2,
+    "limit_up_10cm_count": 6,
+    "limit_up_20cm": [
+      {
+        "code": "688709",
+        "name": "成都华微",
+        "pct": 20.02,
+        "main_flow": 141321778.0
+      },
+      {
+        "code": "688081",
+        "name": "兴图新科",
+        "pct": 19.98,
+        "main_flow": 6988878.0
+      }
+    ],
+    "limit_up_10cm": [
+      {
+        "code": "605289",
+        "name": "罗曼股份",
+        "pct": 10.01,
+        "main_flow": 18364469.0
+      },
+      {
+        "code": "605018",
+        "name": "长华集团",
+        "pct": 10.03,
+        "main_flow": 156831861.0
+      },
+      {
+        "code": "603919",
+        "name": "金徽酒",
+        "pct": 9.97,
+        "main_flow": 97580812.0
+      },
+      {
+        "code": "603838",
+        "name": "四通股份",
+        "pct": 10.01,
+        "main_flow": 5861588.0
+      },
+      {
+        "code": "603232",
+        "name": "格尔软件",
+        "pct": 9.99,
+        "main_flow": 58978222.0
+      },
+      {
+        "code": "603169",
+        "name": "兰石重装",
+        "pct": 10.04,
+        "main_flow": 97791584.0
+      }
+    ]
+  },
+  "themes": {
+    "PCB": {
+      "board_code": "BK1340",
+      "board_name": "印制电路板",
+      "pct": -5.45,
+      "main_flow": -6032581888.0,
+      "super_large_flow": -3213256192.0,
+      "large_flow": -2819325696.0,
+      "medium_flow": 275375360.0,
+      "small_flow": 5739309824.0,
+      "main_flow_ratio": -8.37,
+      "source_time": "2026-12-04T13:30:12+08:00",
+      "limit_up_diffusion": {
+        "count": 0,
+        "stocks": [],
+        "note": "name-keyword approximation; board-level limit-up diffusion still preserved separately",
+        "board_name": "印制电路板"
+      }
+    },
+    "CPO/光模块": {
+      "board_code": "BK1128",
+      "board_name": "CPO概念",
+      "pct": -4.95,
+      "main_flow": -10212177152.0,
+      "super_large_flow": -4608544768.0,
+      "large_flow": -5603632384.0,
+      "medium_flow": 1667326208.0,
+      "small_flow": 8454541312.0,
+      "main_flow_ratio": -5.17,
+      "source_time": "2026-12-04T13:30:15+08:00",
+      "limit_up_diffusion": {
+        "count": 0,
+        "stocks": [],
+        "note": "name-keyword approximation; board-level limit-up diffusion still preserved separately",
+        "board_name": "CPO概念"
+      }
+    },
+    "AI算力": {
+      "board_code": "BK1792",
+      "board_name": "算力租赁",
+      "pct": -3.26,
+      "main_flow": -3907899904.0,
+      "super_large_flow": -2621578496.0,
+      "large_flow": -1286321408.0,
+      "medium_flow": 5419520.0,
+      "small_flow": 3894574080.0,
+      "main_flow_ratio": -5.53,
+      "source_time": "2026-12-04T13:30:09+08:00",
+      "limit_up_diffusion": {
+        "count": 0,
+        "stocks": [],
+        "note": "name-keyword approximation; board-level limit-up diffusion still preserved separately",
+        "board_name": "算力租赁"
+      }
+    },
+    "半导体设备": {
+      "board_code": "BK1326",
+      "board_name": "半导体设备",
+      "pct": -2.14,
+      "main_flow": -220272896.0,
+      "super_large_flow": -694734592.0,
+      "large_flow": 474461696.0,
+      "medium_flow": -198492160.0,
+      "small_flow": 418863488.0,
+      "main_flow_ratio": -0.62,
+      "source_time": "2026-12-04T13:30:12+08:00",
+      "limit_up_diffusion": {
+        "count": 0,
+        "stocks": [],
+        "note": "name-keyword approximation; board-level limit-up diffusion still preserved separately",
+        "board_name": "半导体设备"
+      }
+    },
+    "国产GPU/AI芯片": {
+      "board_code": "BK1127",
+      "board_name": "AI芯片",
+      "pct": -1.85,
+      "main_flow": 100563456.0,
+      "super_large_flow": 20881408.0,
+      "large_flow": 79682048.0,
+      "medium_flow": -42579712.0,
+      "small_flow": -60588032.0,
+      "main_flow_ratio": 0.21,
+      "source_time": "2026-12-04T13:30:15+08:00",
+      "limit_up_diffusion": {
+        "count": 0,
+        "stocks": [],
+        "note": "name-keyword approximation; board-level limit-up diffusion still preserved separately",
+        "board_name": "AI芯片"
+      }
+    }
+  },
+  "fund_mapping": {
+    "021528": {
+      "name": "财通成长C",
+      "themes": [
+        "CPO/光模块",
+        "PCB",
+        "AI算力"
+      ],
+      "theme_pct_avg": -4.553,
+      "theme_main_flow_sum": -20152658944.0
+    },
+    "017811": {
+      "name": "东方人工智能",
+      "themes": [
+        "半导体设备"
+      ],
+      "theme_pct_avg": -2.14,
+      "theme_main_flow_sum": -220272896.0
+    },
+    "018123": {
+      "name": "永赢数字经济智选C",
+      "themes": [
+        "国产GPU/AI芯片",
+        "AI算力"
+      ],
+      "theme_pct_avg": -2.555,
+      "theme_main_flow_sum": -3807336448.0
+    },
+    "008888": {
+      "name": "华夏国证半导体",
+      "themes": [
+        "半导体设备",
+        "国产GPU/AI芯片"
+      ],
+      "theme_pct_avg": -1.995,
+      "theme_main_flow_sum": -119709440.0
+    }
+  },
+  "rules": {
+    "local_strength_independent_confirmation": true,
+    "note": "PCB/CPO/etc can be locally strong even when broad communication/semiconductor flow is negative; do not require whole-tech confirmation.",
+    "empty_themes_breadth_means_source_failure_not_no_activity": true,
+    "reader_must_recheck_age_minutes": 8
+  },
+  "short_scan": {
+    "generated_at": "2026-12-04T13:33:10+08:00",
+    "market_time": "2026-12-04T13:30:51+08:00",
+    "stale": true,
+    "partial": true,
+    "coverage": {
+      "industry_boards": 496,
+      "concept_boards": 562,
+      "pagination": {
+        "industry": {
+          "fs": "m:90+t:2",
+          "fid": "f12",
+          "pz": 100,
+          "fields": "f2,f3,f5,f6,f8,f10,f12,f13,f14,f15,f16,f17,f18,f62,f66,f124",
+          "expected_rows": 496,
+          "collected_rows": 496,
+          "succeeded_pages": [
+            {
+              "page": 1,
+              "route": "live"
+            },
+            {
+              "page": 2,
+              "route": "live"
+            },
+            {
+              "page": 3,
+              "route": "live"
+            },
+            {
+              "page": 4,
+              "route": "live"
+            },
+            {
+              "page": 5,
+              "route": "live"
+            }
+          ],
+          "pages_succeeded": [
+            {
+              "page": 1,
+              "route": "live"
+            },
+            {
+              "page": 2,
+              "route": "live"
+            },
+            {
+              "page": 3,
+              "route": "live"
+            },
+            {
+              "page": 4,
+              "route": "live"
+            },
+            {
+              "page": 5,
+              "route": "live"
+            }
+          ],
+          "failed_pages": [],
+          "partial": false,
+          "cache_used": false,
+          "route": "Eastmoney",
+          "source_time": "2026-12-04T13:30:48+08:00",
+          "stale": false,
+          "source_errors": []
+        },
+        "concept": {
+          "fs": "m:90+t:3",
+          "fid": "f12",
+          "pz": 100,
+          "fields": "f2,f3,f5,f6,f8,f10,f12,f13,f14,f15,f16,f17,f18,f62,f66,f124",
+          "expected_rows": 562,
+          "collected_rows": 562,
+          "succeeded_pages": [
+            {
+              "page": 1,
+              "route": "live"
+            },
+            {
+              "page": 2,
+              "route": "live"
+            },
+            {
+              "page": 3,
+              "route": "live"
+            },
+            {
+              "page": 4,
+              "route": "live"
+            },
+            {
+              "page": 5,
+              "route": "live"
+            },
+            {
+              "page": 6,
+              "route": "live"
+            }
+          ],
+          "pages_succeeded": [
+            {
+              "page": 1,
+              "route": "live"
+            },
+            {
+              "page": 2,
+              "route": "live"
+            },
+            {
+              "page": 3,
+              "route": "live"
+            },
+            {
+              "page": 4,
+              "route": "live"
+            },
+            {
+              "page": 5,
+              "route": "live"
+            },
+            {
+              "page": 6,
+              "route": "live"
+            }
+          ],
+          "failed_pages": [],
+          "partial": false,
+          "cache_used": false,
+          "route": "Eastmoney",
+          "source_time": "2026-12-04T13:30:48+08:00",
+          "stale": false,
+          "source_errors": []
+        }
+      },
+      "partial": true,
+      "positive_price_and_flow_boards": 19,
+      "selected_boards": 8,
+      "unique_constituents": 71,
+      "fully_assessed": 8,
+      "assessed_records": 71,
+      "daily_histories": 71,
+      "board_limit": 8,
+      "stock_limit": 100,
+      "collection_budget_seconds": 138.91903779981658,
+      "preselection": "price <=30 preferred, positive main flow and flow/turnover; overlapping boards deduplicated"
+    },
+    "strong_boards": 8,
+    "candidates": [
+      "603919",
+      "002086",
+      "000521",
+      "600371",
+      "300189",
+      "000713",
+      "000860",
+      "000998",
+      "001313",
+      "920087"
+    ],
+    "top3": [
+      "603919",
+      "002086",
+      "000521"
+    ]
+  }
+}
